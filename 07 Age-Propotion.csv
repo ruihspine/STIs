@@ -1,0 +1,757 @@
+population_group_id,population_group_name,measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,metric_id,metric_name,year,val,upper,lower
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,8,15-19 years,397,Trichomoniasis,1,Number,2023,4821.087666969482,11409.877013494095,1323.1252406466613
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,8,15-19 years,397,Trichomoniasis,2,Percent,2023,9.803262897057893e-05,0.00023500189865538604,2.6871567712959936e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,8,15-19 years,397,Trichomoniasis,3,Rate,2023,1.5348964360608603,3.6325785328258573,0.42124523688807386
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,9,20-24 years,397,Trichomoniasis,1,Number,2023,16933.29050111888,39129.19397382291,5421.143451103207
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,9,20-24 years,397,Trichomoniasis,2,Percent,2023,0.0003208680279543322,0.0007382799151239523,0.00010613041498524197
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,9,20-24 years,397,Trichomoniasis,3,Rate,2023,5.710952262854791,13.196782920231746,1.828344671538742
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,10,25-29 years,397,Trichomoniasis,1,Number,2023,30766.23341105564,70556.78535951329,9025.844964002863
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,10,25-29 years,397,Trichomoniasis,2,Percent,2023,0.0005413000612325543,0.0012330616025942663,0.0001653220784061328
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,10,25-29 years,397,Trichomoniasis,3,Rate,2023,10.623238147532373,24.362473097831092,3.1165238608913692
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,11,30-34 years,397,Trichomoniasis,1,Number,2023,42700.94980857158,101876.27011108628,13442.222187028765
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,11,30-34 years,397,Trichomoniasis,2,Percent,2023,0.000664398174568277,0.0015156381865269104,0.00021554234202991626
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,11,30-34 years,397,Trichomoniasis,3,Rate,2023,14.503658085508318,34.60294432189618,4.565739061639408
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,12,35-39 years,397,Trichomoniasis,1,Number,2023,43894.91540996608,96118.37479005918,16944.481856518647
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,12,35-39 years,397,Trichomoniasis,2,Percent,2023,0.0006567995127822417,0.0014305361805949841,0.0002612402691296351
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,12,35-39 years,397,Trichomoniasis,3,Rate,2023,15.226471247908504,33.34198634323467,5.877780225552276
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,397,Trichomoniasis,1,Number,2023,30279.74013268836,64094.87865900611,11361.446221307713
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,397,Trichomoniasis,2,Percent,2023,0.00044599198560821057,0.0009798014410889492,0.0001758316321706866
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,397,Trichomoniasis,3,Rate,2023,11.86727782676253,25.12015390442276,4.452793789882148
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,397,Trichomoniasis,1,Number,2023,20326.731288264175,43330.72173438812,7685.117329869332
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,397,Trichomoniasis,2,Percent,2023,0.0002951876830091625,0.0005981443504867246,0.00012031226836396761
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,397,Trichomoniasis,3,Rate,2023,8.663830586829727,18.468785117878046,3.2756154268807185
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,8,15-19 years,398,Genital herpes,1,Number,2023,7359.9592695016245,15200.546444371339,3090.005101005131
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,8,15-19 years,398,Genital herpes,2,Percent,2023,0.00014919844852931985,0.00031329510471835476,6.858786841386083e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,8,15-19 years,398,Genital herpes,3,Rate,2023,2.343200545741635,4.839419271193034,0.983769253862996
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,9,20-24 years,398,Genital herpes,1,Number,2023,12459.933943679367,26321.611379444483,5439.724784028097
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,9,20-24 years,398,Genital herpes,2,Percent,2023,0.000235385852712339,0.0004767101547921932,0.00011168974189056268
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,9,20-24 years,398,Genital herpes,3,Rate,2023,4.2022599178804105,8.87727438795728,1.8346114455781557
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,10,25-29 years,398,Genital herpes,1,Number,2023,14710.628122355356,31196.77697062745,6511.506234005246
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,10,25-29 years,398,Genital herpes,2,Percent,2023,0.0002583317601350234,0.000522364476678476,0.00011690407655721549
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,10,25-29 years,398,Genital herpes,3,Rate,2023,5.079416246884859,10.771900049205849,2.248350667395068
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,11,30-34 years,398,Genital herpes,1,Number,2023,15729.197024512672,34510.08487466585,6616.343890269241
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,11,30-34 years,398,Genital herpes,2,Percent,2023,0.0002450415466700292,0.0004963151052969873,0.00010816214746822784
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,11,30-34 years,398,Genital herpes,3,Rate,2023,5.342525087283489,11.721577008658326,2.2472846620696076
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,12,35-39 years,398,Genital herpes,1,Number,2023,15253.959215669713,33436.33022852237,6173.753610630347
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,12,35-39 years,398,Genital herpes,2,Percent,2023,0.00022828375763886836,0.0004554479763302373,9.71341440077634e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,12,35-39 years,398,Genital herpes,3,Rate,2023,5.291363914131836,11.598548854808314,2.1415802027628725
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,398,Genital herpes,1,Number,2023,13197.132651472573,28516.81707794604,5269.734181605563
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,398,Genital herpes,2,Percent,2023,0.00019430077185020116,0.00039917909527115283,8.165996571634282e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,398,Genital herpes,3,Rate,2023,5.172238566294438,11.176350573551174,2.0653215427958154
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,398,Genital herpes,1,Number,2023,11627.134266148701,25294.797134356562,4677.084326005579
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,398,Genital herpes,2,Percent,2023,0.00016854626008816522,0.0003457401264015209,6.992713484338011e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,398,Genital herpes,3,Rate,2023,4.955815082299815,10.78136144923702,1.99350626847832
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,8,15-19 years,298,HIV/AIDS,1,Number,2023,826678.7710836782,1005737.5803682948,688248.8987194813
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,8,15-19 years,298,HIV/AIDS,2,Percent,2023,0.01692506377279269,0.021079221607815245,0.01369641813799339
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,8,15-19 years,298,HIV/AIDS,3,Rate,2023,263.19087872988575,320.19808274719395,219.11876629104907
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,9,20-24 years,298,HIV/AIDS,1,Number,2023,1471593.550206789,1760435.3177859413,1227280.1938493534
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,9,20-24 years,298,HIV/AIDS,2,Percent,2023,0.02806312871710994,0.0356762401906255,0.02294942672846931
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,9,20-24 years,298,HIV/AIDS,3,Rate,2023,496.31230947113704,593.7276078181501,413.91474384483695
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,10,25-29 years,298,HIV/AIDS,1,Number,2023,2471236.466172061,2932919.165310579,2133147.8201750373
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,10,25-29 years,298,HIV/AIDS,2,Percent,2023,0.04380013415875755,0.055123757575284885,0.03664018250550238
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,10,25-29 years,298,HIV/AIDS,3,Rate,2023,853.2904612749401,1012.7043614432193,736.5522127731736
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,11,30-34 years,298,HIV/AIDS,1,Number,2023,3185428.976932946,3697893.058938954,2783836.0052294424
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,11,30-34 years,298,HIV/AIDS,2,Percent,2023,0.0501448599094961,0.0634817827482405,0.04193456645834904
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,11,30-34 years,298,HIV/AIDS,3,Rate,2023,1081.9518756426348,1256.0136672383583,945.5481849228174
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,12,35-39 years,298,HIV/AIDS,1,Number,2023,3113153.7694551405,3629289.6035587965,2708029.042980599
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,12,35-39 years,298,HIV/AIDS,2,Percent,2023,0.047114866397409104,0.05879876517932264,0.03957237301955358
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,12,35-39 years,298,HIV/AIDS,3,Rate,2023,1079.905176219209,1258.944761205179,939.3736376146065
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,298,HIV/AIDS,1,Number,2023,2834629.2961722994,3276546.9919127827,2436692.0887931604
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,298,HIV/AIDS,2,Percent,2023,0.04214885146418841,0.05312089956148009,0.03519032375211456
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,298,HIV/AIDS,3,Rate,2023,1110.951852497631,1284.14884986068,954.9917492444273
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,298,HIV/AIDS,1,Number,2023,2436663.9022078146,2865648.150611384,2082633.2126868241
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,298,HIV/AIDS,2,Percent,2023,0.03571908776696846,0.04458486724158493,0.02941001288841895
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,298,HIV/AIDS,3,Rate,2023,1038.5754082340088,1221.4206871861056,887.6774663539335
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,8,15-19 years,394,Syphilis,1,Number,2023,7815.568385652082,11542.464387215801,5285.806268194638
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,8,15-19 years,394,Syphilis,2,Percent,2023,0.0001594375145779871,0.00024033930007817856,0.00011453134092423131
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,8,15-19 years,394,Syphilis,3,Rate,2023,2.488253458470715,3.6747905607851084,1.6828495483178012
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,9,20-24 years,394,Syphilis,1,Number,2023,8280.322353766345,12387.60329642925,5408.82996945245
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,9,20-24 years,394,Syphilis,2,Percent,2023,0.00015730942134986454,0.0002503121832838482,0.00010618140846639987
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,9,20-24 years,394,Syphilis,3,Rate,2023,2.7926365333592065,4.177865552617525,1.8241918043867635
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,10,25-29 years,394,Syphilis,1,Number,2023,8730.887472483813,13855.843516687037,5620.715785276825
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,10,25-29 years,394,Syphilis,2,Percent,2023,0.00015439517263672484,0.00025369771150738854,0.00010031721045484785
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,10,25-29 years,394,Syphilis,3,Rate,2023,3.014678320231858,4.784268631330596,1.9407706347678453
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,11,30-34 years,394,Syphilis,1,Number,2023,8218.418979415263,13004.472706945677,5387.501868924602
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,11,30-34 years,394,Syphilis,2,Percent,2023,0.00012903562137846946,0.0002102788570068605,8.387661695789744e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,11,30-34 years,394,Syphilis,3,Rate,2023,2.791439989397243,4.417054575352884,1.8299003978181854
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,12,35-39 years,394,Syphilis,1,Number,2023,5524.149717980161,7785.914819517144,3845.150478096244
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,12,35-39 years,394,Syphilis,2,Percent,2023,8.327619334544226e-05,0.00011861177107200738,5.937516887265061e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,12,35-39 years,394,Syphilis,3,Rate,2023,1.9162426004099153,2.7008141382845907,1.3338235796057853
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,394,Syphilis,1,Number,2023,5388.564905742398,7746.936600578819,3793.038704666773
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,394,Syphilis,2,Percent,2023,7.986199220643942e-05,0.00011557104318935713,5.734763386520701e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,394,Syphilis,3,Rate,2023,2.1118938453158376,3.0361901569338774,1.4865729995929002
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,394,Syphilis,1,Number,2023,3839.2118415486348,5205.019056437395,2880.2814475402865
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,394,Syphilis,2,Percent,2023,5.599898631927827e-05,7.548347341251315e-05,4.4049380181479707e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,394,Syphilis,3,Rate,2023,1.6363812021922188,2.2185270551704566,1.2276578142342693
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,8,15-19 years,395,Chlamydial infection,1,Number,2023,11166.46830453808,19653.189997632966,6381.980146660659
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,8,15-19 years,395,Chlamydial infection,2,Percent,2023,0.0002286441020155116,0.00040669639518598665,0.00012590347318955765
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,8,15-19 years,395,Chlamydial infection,3,Rate,2023,3.555084161080155,6.25701363849204,2.031839962013831
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,9,20-24 years,395,Chlamydial infection,1,Number,2023,15231.488705812913,24101.366858733105,9259.040260580916
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,9,20-24 years,395,Chlamydial infection,2,Percent,2023,0.0002895328594786789,0.00046169361194370496,0.00018444682054053044
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,9,20-24 years,395,Chlamydial infection,3,Rate,2023,5.136999503159864,8.12847069449854,3.1227207095120857
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,10,25-29 years,395,Chlamydial infection,1,Number,2023,19445.252617902737,29042.522088958376,11724.391243688835
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,10,25-29 years,395,Chlamydial infection,2,Percent,2023,0.0003430220248931246,0.0005151230496803495,0.00021388310190504695
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,10,25-29 years,395,Chlamydial infection,3,Rate,2023,6.7142294163535166,10.028059802897664,4.048301872136002
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,11,30-34 years,395,Chlamydial infection,1,Number,2023,21776.901157334367,33420.336286218684,14308.690707039645
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,11,30-34 years,395,Chlamydial infection,2,Percent,2023,0.00034057564871963663,0.0004907959903312995,0.00022651712646940575
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,11,30-34 years,395,Chlamydial infection,3,Rate,2023,7.396667520601307,11.35143674253173,4.860040785896877
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,12,35-39 years,395,Chlamydial infection,1,Number,2023,21348.04188844325,33279.62488953191,14326.13945587333
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,12,35-39 years,395,Chlamydial infection,2,Percent,2023,0.0003205782572133691,0.00046740956100230853,0.00022680605088087847
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,12,35-39 years,395,Chlamydial infection,3,Rate,2023,7.405307493535474,11.54419018214095,4.969517505183671
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,395,Chlamydial infection,1,Number,2023,20652.82146630813,33755.03155003116,13489.907677877241
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,395,Chlamydial infection,2,Percent,2023,0.0003049694493128822,0.00045835809260761875,0.0002069863159729877
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,395,Chlamydial infection,3,Rate,2023,8.094282486348513,13.22931886799483,5.286983361456374
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,395,Chlamydial infection,1,Number,2023,12262.569946355681,20974.79023289539,7701.824584916332
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,395,Chlamydial infection,2,Percent,2023,0.0001787403412282807,0.0002904417252243245,0.00011329472660305045
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,395,Chlamydial infection,3,Rate,2023,5.226655829100987,8.94005172769787,3.2827365338233645
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,8,15-19 years,396,Gonococcal infection,1,Number,2023,3524.917866928363,5967.0756633823785,2050.4259068914243
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,8,15-19 years,396,Gonococcal infection,2,Percent,2023,7.215973274790353e-05,0.00012622853483509433,3.925627716258199e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,8,15-19 years,396,Gonococcal infection,3,Rate,2023,1.122233040569566,1.8997462402894514,0.6527969691272636
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,9,20-24 years,396,Gonococcal infection,1,Number,2023,5437.1202036945815,8081.716657677973,3362.2892757854897
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,9,20-24 years,396,Gonococcal infection,2,Percent,2023,0.00010326772744261954,0.00015944416668064418,6.65614398451797e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,9,20-24 years,396,Gonococcal infection,3,Rate,2023,1.8337330200914792,2.725654416125892,1.1339717786481467
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,10,25-29 years,396,Gonococcal infection,1,Number,2023,8564.817719011207,12694.427392868916,5270.09123828295
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,10,25-29 years,396,Gonococcal infection,2,Percent,2023,0.00015098630157562724,0.0002273171566998112,9.614595951443162e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,10,25-29 years,396,Gonococcal infection,3,Rate,2023,2.9573362817486073,4.383244563585264,1.8197038791035611
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,11,30-34 years,396,Gonococcal infection,1,Number,2023,9373.071404477618,14246.126065711816,5864.881213233402
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,11,30-34 years,396,Gonococcal infection,2,Percent,2023,0.00014643283193872586,0.00021153291370022996,9.854719699216178e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,11,30-34 years,396,Gonococcal infection,3,Rate,2023,3.1836252699538323,4.838790294511339,1.992045427799442
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,12,35-39 years,396,Gonococcal infection,1,Number,2023,8441.114623734127,12885.234643538752,5477.125935379319
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,12,35-39 years,396,Gonococcal infection,2,Percent,2023,0.00012666417526692046,0.0001856818731731881,8.619100528077582e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,12,35-39 years,396,Gonococcal infection,3,Rate,2023,2.928092876319931,4.469689780467196,1.8999307732415023
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,396,Gonococcal infection,1,Number,2023,7215.184200776404,12142.781122486876,4477.062005312995
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,396,Gonococcal infection,2,Percent,2023,0.00010646642870840395,0.00016530893998336835,6.916077704887018e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,396,Gonococcal infection,3,Rate,2023,2.8277850175287833,4.75901565002385,1.7546563620384261
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,396,Gonococcal infection,1,Number,2023,3705.790572090767,6115.969513644518,2187.466262241673
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,396,Gonococcal infection,2,Percent,2023,5.402409353249923e-05,9.483121636876043e-05,3.2208224130497765e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,396,Gonococcal infection,3,Rate,2023,1.5795132651456907,2.606800030412389,0.932360291563923
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,8,15-19 years,394,Syphilis,1,Number,2023,37.79292243443234,76.81613706818935,19.53262480195781
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,8,15-19 years,394,Syphilis,2,Percent,2023,1.3026548837838658e-05,2.418306909846689e-05,6.63004643559261e-06
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,8,15-19 years,394,Syphilis,3,Rate,2023,0.10086302709413421,0.2050094995383724,0.05212932839574458
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,9,20-24 years,394,Syphilis,1,Number,2023,61.50348373971904,121.18575806971197,29.63781043376048
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,9,20-24 years,394,Syphilis,2,Percent,2023,2.0916718023693583e-05,4.007205892071098e-05,9.741079131479988e-06
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,9,20-24 years,394,Syphilis,3,Rate,2023,0.1866773262407855,0.3678268598678878,0.08995762306440924
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,10,25-29 years,394,Syphilis,1,Number,2023,95.07404088216911,182.78200874055608,50.022056189007856
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,10,25-29 years,394,Syphilis,2,Percent,2023,2.4995421789523952e-05,4.601757874358862e-05,1.369711463454421e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,10,25-29 years,394,Syphilis,3,Rate,2023,0.26099725861522916,0.5017731734427312,0.13732054948425515
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,11,30-34 years,394,Syphilis,1,Number,2023,151.1681477926087,262.1906322954132,87.52231934228567
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,11,30-34 years,394,Syphilis,2,Percent,2023,2.5058779990894423e-05,4.492513642565837e-05,1.4698458241106372e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,11,30-34 years,394,Syphilis,3,Rate,2023,0.29645621525380533,0.5141826744608746,0.17164022925018307
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,12,35-39 years,394,Syphilis,1,Number,2023,167.65389111498612,282.75848312272547,99.60489192077726
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,12,35-39 years,394,Syphilis,2,Percent,2023,2.166524010181979e-05,3.255217858699061e-05,1.4153930306359608e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,12,35-39 years,394,Syphilis,3,Rate,2023,0.29203210165859067,0.4925298991807503,0.17349925927547566
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,13,40-44 years,394,Syphilis,1,Number,2023,144.93642597861688,228.66519826911997,95.32983864091044
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,13,40-44 years,394,Syphilis,2,Percent,2023,2.0898490254834998e-05,3.199756777275875e-05,1.4174013699836902e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,13,40-44 years,394,Syphilis,3,Rate,2023,0.3276917765141593,0.5169970526168866,0.21553452810859935
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,14,45-49 years,394,Syphilis,1,Number,2023,180.66230308360377,273.00782293675053,121.16666352455795
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,14,45-49 years,394,Syphilis,2,Percent,2023,1.9506534005540236e-05,2.819577202679498e-05,1.3259141573333704e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,14,45-49 years,394,Syphilis,3,Rate,2023,0.3683160183530212,0.5565807177646707,0.24702233008639032
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,8,15-19 years,395,Chlamydial infection,1,Number,2023,102.7737807961901,169.01926413038683,53.84778925230745
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,8,15-19 years,395,Chlamydial infection,2,Percent,2023,3.524741180164074e-05,5.324993854954739e-05,2.0225188759122438e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,8,15-19 years,395,Chlamydial infection,3,Rate,2023,0.2742861353206287,0.45108431736101795,0.14371079759014374
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,9,20-24 years,395,Chlamydial infection,1,Number,2023,263.7364591375675,394.51359727016256,164.60584441321953
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,9,20-24 years,395,Chlamydial infection,2,Percent,2023,8.925154936221238e-05,0.00012497152730549634,5.97930396949581e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,9,20-24 years,395,Chlamydial infection,3,Rate,2023,0.8005012729420105,1.1974401940498034,0.4996168842842686
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,10,25-29 years,395,Chlamydial infection,1,Number,2023,558.9922516768199,866.7503771953134,345.8110474590696
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,10,25-29 years,395,Chlamydial infection,2,Percent,2023,0.00014619752284633915,0.00020847555235017608,9.241418338519353e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,10,25-29 years,395,Chlamydial infection,3,Rate,2023,1.5345455386252176,2.3794031499309014,0.9493204932515418
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,11,30-34 years,395,Chlamydial infection,1,Number,2023,1149.1399496463405,1783.3108844396675,694.9144250152652
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,11,30-34 years,395,Chlamydial infection,2,Percent,2023,0.0001898942905156262,0.00027059831530333307,0.00012552936926100278
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,11,30-34 years,395,Chlamydial infection,3,Rate,2023,2.2535810965711867,3.4972552296347508,1.3627983366438556
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,12,35-39 years,395,Chlamydial infection,1,Number,2023,1705.9320280652298,2825.371976092423,1037.006375055017
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,12,35-39 years,395,Chlamydial infection,2,Percent,2023,0.00021972562992350484,0.0003280237188705133,0.0001459883033916225
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,12,35-39 years,395,Chlamydial infection,3,Rate,2023,2.9715201486191973,4.921444475032539,1.8063353562904763
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,13,40-44 years,395,Chlamydial infection,1,Number,2023,1529.5218670859174,2731.0747100582767,844.9844007936034
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,13,40-44 years,395,Chlamydial infection,2,Percent,2023,0.0002194962531955092,0.0003442756961612418,0.00014041267242320197
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,13,40-44 years,395,Chlamydial infection,3,Rate,2023,3.458148870847587,6.174781235904951,1.9104544461697994
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,14,45-49 years,395,Chlamydial infection,1,Number,2023,1616.8035655465428,2978.60519311067,845.3472214108463
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,14,45-49 years,395,Chlamydial infection,2,Percent,2023,0.00017383208519996702,0.00029024878990285466,9.892460303247689e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,14,45-49 years,395,Chlamydial infection,3,Rate,2023,3.296175469685554,6.072478797441614,1.7234083558192526
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,8,15-19 years,396,Gonococcal infection,1,Number,2023,50.70694790309665,86.52630319843735,25.06689036887879
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,8,15-19 years,396,Gonococcal infection,2,Percent,2023,1.7416843188123554e-05,3.0213326862204034e-05,9.213986748769685e-06
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,8,15-19 years,396,Gonococcal infection,3,Rate,2023,0.135328414178185,0.2309243186736991,0.0668993631500275
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,9,20-24 years,396,Gonococcal infection,1,Number,2023,115.86291868428452,186.02267963642436,65.08798640862426
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,9,20-24 years,396,Gonococcal infection,2,Percent,2023,3.927426614701611e-05,6.006292570848282e-05,2.375772702907896e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,9,20-24 years,396,Gonococcal infection,3,Rate,2023,0.35167080879465307,0.5646219424192993,0.19755712252949664
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,10,25-29 years,396,Gonococcal infection,1,Number,2023,210.02700110061662,339.4980630665122,127.13638943249654
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,10,25-29 years,396,Gonococcal infection,2,Percent,2023,5.4961291896061044e-05,8.095139128975169e-05,3.4653959226071574e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,10,25-29 years,396,Gonococcal infection,3,Rate,2023,0.5765661269239193,0.9319900883918147,0.3490148183902743
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,11,30-34 years,396,Gonococcal infection,1,Number,2023,400.11256759331656,629.7338147751512,239.21867643261913
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,11,30-34 years,396,Gonococcal infection,2,Percent,2023,6.613264251362174e-05,9.47382342253654e-05,4.452315383947724e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,11,30-34 years,396,Gonococcal infection,3,Rate,2023,0.7846617107919384,1.2349724864109908,0.46913231701782077
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,12,35-39 years,396,Gonococcal infection,1,Number,2023,570.3864560888567,993.4199213362863,317.9286885853303
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,12,35-39 years,396,Gonococcal infection,2,Percent,2023,7.340157309153247e-05,0.00011321473526380984,4.669135217398221e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,12,35-39 years,396,Gonococcal infection,3,Rate,2023,0.9935418404036961,1.7304132073998437,0.5537919966405978
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,13,40-44 years,396,Gonococcal infection,1,Number,2023,451.1305375042549,794.34758700727,251.13601340058312
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,13,40-44 years,396,Gonococcal infection,2,Percent,2023,6.471906512852719e-05,0.00010413450181925602,3.746493356225364e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,13,40-44 years,396,Gonococcal infection,3,Rate,2023,1.0199766295904613,1.7959679231675807,0.567802095451576
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,14,45-49 years,396,Gonococcal infection,1,Number,2023,432.00500623045184,804.6283177056162,220.95806415602488
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,14,45-49 years,396,Gonococcal infection,2,Percent,2023,4.645237890172615e-05,8.264463249702144e-05,2.671662894894377e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,14,45-49 years,396,Gonococcal infection,3,Rate,2023,0.8807280826578426,1.6403947761823858,0.4504669376171842
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,8,15-19 years,397,Trichomoniasis,1,Number,2023,100.00170240569686,263.7548442611048,29.239517372381986
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,8,15-19 years,397,Trichomoniasis,2,Percent,2023,3.457536510953153e-05,8.482381503479195e-05,1.0128623879835443e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,8,15-19 years,397,Trichomoniasis,3,Rate,2023,0.26688791894049885,0.7039178314159531,0.07803541094411441
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,9,20-24 years,397,Trichomoniasis,1,Number,2023,453.33414884149175,1018.0202142323544,139.29076400967529
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,9,20-24 years,397,Trichomoniasis,2,Percent,2023,0.0001541035383844619,0.00033077966456120946,4.774664227680068e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,9,20-24 years,397,Trichomoniasis,3,Rate,2023,1.3759741994048988,3.0899272707252976,0.42277974863023965
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,10,25-29 years,397,Trichomoniasis,1,Number,2023,1169.3897048173142,2729.6490591680563,351.3620592357941
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,10,25-29 years,397,Trichomoniasis,2,Percent,2023,0.00030630117137556606,0.0006906384041573538,9.518392121662062e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,10,25-29 years,397,Trichomoniasis,3,Rate,2023,3.21020863716577,7.4934326427490285,0.9645591308735769
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,11,30-34 years,397,Trichomoniasis,1,Number,2023,3033.40963331762,7929.475691119146,822.4762920547284
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,11,30-34 years,397,Trichomoniasis,2,Percent,2023,0.0004985759572841902,0.0011822915189602563,0.00014214944757545686
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,11,30-34 years,397,Trichomoniasis,3,Rate,2023,5.948826868220339,15.550513693938182,1.6129602183989313
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,12,35-39 years,397,Trichomoniasis,1,Number,2023,5691.968521399758,13643.35950175464,2090.248981678643
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,12,35-39 years,397,Trichomoniasis,2,Percent,2023,0.0007314543169420838,0.0015567789384808581,0.00029190137307682357
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,12,35-39 years,397,Trichomoniasis,3,Rate,2023,9.91469699166635,23.765025210470412,3.6409521965146854
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,13,40-44 years,397,Trichomoniasis,1,Number,2023,3372.9037346330724,7324.837424597989,1255.2383812930727
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,13,40-44 years,397,Trichomoniasis,2,Percent,2023,0.0004838363851533457,0.0010023986375208398,0.00019058989624465855
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,13,40-44 years,397,Trichomoniasis,3,Rate,2023,7.625914668105733,16.560978181551427,2.8380118547656936
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,14,45-49 years,397,Trichomoniasis,1,Number,2023,2591.0749146648145,5422.371804495236,966.5639768531227
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,14,45-49 years,397,Trichomoniasis,2,Percent,2023,0.00027896546200735706,0.0005731770779969793,0.00011415073460226072
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,14,45-49 years,397,Trichomoniasis,3,Rate,2023,5.2824212884195845,11.054582826485774,1.970532808237589
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,8,15-19 years,398,Genital herpes,1,Number,2023,477.5270058521107,981.5287777977262,208.8042622088641
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,8,15-19 years,398,Genital herpes,2,Percent,2023,0.00016384339146035252,0.00033158838691288493,7.395005765564275e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,8,15-19 years,398,Genital herpes,3,Rate,2023,1.2744401921551394,2.6195371337170683,0.5572638631765465
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,9,20-24 years,398,Genital herpes,1,Number,2023,825.1733126767119,1746.183174956009,355.07765335677567
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,9,20-24 years,398,Genital herpes,2,Percent,2023,0.00027911073359511066,0.0005500085559863357,0.0001284557904207119
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,9,20-24 years,398,Genital herpes,3,Rate,2023,2.504592233305646,5.30007060424319,1.0777429652117172
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,10,25-29 years,398,Genital herpes,1,Number,2023,1206.454656001083,2515.8839834084,533.6741858371686
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,10,25-29 years,398,Genital herpes,2,Percent,2023,0.0003154996843767983,0.0006087826932876985,0.00014881295558118553
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,10,25-29 years,398,Genital herpes,3,Rate,2023,3.3119593417735698,6.906604753208775,1.4650423838599909
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,11,30-34 years,398,Genital herpes,1,Number,2023,1910.9381803196354,4138.648549577857,818.8190414455535
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,11,30-34 years,398,Genital herpes,2,Percent,2023,0.00031502422843509155,0.0006368451083896717,0.00014091027256293287
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,11,30-34 years,398,Genital herpes,3,Rate,2023,3.7475454240450197,8.116313543490353,1.6057879755047595
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,12,35-39 years,398,Genital herpes,1,Number,2023,2202.8039827914795,4716.6366302948845,906.8331000947067
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,12,35-39 years,398,Genital herpes,2,Percent,2023,0.0002830285209983995,0.000556644121523261,0.0001231113257603406
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,12,35-39 years,398,Genital herpes,3,Rate,2023,3.8370089256998297,8.215790869775908,1.579589798441369
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,13,40-44 years,398,Genital herpes,1,Number,2023,1658.8823436646803,3576.1529851276177,664.2148089744335
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,13,40-44 years,398,Genital herpes,2,Percent,2023,0.0002375197297357002,0.0004654391187181789,0.00010429423868783614
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,13,40-44 years,398,Genital herpes,3,Rate,2023,3.7506244448421304,8.085447925670366,1.5017462261140437
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,14,45-49 years,398,Genital herpes,1,Number,2023,1791.1969306536744,3864.8891995106683,722.324227378884
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,14,45-49 years,398,Genital herpes,2,Percent,2023,0.00019200126374897643,0.0003849819384375492,7.98654359111752e-05
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,14,45-49 years,398,Genital herpes,3,Rate,2023,3.6517110117832257,7.879344927207217,1.4726015269770922
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,8,15-19 years,298,HIV/AIDS,1,Number,2023,4634.92349601975,6378.5448591266395,3334.1191860598046
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,8,15-19 years,298,HIV/AIDS,2,Percent,2023,0.0016105153031775053,0.002285848019301091,0.001100443541771707
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,8,15-19 years,298,HIV/AIDS,3,Rate,2023,12.369840278145732,17.02327582799177,8.898209827039896
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,9,20-24 years,298,HIV/AIDS,1,Number,2023,9242.5876211237,13124.155027898305,6171.563988376207
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,9,20-24 years,298,HIV/AIDS,2,Percent,2023,0.0031691248665545926,0.004803944730679581,0.0020275012328665664
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,9,20-24 years,298,HIV/AIDS,3,Rate,2023,28.053395348454107,39.83485195970157,18.73212693039643
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,10,25-29 years,298,HIV/AIDS,1,Number,2023,18871.203695808923,26605.74504298243,13080.83665465108
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,10,25-29 years,298,HIV/AIDS,2,Percent,2023,0.00500172334264105,0.007355686588144017,0.003427588419105696
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,10,25-29 years,298,HIV/AIDS,3,Rate,2023,51.80522870043949,73.03809173568499,35.90951300249018
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,11,30-34 years,298,HIV/AIDS,1,Number,2023,34186.810244185355,48450.297707700316,22080.903386038906
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,11,30-34 years,298,HIV/AIDS,2,Percent,2023,0.00572898690070048,0.008041470392090033,0.003478411839891948
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,11,30-34 years,298,HIV/AIDS,3,Rate,2023,67.04383512388802,95.01599441471252,43.302912305247474
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,12,35-39 years,298,HIV/AIDS,1,Number,2023,42492.259266547364,63727.65228896185,26709.853063730552
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,12,35-39 years,298,HIV/AIDS,2,Percent,2023,0.005550239815416398,0.008527066595419323,0.003196055905686003
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,12,35-39 years,298,HIV/AIDS,3,Rate,2023,74.01619905929122,111.00559675617258,46.525222130654996
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,13,40-44 years,298,HIV/AIDS,1,Number,2023,30082.323739428786,45708.640953746675,16714.10097615463
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,13,40-44 years,298,HIV/AIDS,2,Percent,2023,0.004371562639745362,0.006650488092509749,0.0025631151408387863
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,13,40-44 years,298,HIV/AIDS,3,Rate,2023,68.01416580606069,103.34424665881404,37.789488768829024
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,14,45-49 years,298,HIV/AIDS,1,Number,2023,30978.971516111098,51546.35985788192,18626.883666369118
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,14,45-49 years,298,HIV/AIDS,2,Percent,2023,0.00336466616723731,0.005753114316259425,0.0019940745657813556
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,14,45-49 years,298,HIV/AIDS,3,Rate,2023,63.156791686672804,105.08750137355096,37.97460515682226
+1,All Population,5,Prevalence,6,China,2,Female,8,15-19 years,298,HIV/AIDS,1,Number,2023,2119.959002171022,4013.1319500647433,844.8322202117047
+1,All Population,5,Prevalence,6,China,2,Female,8,15-19 years,298,HIV/AIDS,2,Percent,2023,5.86705446377e-05,0.0001112654839792,2.34066791538e-05
+1,All Population,5,Prevalence,6,China,2,Female,8,15-19 years,298,HIV/AIDS,3,Rate,2023,5.65781814427,10.71038201171,2.2547167466399998
+1,All Population,5,Prevalence,6,China,2,Female,9,20-24 years,298,HIV/AIDS,1,Number,2023,6209.368547608183,11464.131431025193,2832.029513938759
+1,All Population,5,Prevalence,6,China,2,Female,9,20-24 years,298,HIV/AIDS,2,Percent,2023,0.0001913243105276,0.0003525094262799,8.67360624438e-05
+1,All Population,5,Prevalence,6,China,2,Female,9,20-24 years,298,HIV/AIDS,3,Rate,2023,18.84687252866,34.79629564194,8.595865881910001
+1,All Population,5,Prevalence,6,China,2,Female,10,25-29 years,298,HIV/AIDS,1,Number,2023,8345.392186302626,17281.49280963491,3985.196480626492
+1,All Population,5,Prevalence,6,China,2,Female,10,25-29 years,298,HIV/AIDS,2,Percent,2023,0.0002309717539015,0.000477875174525,0.0001102182717187
+1,All Population,5,Prevalence,6,China,2,Female,10,25-29 years,298,HIV/AIDS,3,Rate,2023,22.909770768999998,47.4411543492,10.94016144507
+1,All Population,5,Prevalence,6,China,2,Female,11,30-34 years,298,HIV/AIDS,1,Number,2023,11949.420892997565,24689.61998471896,5876.94560270157
+1,All Population,5,Prevalence,6,China,2,Female,11,30-34 years,298,HIV/AIDS,2,Percent,2023,0.0002354548197402,0.0004858484253091,0.0001157565132662
+1,All Population,5,Prevalence,6,China,2,Female,11,30-34 years,298,HIV/AIDS,3,Rate,2023,23.43403781908,48.418872650109996,11.52529204114
+1,All Population,5,Prevalence,6,China,2,Female,12,35-39 years,298,HIV/AIDS,1,Number,2023,13529.889646880005,27098.416385388635,6658.005993735324
+1,All Population,5,Prevalence,6,China,2,Female,12,35-39 years,298,HIV/AIDS,2,Percent,2023,0.0002362232908855,0.0004727826541363,0.0001162313080395
+1,All Population,5,Prevalence,6,China,2,Female,12,35-39 years,298,HIV/AIDS,3,Rate,2023,23.56737492049,47.202050820379995,11.59741339896
+1,All Population,5,Prevalence,6,China,2,Female,13,40-44 years,298,HIV/AIDS,1,Number,2023,9159.766578528088,18897.71609645926,4574.917275119543
+1,All Population,5,Prevalence,6,China,2,Female,13,40-44 years,298,HIV/AIDS,2,Percent,2023,0.0002074369556042,0.0004279610358514,0.0001035988750353
+1,All Population,5,Prevalence,6,China,2,Female,13,40-44 years,298,HIV/AIDS,3,Rate,2023,20.70963294634,42.72649969044,10.3435886401
+1,All Population,5,Prevalence,6,China,2,Female,14,45-49 years,298,HIV/AIDS,1,Number,2023,10640.023592337206,21396.373660629208,5450.047422742605
+1,All Population,5,Prevalence,6,China,2,Female,14,45-49 years,298,HIV/AIDS,2,Percent,2023,0.0002172656917574,0.0004371016814815,0.0001112614568369
+1,All Population,5,Prevalence,6,China,2,Female,14,45-49 years,298,HIV/AIDS,3,Rate,2023,21.69180320311,43.62076105179,11.11100507586
+1,All Population,5,Prevalence,1,Global,2,Female,8,15-19 years,298,HIV/AIDS,1,Number,2023,626443.4045827263,709154.059397434,570823.2175387564
+1,All Population,5,Prevalence,1,Global,2,Female,8,15-19 years,298,HIV/AIDS,2,Percent,2023,0.0020316512528112,0.0022920849187875,0.0018449988940682
+1,All Population,5,Prevalence,1,Global,2,Female,8,15-19 years,298,HIV/AIDS,3,Rate,2023,199.44166451804998,225.77437158934998,181.73378763132
+1,All Population,5,Prevalence,1,Global,2,Female,9,20-24 years,298,HIV/AIDS,1,Number,2023,1369022.2110667638,1537299.4508757377,1253640.3422182885
+1,All Population,5,Prevalence,1,Global,2,Female,9,20-24 years,298,HIV/AIDS,2,Percent,2023,0.0046544225902463,0.0052193212001741,0.0042630674885077
+1,All Population,5,Prevalence,1,Global,2,Female,9,20-24 years,298,HIV/AIDS,3,Rate,2023,461.7189136201,518.4724006881,422.80501528775005
+1,All Population,5,Prevalence,1,Global,2,Female,10,25-29 years,298,HIV/AIDS,1,Number,2023,2406584.661182825,2609357.313801932,2240416.086305581
+1,All Population,5,Prevalence,1,Global,2,Female,10,25-29 years,298,HIV/AIDS,2,Percent,2023,0.0083462288927035,0.009053149337578,0.0077653891495168
+1,All Population,5,Prevalence,1,Global,2,Female,10,25-29 years,298,HIV/AIDS,3,Rate,2023,830.96691221086,900.9820534795199,773.59075179589
+1,All Population,5,Prevalence,1,Global,2,Female,11,30-34 years,298,HIV/AIDS,1,Number,2023,3180556.658333676,3382674.3158787903,3001462.9930162583
+1,All Population,5,Prevalence,1,Global,2,Female,11,30-34 years,298,HIV/AIDS,2,Percent,2023,0.0108324288164471,0.0115273824024717,0.0102182648328066
+1,All Population,5,Prevalence,1,Global,2,Female,11,30-34 years,298,HIV/AIDS,3,Rate,2023,1080.29696062635,1148.94755063009,1019.4666208168401
+1,All Population,5,Prevalence,1,Global,2,Female,12,35-39 years,298,HIV/AIDS,1,Number,2023,3529827.933694827,3709116.0625328105,3350802.491002625
+1,All Population,5,Prevalence,1,Global,2,Female,12,35-39 years,298,HIV/AIDS,2,Percent,2023,0.0122627982475405,0.0128880256466047,0.0116376721786789
+1,All Population,5,Prevalence,1,Global,2,Female,12,35-39 years,298,HIV/AIDS,3,Rate,2023,1224.44303720575,1286.63533244874,1162.34186374779
+1,All Population,5,Prevalence,1,Global,2,Female,13,40-44 years,298,HIV/AIDS,1,Number,2023,3320973.480722084,3472770.933788957,3152425.1177033093
+1,All Population,5,Prevalence,1,Global,2,Female,13,40-44 years,298,HIV/AIDS,2,Percent,2023,0.0130295492253021,0.0136242643233933,0.0123716047684957
+1,All Population,5,Prevalence,1,Global,2,Female,13,40-44 years,298,HIV/AIDS,3,Rate,2023,1301.56054108581,1361.05320981564,1235.50283245209
+1,All Population,5,Prevalence,1,Global,2,Female,14,45-49 years,298,HIV/AIDS,1,Number,2023,2726552.696752751,2849826.609395484,2578280.40101586
+1,All Population,5,Prevalence,1,Global,2,Female,14,45-49 years,298,HIV/AIDS,2,Percent,2023,0.0116346950960591,0.0121579954267522,0.0110037843199171
+1,All Population,5,Prevalence,1,Global,2,Female,14,45-49 years,298,HIV/AIDS,3,Rate,2023,1162.13425148037,1214.67709665139,1098.93638494851
+1,All Population,5,Prevalence,6,China,2,Female,8,15-19 years,394,Syphilis,1,Number,2023,105024.47624724564,147961.03557034448,73560.57440218733
+1,All Population,5,Prevalence,6,China,2,Female,8,15-19 years,394,Syphilis,2,Percent,2023,0.0029064597630154,0.0041201333501861,0.0020505071688518
+1,All Population,5,Prevalence,6,China,2,Female,8,15-19 years,394,Syphilis,3,Rate,2023,280.29286731268996,394.8834061589,196.32094400373998
+1,All Population,5,Prevalence,6,China,2,Female,9,20-24 years,394,Syphilis,1,Number,2023,138776.94067714034,225098.20355347331,76578.41228809446
+1,All Population,5,Prevalence,6,China,2,Female,9,20-24 years,394,Syphilis,2,Percent,2023,0.0042762531460165,0.0069160862883805,0.0023706065213926
+1,All Population,5,Prevalence,6,China,2,Female,9,20-24 years,394,Syphilis,3,Rate,2023,421.22017574029,683.22521304316,232.43322791606002
+1,All Population,5,Prevalence,6,China,2,Female,10,25-29 years,394,Syphilis,1,Number,2023,210190.28014264503,339364.9690404746,117738.40695664252
+1,All Population,5,Prevalence,6,China,2,Female,10,25-29 years,394,Syphilis,2,Percent,2023,0.0058174490223816,0.0094134839718658,0.0032581016069054
+1,All Population,5,Prevalence,6,China,2,Female,10,25-29 years,394,Syphilis,3,Rate,2023,577.01436055281,931.62471866931,323.21547674083
+1,All Population,5,Prevalence,6,China,2,Female,11,30-34 years,394,Syphilis,1,Number,2023,269775.94157429,431613.1962898224,156997.50943292642
+1,All Population,5,Prevalence,6,China,2,Female,11,30-34 years,394,Syphilis,2,Percent,2023,0.0053155858780955,0.008506368167824,0.0030994550566555
+1,All Population,5,Prevalence,6,China,2,Female,11,30-34 years,394,Syphilis,3,Rate,2023,529.0582425827399,846.43766887467,307.8881902728
+1,All Population,5,Prevalence,6,China,2,Female,12,35-39 years,394,Syphilis,1,Number,2023,243104.40220752443,388841.7721733324,143564.6556508774
+1,All Population,5,Prevalence,6,China,2,Female,12,35-39 years,394,Syphilis,2,Percent,2023,0.0042444018553021,0.006792146308617,0.0025101243385995
+1,All Population,5,Prevalence,6,China,2,Female,12,35-39 years,394,Syphilis,3,Rate,2023,423.45745169986,677.31371568672,250.07166749779
+1,All Population,5,Prevalence,6,China,2,Female,13,40-44 years,394,Syphilis,1,Number,2023,159636.06726230407,262129.1481322432,93873.7842832522
+1,All Population,5,Prevalence,6,China,2,Female,13,40-44 years,394,Syphilis,2,Percent,2023,0.003615180244732,0.0059336124143594,0.0021275765949061
+1,All Population,5,Prevalence,6,China,2,Female,13,40-44 years,394,Syphilis,3,Rate,2023,360.92670371653,592.65685384204,212.24248446987
+1,All Population,5,Prevalence,6,China,2,Female,14,45-49 years,394,Syphilis,1,Number,2023,172346.8806195187,284318.2072230194,97715.7341347154
+1,All Population,5,Prevalence,6,China,2,Female,14,45-49 years,394,Syphilis,2,Percent,2023,0.003519264793104,0.0058064655251798,0.0019956580022369
+1,All Population,5,Prevalence,6,China,2,Female,14,45-49 years,394,Syphilis,3,Rate,2023,351.36337665289,579.6391845021,199.21294875934998
+1,All Population,5,Prevalence,6,China,2,Female,8,15-19 years,395,Chlamydial infection,1,Number,2023,184806.32818157872,277074.3845197337,96549.08137644158
+1,All Population,5,Prevalence,6,China,2,Female,8,15-19 years,395,Chlamydial infection,2,Percent,2023,0.0051147217355025,0.0076321160120808,0.0026578460296767
+1,All Population,5,Prevalence,6,China,2,Female,8,15-19 years,395,Chlamydial infection,3,Rate,2023,493.21736679361004,739.46547005962,257.6734473943
+1,All Population,5,Prevalence,6,China,2,Female,9,20-24 years,395,Chlamydial infection,1,Number,2023,663448.5261082147,833574.0668994981,487987.5076060624
+1,All Population,5,Prevalence,6,China,2,Female,9,20-24 years,395,Chlamydial infection,2,Percent,2023,0.0204437975156491,0.0256954958801994,0.0150170282028507
+1,All Population,5,Prevalence,6,China,2,Female,9,20-24 years,395,Chlamydial infection,3,Rate,2023,2013.7200272492598,2530.09046919993,1481.1551739787799
+1,All Population,5,Prevalence,6,China,2,Female,10,25-29 years,395,Chlamydial infection,1,Number,2023,1151516.914888813,1408507.9474441689,876749.4113640522
+1,All Population,5,Prevalence,6,China,2,Female,10,25-29 years,395,Chlamydial infection,2,Percent,2023,0.0318693533878397,0.0390500634718068,0.0242403182365887
+1,All Population,5,Prevalence,6,China,2,Female,10,25-29 years,395,Chlamydial infection,3,Rate,2023,3161.14425395599,3866.63604081265,2406.85249869767
+1,All Population,5,Prevalence,6,China,2,Female,11,30-34 years,395,Chlamydial infection,1,Number,2023,1546570.229058528,1900873.1346208665,1242853.8734437623
+1,All Population,5,Prevalence,6,China,2,Female,11,30-34 years,395,Chlamydial infection,2,Percent,2023,0.0304730321427986,0.037425106817129,0.0245225069418699
+1,All Population,5,Prevalence,6,China,2,Female,11,30-34 years,395,Chlamydial infection,3,Rate,2023,3032.9825656124,3727.80683891459,2437.36369608865
+1,All Population,5,Prevalence,6,China,2,Female,12,35-39 years,395,Chlamydial infection,1,Number,2023,1159559.911076922,1471025.630718029,840187.3617054902
+1,All Population,5,Prevalence,6,China,2,Female,12,35-39 years,395,Chlamydial infection,2,Percent,2023,0.0202451532404099,0.0256879503529871,0.014660334771765
+1,All Population,5,Prevalence,6,China,2,Female,12,35-39 years,395,Chlamydial infection,3,Rate,2023,2019.8082822819201,2562.34259566099,1463.50126080615
+1,All Population,5,Prevalence,6,China,2,Female,13,40-44 years,395,Chlamydial infection,1,Number,2023,196684.944408438,246713.55959903827,154723.82985428203
+1,All Population,5,Prevalence,6,China,2,Female,13,40-44 years,395,Chlamydial infection,2,Percent,2023,0.0044542449489815,0.005586482118008,0.0035027508774168
+1,All Population,5,Prevalence,6,China,2,Female,13,40-44 years,395,Chlamydial infection,3,Rate,2023,444.69179098081,557.80321675013,349.82045632548
+1,All Population,5,Prevalence,6,China,2,Female,14,45-49 years,395,Chlamydial infection,1,Number,2023,179658.76489359906,253963.31274414732,90427.11202400012
+1,All Population,5,Prevalence,6,China,2,Female,14,45-49 years,395,Chlamydial infection,2,Percent,2023,0.0036685823114722,0.0051833042046211,0.0018460748144269
+1,All Population,5,Prevalence,6,China,2,Female,14,45-49 years,395,Chlamydial infection,3,Rate,2023,366.27010626124,517.7546979149299,184.35364369527
+1,All Population,5,Prevalence,6,China,2,Female,8,15-19 years,396,Gonococcal infection,1,Number,2023,410495.3329869239,668349.5909208909,227510.742675079
+1,All Population,5,Prevalence,6,China,2,Female,8,15-19 years,396,Gonococcal infection,2,Percent,2023,0.0113595758103398,0.0185826278795928,0.0063069080890665
+1,All Population,5,Prevalence,6,China,2,Female,8,15-19 years,396,Gonococcal infection,3,Rate,2023,1095.54380095659,1783.71394840822,607.18834968253
+1,All Population,5,Prevalence,6,China,2,Female,9,20-24 years,396,Gonococcal infection,1,Number,2023,718478.4715024597,1046901.1282041244,476302.6191084759
+1,All Population,5,Prevalence,6,China,2,Female,9,20-24 years,396,Gonococcal infection,2,Percent,2023,0.0221400463440687,0.0321728730033111,0.0146551065679653
+1,All Population,5,Prevalence,6,China,2,Female,9,20-24 years,396,Gonococcal infection,3,Rate,2023,2180.74866440498,3177.58753762101,1445.6888294806
+1,All Population,5,Prevalence,6,China,2,Female,10,25-29 years,396,Gonococcal infection,1,Number,2023,566464.9970361413,894575.6694825866,318825.01465231384
+1,All Population,5,Prevalence,6,China,2,Female,10,25-29 years,396,Gonococcal infection,2,Percent,2023,0.0156770053655695,0.0247478460548634,0.0088374195405535
+1,All Population,5,Prevalence,6,China,2,Female,10,25-29 years,396,Gonococcal infection,3,Rate,2023,1555.0597193102399,2455.78914278195,875.2384355404
+1,All Population,5,Prevalence,6,China,2,Female,11,30-34 years,396,Gonococcal infection,1,Number,2023,520105.6798491774,889347.0219378336,281369.8919470324
+1,All Population,5,Prevalence,6,China,2,Female,11,30-34 years,396,Gonococcal infection,2,Percent,2023,0.0102477768743482,0.017505626658571,0.0055479376569459
+1,All Population,5,Prevalence,6,China,2,Female,11,30-34 years,396,Gonococcal infection,3,Rate,2023,1019.98048948532,1744.10056629551,551.79516631656
+1,All Population,5,Prevalence,6,China,2,Female,12,35-39 years,396,Gonococcal infection,1,Number,2023,906265.4563768656,1456435.651361641,576649.1344475023
+1,All Population,5,Prevalence,6,China,2,Female,12,35-39 years,396,Gonococcal infection,2,Percent,2023,0.0158225474405661,0.0254200358201327,0.0100765562423575
+1,All Population,5,Prevalence,6,China,2,Female,12,35-39 years,396,Gonococcal infection,3,Rate,2023,1578.60103410782,2536.92867710375,1004.45064252528
+1,All Population,5,Prevalence,6,China,2,Female,13,40-44 years,396,Gonococcal infection,1,Number,2023,356906.43134113244,560390.7358754261,233876.48071077708
+1,All Population,5,Prevalence,6,China,2,Female,13,40-44 years,396,Gonococcal infection,2,Percent,2023,0.00808273502096,0.012686794036981,0.0052968075564452
+1,All Population,5,Prevalence,6,China,2,Female,13,40-44 years,396,Gonococcal infection,3,Rate,2023,806.9420902703799,1267.0067896402202,528.77942126364
+1,All Population,5,Prevalence,6,China,2,Female,14,45-49 years,396,Gonococcal infection,1,Number,2023,172624.55428763642,279326.7124416498,107671.2190865324
+1,All Population,5,Prevalence,6,China,2,Female,14,45-49 years,396,Gonococcal infection,2,Percent,2023,0.0035249496107445,0.0057045729331584,0.0022003088874927
+1,All Population,5,Prevalence,6,China,2,Female,14,45-49 years,396,Gonococcal infection,3,Rate,2023,351.92946962358,569.46303014048,219.50918386563
+1,All Population,5,Prevalence,6,China,2,Female,8,15-19 years,397,Trichomoniasis,1,Number,2023,51941.35569668296,103234.93761123906,25374.58387832607
+1,All Population,5,Prevalence,6,China,2,Female,8,15-19 years,397,Trichomoniasis,2,Percent,2023,0.0014377901088344,0.0028594159479481,0.0006966721984098
+1,All Population,5,Prevalence,6,China,2,Female,8,15-19 years,397,Trichomoniasis,3,Rate,2023,138.62284336517,275.51688619499,67.72054597424
+1,All Population,5,Prevalence,6,China,2,Female,9,20-24 years,397,Trichomoniasis,1,Number,2023,237518.40311053308,411212.7457444051,131811.33142582775
+1,All Population,5,Prevalence,6,China,2,Female,9,20-24 years,397,Trichomoniasis,2,Percent,2023,0.0073191957622547,0.0126223786942828,0.0040505520784627
+1,All Population,5,Prevalence,6,China,2,Female,9,20-24 years,397,Trichomoniasis,3,Rate,2023,720.9233970111,1248.12597960403,400.0779374213
+1,All Population,5,Prevalence,6,China,2,Female,10,25-29 years,397,Trichomoniasis,1,Number,2023,610025.6291687998,1020174.106522258,315134.24925122946
+1,All Population,5,Prevalence,6,China,2,Female,10,25-29 years,397,Trichomoniasis,2,Percent,2023,0.0168829248014134,0.0282007293207475,0.00873308327384
+1,All Population,5,Prevalence,6,China,2,Female,10,25-29 years,397,Trichomoniasis,3,Rate,2023,1674.64236736725,2800.58197423779,865.10654629979
+1,All Population,5,Prevalence,6,China,2,Female,11,30-34 years,397,Trichomoniasis,1,Number,2023,1561937.6328032776,2859239.8443367663,755167.6185796192
+1,All Population,5,Prevalence,6,China,2,Female,11,30-34 years,397,Trichomoniasis,2,Percent,2023,0.0307746000312844,0.0562921800013419,0.014895960296267
+1,All Population,5,Prevalence,6,China,2,Female,11,30-34 years,397,Trichomoniasis,3,Rate,2023,3063.11961775579,5607.26207956092,1480.9610182793301
+1,All Population,5,Prevalence,6,China,2,Female,12,35-39 years,397,Trichomoniasis,1,Number,2023,2975807.199511274,4496181.928543583,1911814.9627814884
+1,All Population,5,Prevalence,6,China,2,Female,12,35-39 years,397,Trichomoniasis,2,Percent,2023,0.0519546479389647,0.078504979781166,0.0333979739165967
+1,All Population,5,Prevalence,6,China,2,Female,12,35-39 years,397,Trichomoniasis,3,Rate,2023,5183.48381194453,7831.7863623660805,3330.14246105685
+1,All Population,5,Prevalence,6,China,2,Female,13,40-44 years,397,Trichomoniasis,1,Number,2023,1775537.3912222164,2636485.013270669,1102026.4996927902
+1,All Population,5,Prevalence,6,China,2,Female,13,40-44 years,397,Trichomoniasis,2,Percent,2023,0.0402092915482179,0.0596868599634026,0.0249532832918678
+1,All Population,5,Prevalence,6,China,2,Female,13,40-44 years,397,Trichomoniasis,3,Rate,2023,4014.3738750862003,5960.92012010208,2491.6098145216397
+1,All Population,5,Prevalence,6,China,2,Female,14,45-49 years,397,Trichomoniasis,1,Number,2023,1375577.667106639,2045092.9792445928,894242.3008233854
+1,All Population,5,Prevalence,6,China,2,Female,14,45-49 years,397,Trichomoniasis,2,Percent,2023,0.0280887117825676,0.0417780953753848,0.018253929882458
+1,All Population,5,Prevalence,6,China,2,Female,14,45-49 years,397,Trichomoniasis,3,Rate,2023,2804.38852287628,4169.32857835048,1823.09069496195
+1,All Population,5,Prevalence,6,China,2,Female,8,15-19 years,398,Genital herpes,1,Number,2023,1256954.1650456656,1686115.007878289,884278.9643115394
+1,All Population,5,Prevalence,6,China,2,Female,8,15-19 years,398,Genital herpes,2,Percent,2023,0.0347835170100075,0.0468513782932982,0.0246256581815862
+1,All Population,5,Prevalence,6,China,2,Female,8,15-19 years,398,Genital herpes,3,Rate,2023,3354.60170419577,4499.96064788336,2359.99354881504
+1,All Population,5,Prevalence,6,China,2,Female,9,20-24 years,398,Genital herpes,1,Number,2023,2670364.358055784,3502462.038376512,1966020.1026648085
+1,All Population,5,Prevalence,6,China,2,Female,9,20-24 years,398,Genital herpes,2,Percent,2023,0.0822791657793947,0.1083618657207332,0.060539468074018
+1,All Population,5,Prevalence,6,China,2,Female,9,20-24 years,398,Genital herpes,3,Rate,2023,8105.17466880686,10630.78396259584,5967.32662582631
+1,All Population,5,Prevalence,6,China,2,Female,10,25-29 years,398,Genital herpes,1,Number,2023,4352773.718488555,5390643.571479449,3452393.533171848
+1,All Population,5,Prevalence,6,China,2,Female,10,25-29 years,398,Genital herpes,2,Percent,2023,0.1204671948994111,0.1491807527801969,0.0953782492490997
+1,All Population,5,Prevalence,6,China,2,Female,10,25-29 years,398,Genital herpes,3,Rate,2023,11949.23448458363,14798.39482232223,9477.51078483705
+1,All Population,5,Prevalence,6,China,2,Female,11,30-34 years,398,Genital herpes,1,Number,2023,7280457.412544224,8637473.35924085,6008954.058411519
+1,All Population,5,Prevalence,6,China,2,Female,11,30-34 years,398,Genital herpes,2,Percent,2023,0.143448916334867,0.1702701094447045,0.118218986636042
+1,All Population,5,Prevalence,6,China,2,Female,11,30-34 years,398,Genital herpes,3,Rate,2023,14277.72239956559,16938.969609848682,11784.17413855335
+1,All Population,5,Prevalence,6,China,2,Female,12,35-39 years,398,Genital herpes,1,Number,2023,8777860.400468232,10351169.49459728,7315589.381520039
+1,All Population,5,Prevalence,6,China,2,Female,12,35-39 years,398,Genital herpes,2,Percent,2023,0.1532544789972896,0.1807085872991644,0.1278855717152854
+1,All Population,5,Prevalence,6,China,2,Female,12,35-39 years,398,Genital herpes,3,Rate,2023,15289.93454172993,18030.44213306258,12742.841384404941
+1,All Population,5,Prevalence,6,China,2,Female,13,40-44 years,398,Genital herpes,1,Number,2023,6748703.211286886,7981924.542403424,5605623.502346341
+1,All Population,5,Prevalence,6,China,2,Female,13,40-44 years,398,Genital herpes,2,Percent,2023,0.1528341014619944,0.1807406594408944,0.1270158707087502
+1,All Population,5,Prevalence,6,China,2,Female,13,40-44 years,398,Genital herpes,3,Rate,2023,15258.376419463299,18046.60916426932,12673.94798478339
+1,All Population,5,Prevalence,6,China,2,Female,14,45-49 years,398,Genital herpes,1,Number,2023,7336821.429534877,8656182.917186711,6080728.569309485
+1,All Population,5,Prevalence,6,China,2,Female,14,45-49 years,398,Genital herpes,2,Percent,2023,0.1498147912187132,0.1766709953958315,0.1241665114571832
+1,All Population,5,Prevalence,6,China,2,Female,14,45-49 years,398,Genital herpes,3,Rate,2023,14957.5689569445,17647.349622894308,12396.77396505411
+1,All Population,5,Prevalence,1,Global,2,Female,8,15-19 years,394,Syphilis,1,Number,2023,2487772.989018624,3529396.951973746,1758277.895506076
+1,All Population,5,Prevalence,1,Global,2,Female,8,15-19 years,394,Syphilis,2,Percent,2023,0.0080679211020652,0.0114953549337712,0.0056861168997367
+1,All Population,5,Prevalence,1,Global,2,Female,8,15-19 years,394,Syphilis,3,Rate,2023,792.03577249476,1123.65905315176,559.7853973714
+1,All Population,5,Prevalence,1,Global,2,Female,9,20-24 years,394,Syphilis,1,Number,2023,4183277.889796428,6534113.558809236,2432066.609520905
+1,All Population,5,Prevalence,1,Global,2,Female,9,20-24 years,394,Syphilis,2,Percent,2023,0.0142220976489889,0.0221872876419459,0.0082782458503157
+1,All Population,5,Prevalence,1,Global,2,Female,9,20-24 years,394,Syphilis,3,Rate,2023,1410.85988746869,2203.70698843004,820.2431952690599
+1,All Population,5,Prevalence,1,Global,2,Female,10,25-29 years,394,Syphilis,1,Number,2023,4958482.219500329,7604824.001278506,2970627.931707197
+1,All Population,5,Prevalence,1,Global,2,Female,10,25-29 years,394,Syphilis,2,Percent,2023,0.0171965306597827,0.0263398096092642,0.0102882912116703
+1,All Population,5,Prevalence,1,Global,2,Female,10,25-29 years,394,Syphilis,3,Rate,2023,1712.10875131462,2625.86113016424,1025.72477900063
+1,All Population,5,Prevalence,1,Global,2,Female,11,30-34 years,394,Syphilis,1,Number,2023,3998476.521555184,6272656.353631959,2429541.464771998
+1,All Population,5,Prevalence,1,Global,2,Female,11,30-34 years,394,Syphilis,2,Percent,2023,0.0136181443287741,0.0213651571813335,0.0082889068785816
+1,All Population,5,Prevalence,1,Global,2,Female,11,30-34 years,394,Syphilis,3,Rate,2023,1358.1088147113699,2130.54893272437,825.2097170575
+1,All Population,5,Prevalence,1,Global,2,Female,12,35-39 years,394,Syphilis,1,Number,2023,2789152.156239823,4258123.134133975,1705088.3696504228
+1,All Population,5,Prevalence,1,Global,2,Female,12,35-39 years,394,Syphilis,2,Percent,2023,0.0096896234715311,0.0147968623628162,0.005926626446491
+1,All Population,5,Prevalence,1,Global,2,Female,12,35-39 years,394,Syphilis,3,Rate,2023,967.51399829296,1477.07744430974,591.4689387858
+1,All Population,5,Prevalence,1,Global,2,Female,13,40-44 years,394,Syphilis,1,Number,2023,1859375.4632693168,2957604.084879484,1122810.0709325648
+1,All Population,5,Prevalence,1,Global,2,Female,13,40-44 years,394,Syphilis,2,Percent,2023,0.0072950941414409,0.0116038868636639,0.0044052505615571
+1,All Population,5,Prevalence,1,Global,2,Female,13,40-44 years,394,Syphilis,3,Rate,2023,728.7290151827,1159.14830256227,440.05328315414005
+1,All Population,5,Prevalence,1,Global,2,Female,14,45-49 years,394,Syphilis,1,Number,2023,1349972.4290504442,2127812.600977648,823954.6613990775
+1,All Population,5,Prevalence,1,Global,2,Female,14,45-49 years,394,Syphilis,2,Percent,2023,0.0057605880363169,0.0090807469033809,0.0035164955363058
+1,All Population,5,Prevalence,1,Global,2,Female,14,45-49 years,394,Syphilis,3,Rate,2023,575.39661720902,906.93420569963,351.19289453645
+1,All Population,5,Prevalence,1,Global,2,Female,8,15-19 years,395,Chlamydial infection,1,Number,2023,3074213.32759645,4098827.451482901,2129388.801323987
+1,All Population,5,Prevalence,1,Global,2,Female,8,15-19 years,395,Chlamydial infection,2,Percent,2023,0.0099701312432613,0.0133165055129294,0.0069429497419459
+1,All Population,5,Prevalence,1,Global,2,Female,8,15-19 years,395,Chlamydial infection,3,Rate,2023,978.74160483472,1304.94943919246,677.93649647416
+1,All Population,5,Prevalence,1,Global,2,Female,9,20-24 years,395,Chlamydial infection,1,Number,2023,8769545.074415319,10875647.777447945,6570211.342056025
+1,All Population,5,Prevalence,1,Global,2,Female,9,20-24 years,395,Chlamydial infection,2,Percent,2023,0.0298148838578483,0.0368721202687205,0.0223188450581434
+1,All Population,5,Prevalence,1,Global,2,Female,9,20-24 years,395,Chlamydial infection,3,Rate,2023,2957.6326753285202,3667.94069236124,2215.88139227102
+1,All Population,5,Prevalence,1,Global,2,Female,10,25-29 years,395,Chlamydial infection,1,Number,2023,10908726.54727756,13862737.308409758,7940141.129897601
+1,All Population,5,Prevalence,1,Global,2,Female,10,25-29 years,395,Chlamydial infection,2,Percent,2023,0.0378316363919048,0.0480335911094075,0.0275880660844387
+1,All Population,5,Prevalence,1,Global,2,Female,10,25-29 years,395,Chlamydial infection,3,Rate,2023,3766.66192607103,4786.64898092462,2741.64240454628
+1,All Population,5,Prevalence,1,Global,2,Female,11,30-34 years,395,Chlamydial infection,1,Number,2023,9888242.313165491,11565991.409305746,8325949.409469932
+1,All Population,5,Prevalence,1,Global,2,Female,11,30-34 years,395,Chlamydial infection,2,Percent,2023,0.0336775879490384,0.0393802731405323,0.0283429629797757
+1,All Population,5,Prevalence,1,Global,2,Female,11,30-34 years,395,Chlamydial infection,3,Rate,2023,3358.60645301195,3928.46495388315,2827.96340628356
+1,All Population,5,Prevalence,1,Global,2,Female,12,35-39 years,395,Chlamydial infection,1,Number,2023,6994205.264158029,8011670.413263525,5893669.274415456
+1,All Population,5,Prevalence,1,Global,2,Female,12,35-39 years,395,Chlamydial infection,2,Percent,2023,0.0242982610362205,0.0278405816105916,0.0204929055189821
+1,All Population,5,Prevalence,1,Global,2,Female,12,35-39 years,395,Chlamydial infection,3,Rate,2023,2426.1822664885,2779.12528264217,2044.42325297644
+1,All Population,5,Prevalence,1,Global,2,Female,13,40-44 years,395,Chlamydial infection,1,Number,2023,4284887.2549429815,4983635.277551573,3690541.305956838
+1,All Population,5,Prevalence,1,Global,2,Female,13,40-44 years,395,Chlamydial infection,2,Percent,2023,0.0168114072548355,0.0195576921697255,0.0144790874982073
+1,All Population,5,Prevalence,1,Global,2,Female,13,40-44 years,395,Chlamydial infection,3,Rate,2023,1679.33896684494,1953.19326278208,1446.40207666948
+1,All Population,5,Prevalence,1,Global,2,Female,14,45-49 years,395,Chlamydial infection,1,Number,2023,2805428.9234819165,3780906.591903199,2114430.99643433
+1,All Population,5,Prevalence,1,Global,2,Female,14,45-49 years,395,Chlamydial infection,2,Percent,2023,0.0119712969270687,0.0161363837072054,0.0090220889606286
+1,All Population,5,Prevalence,1,Global,2,Female,14,45-49 years,395,Chlamydial infection,3,Rate,2023,1195.75354107586,1611.52984768336,901.2305855209099
+1,All Population,5,Prevalence,1,Global,2,Female,8,15-19 years,396,Gonococcal infection,1,Number,2023,2467905.7723333663,3299525.9741915674,1738526.934450059
+1,All Population,5,Prevalence,1,Global,2,Female,8,15-19 years,396,Gonococcal infection,2,Percent,2023,0.0080037475566331,0.0106810940253355,0.0056196354645473
+1,All Population,5,Prevalence,1,Global,2,Female,8,15-19 years,396,Gonococcal infection,3,Rate,2023,785.7106188798301,1050.47470784955,553.49725622404
+1,All Population,5,Prevalence,1,Global,2,Female,9,20-24 years,396,Gonococcal infection,1,Number,2023,3813549.4356953055,5102746.276861183,2677979.578867968
+1,All Population,5,Prevalence,1,Global,2,Female,9,20-24 years,396,Gonococcal infection,2,Percent,2023,0.0129658949818463,0.0173213833390333,0.0091007339195272
+1,All Population,5,Prevalence,1,Global,2,Female,9,20-24 years,396,Gonococcal infection,3,Rate,2023,1286.16459853763,1720.9614631420097,903.18024927313
+1,All Population,5,Prevalence,1,Global,2,Female,10,25-29 years,396,Gonococcal infection,1,Number,2023,2642479.004663309,3719381.73167364,1803618.7186673288
+1,All Population,5,Prevalence,1,Global,2,Female,10,25-29 years,396,Gonococcal infection,2,Percent,2023,0.009164348339379,0.0129004003833256,0.006258355546685
+1,All Population,5,Prevalence,1,Global,2,Female,10,25-29 years,396,Gonococcal infection,3,Rate,2023,912.4186048821,1284.26113685245,622.7694797656
+1,All Population,5,Prevalence,1,Global,2,Female,11,30-34 years,396,Gonococcal infection,1,Number,2023,2065379.955769,2957145.1028562854,1517028.6360394347
+1,All Population,5,Prevalence,1,Global,2,Female,11,30-34 years,396,Gonococcal infection,2,Percent,2023,0.0070343126061335,0.0100819399932415,0.005167133873552
+1,All Population,5,Prevalence,1,Global,2,Female,11,30-34 years,396,Gonococcal infection,3,Rate,2023,701.51986851408,1004.41375832004,515.26874089869
+1,All Population,5,Prevalence,1,Global,2,Female,12,35-39 years,396,Gonococcal infection,1,Number,2023,2227367.587563955,3100290.494665292,1727944.945364037
+1,All Population,5,Prevalence,1,Global,2,Female,12,35-39 years,396,Gonococcal infection,2,Percent,2023,0.0077379452965273,0.0107642900108439,0.0060029776574237
+1,All Population,5,Prevalence,1,Global,2,Female,12,35-39 years,396,Gonococcal infection,3,Rate,2023,772.6395691576,1075.44310397434,599.39753346877
+1,All Population,5,Prevalence,1,Global,2,Female,13,40-44 years,396,Gonococcal infection,1,Number,2023,1272803.525573355,1552969.5829728923,1052972.892410674
+1,All Population,5,Prevalence,1,Global,2,Female,13,40-44 years,396,Gonococcal infection,2,Percent,2023,0.0049937405324505,0.0060906985290294,0.0041304795111163
+1,All Population,5,Prevalence,1,Global,2,Female,13,40-44 years,396,Gonococcal infection,3,Rate,2023,498.83892631415,608.64199682332,412.68259910848
+1,All Population,5,Prevalence,1,Global,2,Female,14,45-49 years,396,Gonococcal infection,1,Number,2023,565230.9759441613,889337.4723590026,333216.45895826624
+1,All Population,5,Prevalence,1,Global,2,Female,14,45-49 years,396,Gonococcal infection,2,Percent,2023,0.002411948325894,0.0037949944325991,0.0014218118849857
+1,All Population,5,Prevalence,1,Global,2,Female,14,45-49 years,396,Gonococcal infection,3,Rate,2023,240.91750653661998,379.06090683091,142.02632524711
+1,All Population,5,Prevalence,1,Global,2,Female,8,15-19 years,397,Trichomoniasis,1,Number,2023,2502325.767851198,4572530.650419965,1324001.2242671151
+1,All Population,5,Prevalence,1,Global,2,Female,8,15-19 years,397,Trichomoniasis,2,Percent,2023,0.0081151662288362,0.0148412556885485,0.0042877195784184
+1,All Population,5,Prevalence,1,Global,2,Female,8,15-19 years,397,Trichomoniasis,3,Rate,2023,796.6689610837101,1455.76299041257,421.52412502077993
+1,All Population,5,Prevalence,1,Global,2,Female,9,20-24 years,397,Trichomoniasis,1,Number,2023,8892787.18953532,14870140.364220904,5153671.552864472
+1,All Population,5,Prevalence,1,Global,2,Female,9,20-24 years,397,Trichomoniasis,2,Percent,2023,0.0302336251023742,0.0505275963637291,0.0175169743195267
+1,All Population,5,Prevalence,1,Global,2,Female,9,20-24 years,397,Trichomoniasis,3,Rate,2023,2999.1975345729197,5015.13050617093,1738.1366140796401
+1,All Population,5,Prevalence,1,Global,2,Female,10,25-29 years,397,Trichomoniasis,1,Number,2023,16212704.322235746,26479189.082328647,9073923.099382397
+1,All Population,5,Prevalence,1,Global,2,Female,10,25-29 years,397,Trichomoniasis,2,Percent,2023,0.0562248658723781,0.0918002988159628,0.0314786171196156
+1,All Population,5,Prevalence,1,Global,2,Female,10,25-29 years,397,Trichomoniasis,3,Rate,2023,5598.066449328419,9142.96943070174,3133.1247062077896
+1,All Population,5,Prevalence,1,Global,2,Female,11,30-34 years,397,Trichomoniasis,1,Number,2023,22243196.10658872,35153819.78412894,11898607.363303322
+1,All Population,5,Prevalence,1,Global,2,Female,11,30-34 years,397,Trichomoniasis,2,Percent,2023,0.0757547166152313,0.1197758308398593,0.0405501353258178
+1,All Population,5,Prevalence,1,Global,2,Female,11,30-34 years,397,Trichomoniasis,3,Rate,2023,7555.047662993999,11940.22579905793,4041.4401474606398
+1,All Population,5,Prevalence,1,Global,2,Female,12,35-39 years,397,Trichomoniasis,1,Number,2023,23118169.42523121,35005701.284669995,15801003.7674932
+1,All Population,5,Prevalence,1,Global,2,Female,12,35-39 years,397,Trichomoniasis,2,Percent,2023,0.080312825279349,0.1216857899877441,0.0549162026601883
+1,All Population,5,Prevalence,1,Global,2,Female,12,35-39 years,397,Trichomoniasis,3,Rate,2023,8019.3375193893,12142.9395442663,5481.12525805674
+1,All Population,5,Prevalence,1,Global,2,Female,13,40-44 years,397,Trichomoniasis,1,Number,2023,16079815.684227468,23315322.466051124,10978988.77550014
+1,All Population,5,Prevalence,1,Global,2,Female,13,40-44 years,397,Trichomoniasis,2,Percent,2023,0.0630872753833576,0.0914788778284299,0.043078948516397
+1,All Population,5,Prevalence,1,Global,2,Female,13,40-44 years,397,Trichomoniasis,3,Rate,2023,6302.0237060046,9137.77357773582,4302.900536293329
+1,All Population,5,Prevalence,1,Global,2,Female,14,45-49 years,397,Trichomoniasis,1,Number,2023,10872690.017547851,15280585.336587047,7358666.219474552
+1,All Population,5,Prevalence,1,Global,2,Female,14,45-49 years,397,Trichomoniasis,2,Percent,2023,0.0463957514017175,0.0651936749690704,0.0314044100560013
+1,All Population,5,Prevalence,1,Global,2,Female,14,45-49 years,397,Trichomoniasis,3,Rate,2023,4634.24950127304,6513.01976428548,3136.47268547124
+1,All Population,5,Prevalence,1,Global,2,Female,8,15-19 years,398,Genital herpes,1,Number,2023,19850228.602055453,25855734.136827867,14663008.120880509
+1,All Population,5,Prevalence,1,Global,2,Female,8,15-19 years,398,Genital herpes,2,Percent,2023,0.0643732053206015,0.0834595430792851,0.0475152434695938
+1,All Population,5,Prevalence,1,Global,2,Female,8,15-19 years,398,Genital herpes,3,Rate,2023,6319.74509508149,8231.72630737508,4668.28244192005
+1,All Population,5,Prevalence,1,Global,2,Female,9,20-24 years,398,Genital herpes,1,Number,2023,41513343.33284372,52382188.96561473,31953174.838276453
+1,All Population,5,Prevalence,1,Global,2,Female,9,20-24 years,398,Genital herpes,2,Percent,2023,0.1411331558394787,0.1778816943373893,0.1085345015932306
+1,All Population,5,Prevalence,1,Global,2,Female,9,20-24 years,398,Genital herpes,3,Rate,2023,14000.86545669941,17666.51204541126,10776.58569289837
+1,All Population,5,Prevalence,1,Global,2,Female,10,25-29 years,398,Genital herpes,1,Number,2023,54620504.34109076,65286855.08545904,44428132.06527147
+1,All Population,5,Prevalence,1,Global,2,Female,10,25-29 years,398,Genital herpes,2,Percent,2023,0.1894261166924572,0.2262418588486953,0.1540960659421439
+1,All Population,5,Prevalence,1,Global,2,Female,10,25-29 years,398,Genital herpes,3,Rate,2023,18859.8525403251,22542.8247978851,15340.53977533039
+1,All Population,5,Prevalence,1,Global,2,Female,11,30-34 years,398,Genital herpes,1,Number,2023,61358566.89085713,71196373.74634972,51521382.74805853
+1,All Population,5,Prevalence,1,Global,2,Female,11,30-34 years,398,Genital herpes,2,Percent,2023,0.2089753037634822,0.2424625137026219,0.1754340930517037
+1,All Population,5,Prevalence,1,Global,2,Female,11,30-34 years,398,Genital herpes,3,Rate,2023,20840.84028086759,24182.31599939345,17499.57607079852
+1,All Population,5,Prevalence,1,Global,2,Female,12,35-39 years,398,Genital herpes,1,Number,2023,61614904.410232045,71449286.87521039,52581349.01511951
+1,All Population,5,Prevalence,1,Global,2,Female,12,35-39 years,398,Genital herpes,2,Percent,2023,0.214052999014852,0.2481469474612513,0.182764361263044
+1,All Population,5,Prevalence,1,Global,2,Female,12,35-39 years,398,Genital herpes,3,Rate,2023,21373.26297778949,24784.65904599856,18239.6615069722
+1,All Population,5,Prevalence,1,Global,2,Female,13,40-44 years,398,Genital herpes,1,Number,2023,54284143.85370466,63208713.065894455,46212052.21978456
+1,All Population,5,Prevalence,1,Global,2,Female,13,40-44 years,398,Genital herpes,2,Percent,2023,0.2129789344751741,0.2479228873856827,0.1813451312766648
+1,All Population,5,Prevalence,1,Global,2,Female,13,40-44 years,398,Genital herpes,3,Rate,2023,21275.117087428618,24772.84665383572,18111.49171802192
+1,All Population,5,Prevalence,1,Global,2,Female,14,45-49 years,398,Genital herpes,1,Number,2023,48018461.18664286,55928373.06997264,40839489.92054795
+1,All Population,5,Prevalence,1,Global,2,Female,14,45-49 years,398,Genital herpes,2,Percent,2023,0.2049033155809342,0.2385968983066131,0.1742924990881595
+1,All Population,5,Prevalence,1,Global,2,Female,14,45-49 years,398,Genital herpes,3,Rate,2023,20466.83290399611,23838.26215851117,17406.95131481629
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,394,Syphilis,1,Number,2023,31526.38986442552,52879.24466323715,16361.36157879314
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,394,Syphilis,2,Percent,2023,0.000222625368187,0.0003931892233897,0.0001043728729154
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,394,Syphilis,3,Rate,2023,84.13869344432,141.12591309758,43.66575405968
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,394,Syphilis,1,Number,2023,47609.06341073166,77829.0012831383,25166.226100823173
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,394,Syphilis,2,Percent,2023,0.0003520134970803,0.0006213151960151,0.0001696201737749
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,394,Syphilis,3,Rate,2023,144.50454058757,236.22905533307,76.38532834911001
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,394,Syphilis,1,Number,2023,53419.91662494474,91274.16440826916,27488.581577076417
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,394,Syphilis,2,Percent,2023,0.0003374907334175,0.0005928675626802,0.0001642753703507
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,394,Syphilis,3,Rate,2023,146.64835600965,250.56583765571003,75.4616546038
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,394,Syphilis,1,Number,2023,56826.88824680531,94420.59987911736,27263.783430028183
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,394,Syphilis,2,Percent,2023,0.0002743189419654,0.0004756759402697,0.0001268113120911
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,394,Syphilis,3,Rate,2023,111.44334610364,185.16846366709,53.46707072348
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,394,Syphilis,1,Number,2023,49904.27069510514,82907.03446409664,25937.32612170952
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,394,Syphilis,2,Percent,2023,0.0002399733082356,0.0004249075503591,0.000119329818586
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,394,Syphilis,3,Rate,2023,86.92699558541,144.41368080282,45.17957685534
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,394,Syphilis,1,Number,2023,36958.52584612868,65267.14887692372,17806.38490894285
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,394,Syphilis,2,Percent,2023,0.0002414670106683,0.0004334121091652,0.000121845722609
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,394,Syphilis,3,Rate,2023,83.56080888628999,147.56475343643,40.25907127699
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,394,Syphilis,1,Number,2023,42128.94035072888,77230.08527970033,20746.909427622813
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,394,Syphilis,2,Percent,2023,0.0002591736433475,0.0004347605159453,0.0001228535326332
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,394,Syphilis,3,Rate,2023,85.88821963723,157.44888126506,42.29669910704
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,395,Chlamydial infection,1,Number,2023,218472.97070424788,327909.41243079223,113931.3739497846
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,395,Chlamydial infection,2,Percent,2023,0.0015405799513338,0.0024638564193361,0.0008195636889764
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,395,Chlamydial infection,3,Rate,2023,583.06803877654,875.1357084864001,304.06389655379996
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,395,Chlamydial infection,1,Number,2023,784005.3036895622,988034.7456981788,573476.9218933191
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,395,Chlamydial infection,2,Percent,2023,0.005792731491617,0.007808231682066,0.003835661233755
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,395,Chlamydial infection,3,Rate,2023,2379.63778557223,2998.91442475829,1740.6353580375198
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,395,Chlamydial infection,1,Number,2023,1348709.870024087,1657466.589557391,1026084.5238857588
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,395,Chlamydial infection,2,Percent,2023,0.0085203450108552,0.0113480126406076,0.0059564893146702
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,395,Chlamydial infection,3,Rate,2023,3702.4783576818204,4550.077309293621,2816.8072520826404
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,395,Chlamydial infection,1,Number,2023,1766476.6222668262,2177751.205055838,1403980.778797087
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,395,Chlamydial infection,2,Percent,2023,0.0085380282801002,0.0115264740409736,0.0061854475032069
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,395,Chlamydial infection,3,Rate,2023,3464.24151792877,4270.79308334843,2753.3500545518
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,395,Chlamydial infection,1,Number,2023,1231326.929027498,1606300.9750014865,846883.772038073
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,395,Chlamydial infection,2,Percent,2023,0.0059240660990199,0.0081027511476294,0.0039891705836368
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,395,Chlamydial infection,3,Rate,2023,2144.8174481443602,2797.97531990592,1475.16556975829
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,395,Chlamydial infection,1,Number,2023,62394.82038772699,85596.9953382263,41016.16591501716
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,395,Chlamydial infection,2,Percent,2023,0.0004076739782444,0.0005804146074901,0.000268942011377
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,395,Chlamydial infection,3,Rate,2023,141.07060664758,193.5292061831,92.73486760653
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,395,Chlamydial infection,1,Number,2023,4269.403843079466,5890.682673182986,2749.769918689009
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,395,Chlamydial infection,2,Percent,2023,2.63220831288e-05,3.80184199403e-05,1.71322587816e-05
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,395,Chlamydial infection,3,Rate,2023,8.70402844082,12.00932762693,5.6059526008
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,298,HIV/AIDS,1,Number,2023,555.60821549865,1106.941665346243,177.6033684089431
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,298,HIV/AIDS,2,Percent,2023,3.9206737507e-06,7.7972898148e-06,1.2082871946e-06
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,298,HIV/AIDS,3,Rate,2023,1.48282596009,2.95424328132,0.47399386462
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,298,HIV/AIDS,1,Number,2023,1091.2741281041303,2024.28080419793,559.6922395099184
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,298,HIV/AIDS,2,Percent,2023,8.0694429005e-06,1.47901473092e-05,3.8261582681e-06
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,298,HIV/AIDS,3,Rate,2023,3.3122698755099997,6.14416135657,1.69879565248
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,298,HIV/AIDS,1,Number,2023,681.2933468822853,1285.6575437471004,387.9760880884801
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,298,HIV/AIDS,2,Percent,2023,4.3050949182e-06,8.3609095183e-06,2.2677859428e-06
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,298,HIV/AIDS,3,Rate,2023,1.87028650722,3.5293871105299996,1.0650719634899999
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,298,HIV/AIDS,1,Number,2023,750.624842245766,1226.5996118882904,371.7510745881996
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,298,HIV/AIDS,2,Percent,2023,3.6236390461e-06,6.0400562061e-06,1.7557403615e-06
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,298,HIV/AIDS,3,Rate,2023,1.4720521687700001,2.40548742498,0.7290419191999999
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,298,HIV/AIDS,1,Number,2023,528.0194570717448,901.919392491311,225.3618217857432
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,298,HIV/AIDS,2,Percent,2023,2.5408479713e-06,4.4134756001e-06,1.0798574007e-06
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,298,HIV/AIDS,3,Rate,2023,0.9197438290300001,1.5710307345899999,0.39255209654
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,298,HIV/AIDS,1,Number,2023,271.1816307477003,395.0787476683576,108.90540656039738
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,298,HIV/AIDS,2,Percent,2023,1.7725789792e-06,2.6682985326e-06,7.508502951e-07
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,298,HIV/AIDS,3,Rate,2023,0.61312392477,0.8932472000199999,0.24622799898
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,298,HIV/AIDS,1,Number,2023,252.5114023246563,377.5826509222112,92.65006643906204
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,298,HIV/AIDS,2,Percent,2023,1.5573984909e-06,2.3568992359e-06,5.597517987e-07
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,298,HIV/AIDS,3,Rate,2023,0.5147946899,0.76977729285,0.18888557816999998
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,396,Gonococcal infection,1,Number,2023,614438.176739586,1001419.9777887444,340201.5281926518
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,396,Gonococcal infection,2,Percent,2023,0.0043272025106501,0.0074545311474933,0.0021947964540664
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,396,Gonococcal infection,3,Rate,2023,1639.83334645991,2672.62343968109,907.94132195235
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,396,Gonococcal infection,1,Number,2023,1072977.424698473,1566083.7685781338,709137.5604130556
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,396,Gonococcal infection,2,Percent,2023,0.0079291103041725,0.0131065855985511,0.0045072587437967
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,396,Gonococcal infection,3,Rate,2023,3256.73514051823,4753.42716884926,2152.39683454437
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,396,Gonococcal infection,1,Number,2023,836485.3567982874,1328784.6695885395,461726.7090396261
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,396,Gonococcal infection,2,Percent,2023,0.0052976417757425,0.0087803712129666,0.0026364627097478
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,396,Gonococcal infection,3,Rate,2023,2296.31961543227,3647.77969711388,1267.53216935554
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,396,Gonococcal infection,1,Number,2023,744445.8221059649,1291267.3540998115,388119.1745751005
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,396,Gonococcal infection,2,Percent,2023,0.0035947056300454,0.0065909908465346,0.0017364382823246
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,396,Gonococcal infection,3,Rate,2023,1459.93447763757,2532.30748849555,761.14143913319
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,396,Gonococcal infection,1,Number,2023,1296727.2960081217,2121844.07582739,810968.378464828
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,396,Gonococcal infection,2,Percent,2023,0.0062408003617324,0.0097212211243113,0.0038948545760714
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,396,Gonococcal infection,3,Rate,2023,2258.73670460526,3695.9868973796397,1412.60544784679
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,396,Gonococcal infection,1,Number,2023,468811.2956396506,765791.7899921674,284109.21731094725
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,396,Gonococcal infection,2,Percent,2023,0.0030677697791728,0.0051944751794252,0.0018213557362146
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,396,Gonococcal infection,3,Rate,2023,1059.95166695173,1731.40513441054,642.3523521851299
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,396,Gonococcal infection,1,Number,2023,180756.60083027632,344004.33725134283,87265.48134344352
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,396,Gonococcal infection,2,Percent,2023,0.0011170950737443,0.0022670794006354,0.000538297942218
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,396,Gonococcal infection,3,Rate,2023,368.50826305488,701.32122545759,177.90803105838
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,397,Trichomoniasis,1,Number,2023,486301.5336420792,893423.2097593243,245607.35614795555
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,397,Trichomoniasis,2,Percent,2023,0.0034209783105929,0.0061868474613323,0.0016014650296303
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,397,Trichomoniasis,3,Rate,2023,1297.85794810542,2384.39801973034,655.48520257062
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,397,Trichomoniasis,1,Number,2023,1871120.69516086,3030182.142436606,1084061.4819636445
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,397,Trichomoniasis,2,Percent,2023,0.0138167355856474,0.0245690475045718,0.0076017990930375
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,397,Trichomoniasis,3,Rate,2023,5679.28493164125,9197.3050301756,3290.37782298673
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,397,Trichomoniasis,1,Number,2023,3009974.090115904,4656233.436465495,1774856.9662618302
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,397,Trichomoniasis,2,Percent,2023,0.0189855461228665,0.0294649711580865,0.0110955856805424
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,397,Trichomoniasis,3,Rate,2023,8262.98092238188,12782.29210743456,4872.3373733803
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,397,Trichomoniasis,1,Number,2023,2699047.868506277,4244366.546544348,1603472.8642155658
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,397,Trichomoniasis,2,Percent,2023,0.0130100157975794,0.020675404319019,0.0075758448190644
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,397,Trichomoniasis,3,Rate,2023,5293.10921361532,8323.637359535891,3144.5744591623998
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,397,Trichomoniasis,1,Number,2023,849919.7163922531,1398383.7365059145,395352.2523906488
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,397,Trichomoniasis,2,Percent,2023,0.0040998630114017,0.0071798988479528,0.0018611748850348
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,397,Trichomoniasis,3,Rate,2023,1480.45380496937,2435.80950481447,688.6541576414199
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,397,Trichomoniasis,1,Number,2023,12844.774224819615,24253.181820308822,6114.713726081816
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,397,Trichomoniasis,2,Percent,2023,8.38351459408e-05,0.0001554721704949,3.7651322565e-05
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,397,Trichomoniasis,3,Rate,2023,29.04119413897,54.834857304879996,13.824967672860001
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,397,Trichomoniasis,1,Number,2023,0.0,0.0,0.0
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,397,Trichomoniasis,2,Percent,2023,0.0,0.0,0.0
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,397,Trichomoniasis,3,Rate,2023,0.0,0.0,0.0
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,398,Genital herpes,1,Number,2023,326886.39289881394,436373.1851004764,231546.76996232427
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,398,Genital herpes,2,Percent,2023,0.0023047789512245,0.0032380601700394,0.0014467736686277
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,398,Genital herpes,3,Rate,2023,872.4054394274001,1164.60748618484,617.95983554294
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,398,Genital herpes,1,Number,2023,323940.040712536,398981.1783518861,260648.4556299884
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,398,Genital herpes,2,Percent,2023,0.0023929437032017,0.0031446041003681,0.0016142118660769
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,398,Genital herpes,3,Rate,2023,983.23309486767,1211.00033796993,791.12846666884
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,398,Genital herpes,1,Number,2023,251998.43331914672,328137.5083681021,188887.4230875708
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,398,Genital herpes,2,Percent,2023,0.0015900339465389,0.002126987401256,0.0011238951283836
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,398,Genital herpes,3,Rate,2023,691.78610335016,900.80309344428,518.53375700997
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,398,Genital herpes,1,Number,2023,209241.424016328,328594.1164210494,111497.80225377264
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,398,Genital herpes,2,Percent,2023,0.0010079369743696,0.0015535465799301,0.0005219846646439
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,398,Genital herpes,3,Rate,2023,410.34385579228,644.40670558785,218.65860598237998
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,398,Genital herpes,1,Number,2023,77464.56392994963,120643.02895704733,41611.95729465845
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,398,Genital herpes,2,Percent,2023,0.0003718284655695,0.0005814946170647,0.0001961131665016
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,398,Genital herpes,3,Rate,2023,134.93357808804998,210.14506172493003,72.48282316663
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,398,Genital herpes,1,Number,2023,0.0,0.0,0.0
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,398,Genital herpes,2,Percent,2023,0.0,0.0,0.0
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,398,Genital herpes,3,Rate,2023,0.0,0.0,0.0
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,398,Genital herpes,1,Number,2023,0.0,0.0,0.0
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,398,Genital herpes,2,Percent,2023,0.0,0.0,0.0
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,398,Genital herpes,3,Rate,2023,0.0,0.0,0.0
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,298,HIV/AIDS,1,Number,2023,122693.95133565713,152669.3972508458,103830.69807985632
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,298,HIV/AIDS,2,Percent,2023,7.7174249123e-05,0.0001010056767236,6.0550035253e-05
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,298,HIV/AIDS,3,Rate,2023,39.06224521109,48.605569930070004,33.056724839990004
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,298,HIV/AIDS,1,Number,2023,129899.9846441696,149309.77764399443,113833.60620116194
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,298,HIV/AIDS,2,Percent,2023,8.53598270751e-05,0.0001046311374992,6.90258972404e-05
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,298,HIV/AIDS,3,Rate,2023,43.810304394140005,50.356486380830006,38.39172846414
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,298,HIV/AIDS,1,Number,2023,218923.14303089163,249242.9710789724,191845.91036840185
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,298,HIV/AIDS,2,Percent,2023,0.0001446817564844,0.0001733282927478,0.0001154628855227
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,298,HIV/AIDS,3,Rate,2023,75.59172594678,86.06082528838,66.2422587206
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,298,HIV/AIDS,1,Number,2023,136697.48442404126,156669.9300505964,121858.58014242067
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,298,HIV/AIDS,2,Percent,2023,9.18155082963e-05,0.0001104273887015,7.69508542912e-05
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,298,HIV/AIDS,3,Rate,2023,46.43019848793,53.21397083486,41.3900671787
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,298,HIV/AIDS,1,Number,2023,102622.35878308315,118832.70723863217,90412.50435065544
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,298,HIV/AIDS,2,Percent,2023,7.45190791793e-05,8.93362407701e-05,6.08446463998e-05
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,298,HIV/AIDS,3,Rate,2023,35.59811838818,41.22123902463,31.36270761861
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,298,HIV/AIDS,1,Number,2023,70279.00981195093,80132.35963125064,61664.99380184824
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,298,HIV/AIDS,2,Percent,2023,5.99879988355e-05,7.16971200117e-05,4.98542851533e-05
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,298,HIV/AIDS,3,Rate,2023,27.54384717878,31.40558573128,24.16783005485
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,298,HIV/AIDS,1,Number,2023,49206.056449484895,56396.79042498683,42387.97545932591
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,298,HIV/AIDS,2,Percent,2023,4.78879210447e-05,5.89701507119e-05,3.94746866718e-05
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,298,HIV/AIDS,3,Rate,2023,20.97301975799,24.03791494824,18.06695986138
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,394,Syphilis,1,Number,2023,895688.5573952408,1519844.2739796925,469355.6191425446
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,394,Syphilis,2,Percent,2023,0.0005631285051515,0.0009593543628347,0.000294447122703
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,394,Syphilis,3,Rate,2023,285.16162109755,483.87495118198,149.42940614889
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,394,Syphilis,1,Number,2023,1420645.26563465,2354911.9634953807,785269.1067550986
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,394,Syphilis,2,Percent,2023,0.0009325445543293,0.0015229035432757,0.0005017330439405
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,394,Syphilis,3,Rate,2023,479.12939862184,794.22187943088,264.84128302627
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,394,Syphilis,1,Number,2023,1229909.519774728,1982947.47313031,644755.8241366846
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,394,Syphilis,2,Percent,2023,0.0008133264000424,0.0013721832702649,0.0004241843352008
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,394,Syphilis,3,Rate,2023,424.67407543585995,684.68970379523,222.62701369062998
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,394,Syphilis,1,Number,2023,818616.3269603662,1315898.6383542698,417030.1906318581
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,394,Syphilis,2,Percent,2023,0.0005499489759626,0.0009247493175393,0.0002763522131116
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,394,Syphilis,3,Rate,2023,278.04841256867,446.95361605387,141.64704352886
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,394,Syphilis,1,Number,2023,546200.3286042074,910312.6196184182,290229.6634467616
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,394,Syphilis,2,Percent,2023,0.000395909207889,0.0006629453125403,0.0002080970923491
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,394,Syphilis,3,Rate,2023,189.46849587052,315.77345120206996,100.67620781332
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,394,Syphilis,1,Number,2023,389269.0179279804,661176.647002679,194089.56192121332
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,394,Syphilis,2,Percent,2023,0.0003326690524802,0.0005950194077544,0.0001718904048264
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,394,Syphilis,3,Rate,2023,152.56285439898,259.12927020392,76.06785079727
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,394,Syphilis,1,Number,2023,290174.260696571,511551.1644075661,144113.88265500875
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,394,Syphilis,2,Percent,2023,0.0002816075109056,0.000484042807923,0.0001410546287885
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,394,Syphilis,3,Rate,2023,123.6805170335,218.03764521064,61.425432688929995
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,395,Chlamydial infection,1,Number,2023,3596610.032874884,4832231.268403104,2468106.2890283866
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,395,Chlamydial infection,2,Percent,2023,0.0022597363275796,0.0030784809441845,0.0015572580137694
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,395,Chlamydial infection,3,Rate,2023,1145.05777590028,1538.4442400642001,785.77445766099
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,395,Chlamydial infection,1,Number,2023,10200418.765948202,12701552.984596778,7565654.5568604125
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,395,Chlamydial infection,2,Percent,2023,0.0067059749320943,0.0087699449017333,0.0047456341611673
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,395,Chlamydial infection,3,Rate,2023,3440.2117314179995,4283.74879379527,2551.6063761278197
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,395,Chlamydial infection,1,Number,2023,12345766.31506432,15895425.58156366,8772712.069712939
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,395,Chlamydial infection,2,Percent,2023,0.0081728658141889,0.0106510122127033,0.0054996352519034
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,395,Chlamydial infection,3,Rate,2023,4262.85577199004,5488.513629642091,3029.1198883904704
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,395,Chlamydial infection,1,Number,2023,10557093.66096768,12599506.593458593,8786520.65538971
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,395,Chlamydial infection,2,Percent,2023,0.0070954655748678,0.0088172629832862,0.0055165509824784
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,395,Chlamydial infection,3,Rate,2023,3585.7862066718303,4279.50517486964,2984.39945524227
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,395,Chlamydial infection,1,Number,2023,6553876.311890131,7791466.85961641,5482242.505813112
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,395,Chlamydial infection,2,Percent,2023,0.0047598208162025,0.0058738426197586,0.0037626504751234
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,395,Chlamydial infection,3,Rate,2023,2273.4389232399803,2702.7400556294297,1901.70563285497
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,395,Chlamydial infection,1,Number,2023,3031869.980714113,3653602.885934263,2558695.0665373225
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,395,Chlamydial infection,2,Percent,2023,0.0025901788342135,0.0032299603136586,0.0020172903118876
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,395,Chlamydial infection,3,Rate,2023,1188.25469565088,1431.92511976798,1002.8073258061
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,395,Chlamydial infection,1,Number,2023,2180819.102158003,2634781.314037611,1836903.0475050488
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,395,Chlamydial infection,2,Percent,2023,0.0021231192800198,0.0026601235899187,0.0016802344723233
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,395,Chlamydial infection,3,Rate,2023,929.52708301544,1123.0186799067799,782.94028598702
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,396,Gonococcal infection,1,Number,2023,3663254.958436243,4909239.276353374,2574385.345807239
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,396,Gonococcal infection,2,Percent,2023,0.0023074963985918,0.0032832394652648,0.0015496303819789
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,396,Gonococcal infection,3,Rate,2023,1166.27561423716,1562.96138746246,819.61066989073
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,396,Gonococcal infection,1,Number,2023,5576186.434496416,7535145.207322829,3850418.732723972
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,396,Gonococcal infection,2,Percent,2023,0.0036700435694629,0.0051958084432729,0.0023893389630954
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,396,Gonococcal infection,3,Rate,2023,1880.6347492877,2541.3167375742,1298.59920451583
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,396,Gonococcal infection,1,Number,2023,3585447.05848318,5163473.5107403565,2359925.1517004645
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,396,Gonococcal infection,2,Percent,2023,0.0023736849745109,0.0036079010099806,0.0014784279169711
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,396,Gonococcal infection,3,Rate,2023,1238.01498411401,1782.8899638185399,814.85590263567
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,396,Gonococcal infection,1,Number,2023,2410415.762160434,3742482.0699258656,1584259.8433331037
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,396,Gonococcal infection,2,Percent,2023,0.0016228561285658,0.0026076523481526,0.0010509128129066
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,396,Gonococcal infection,3,Rate,2023,818.7135465374799,1271.1586177048998,538.10426206706
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,396,Gonococcal infection,1,Number,2023,2404643.3249393296,3584562.0256445,1636192.7308431994
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,396,Gonococcal infection,2,Percent,2023,0.0017454525730743,0.0026089356806749,0.0011414989365159
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,396,Gonococcal infection,3,Rate,2023,834.1337967438101,1243.4294521371398,567.5701009908801
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,396,Gonococcal infection,1,Number,2023,880704.5539588702,1239019.7216740027,593114.9433384559
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,396,Gonococcal infection,2,Percent,2023,0.0007526119616012,0.0010833021713954,0.0004957026097305
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,396,Gonococcal infection,3,Rate,2023,345.16695253411,485.59833094703004,232.45443273152
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,396,Gonococcal infection,1,Number,2023,333229.9035650649,536458.3757350132,218017.59230294495
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,396,Gonococcal infection,2,Percent,2023,0.0003244666781207,0.0005148874558437,0.0002042202780796
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,396,Gonococcal infection,3,Rate,2023,142.03205572064002,228.65380657328998,92.92529417908
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,397,Trichomoniasis,1,Number,2023,7405429.788404753,13729178.552665312,3915853.764252328
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,397,Trichomoniasis,2,Percent,2023,0.0046387834096356,0.0082940942915386,0.0023858639794011
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,397,Trichomoniasis,3,Rate,2023,2357.67705856018,4370.97781376282,1246.69584999779
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,397,Trichomoniasis,1,Number,2023,22896026.878051024,37800037.992956005,14050462.488248536
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,397,Trichomoniasis,2,Percent,2023,0.0149938629454298,0.024560679576875,0.0090956129342694
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,397,Trichomoniasis,3,Rate,2023,7721.955546734981,12748.509363706078,4738.68445923828
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,397,Trichomoniasis,1,Number,2023,27401707.497023158,41472895.064157285,16134065.16091033
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,397,Trichomoniasis,2,Percent,2023,0.0180683076514506,0.0279488754117745,0.0108458870395202
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,397,Trichomoniasis,3,Rate,2023,9461.504777029251,14320.12931345195,5570.91322171942
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,397,Trichomoniasis,1,Number,2023,14907175.784853378,23398253.105513897,9044193.396154698
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,397,Trichomoniasis,2,Percent,2023,0.0100092973117741,0.0158725387199314,0.0059521778663836
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,397,Trichomoniasis,3,Rate,2023,5063.3201737513,7947.37035972055,3071.91969417759
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,397,Trichomoniasis,1,Number,2023,3266810.9502696884,5764082.140034124,1360746.1513116958
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,397,Trichomoniasis,2,Percent,2023,0.0023807122328077,0.0045112952428505,0.0010279286412021
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,397,Trichomoniasis,3,Rate,2023,1133.20648968241,1999.47146853108,472.02191768993004
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,397,Trichomoniasis,1,Number,2023,64223.10983907546,119506.66079092868,30082.547821611504
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,397,Trichomoniasis,2,Percent,2023,5.48480574964e-05,9.88680951216e-05,2.46006685762e-05
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,397,Trichomoniasis,3,Rate,2023,25.17041044669,46.83721655271,11.7899939422
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,397,Trichomoniasis,1,Number,2023,0.0,0.0,0.0
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,397,Trichomoniasis,2,Percent,2023,0.0,0.0,0.0
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,397,Trichomoniasis,3,Rate,2023,0.0,0.0,0.0
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,398,Genital herpes,1,Number,2023,4998969.760455017,6409508.7163252,3737131.340359993
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,398,Genital herpes,2,Percent,2023,0.0031431138724769,0.004078344989576,0.0021440748891239
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,398,Genital herpes,3,Rate,2023,1591.52900742034,2040.60427131221,1189.79574146918
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,398,Genital herpes,1,Number,2023,4541175.509394007,5310644.337091453,3751475.762833669
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,398,Genital herpes,2,Percent,2023,0.0029847549277252,0.0037104509409751,0.0022306465096019
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,398,Genital herpes,3,Rate,2023,1531.56508769992,1791.07753995748,1265.22951905798
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,398,Genital herpes,1,Number,2023,2599015.712739287,3342186.8654353414,1991403.3943827949
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,398,Genital herpes,2,Percent,2023,0.0017182732042912,0.0022962898548637,0.0012828358418013
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,398,Genital herpes,3,Rate,2023,897.4112136744801,1154.01994552625,687.60943933847
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,398,Genital herpes,1,Number,2023,1363708.3573707924,2088400.593018319,699259.7056472069
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,398,Genital herpes,2,Percent,2023,0.0009159711713926,0.0014110201511123,0.000478715226697
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,398,Genital herpes,3,Rate,2023,463.19250115803004,709.33897916786,237.50815214055
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,398,Genital herpes,1,Number,2023,427416.3941682433,648410.6761883122,222934.0547247361
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,398,Genital herpes,2,Percent,2023,0.0003102466743654,0.0004747508182326,0.0001647987369139
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,398,Genital herpes,3,Rate,2023,148.26417538123,224.92369390866997,77.33239585364001
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,398,Genital herpes,1,Number,2023,0.0,0.0,0.0
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,398,Genital herpes,2,Percent,2023,0.0,0.0,0.0
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,398,Genital herpes,3,Rate,2023,0.0,0.0,0.0
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,398,Genital herpes,1,Number,2023,0.0,0.0,0.0
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,398,Genital herpes,2,Percent,2023,0.0,0.0,0.0
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,398,Genital herpes,3,Rate,2023,0.0,0.0,0.0

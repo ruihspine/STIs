@@ -1,0 +1,43 @@
+population_group_id,population_group_name,measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,metric_id,metric_name,year_start,year_end,val,upper,lower
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.005602856,1.330256136,0.698628805
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,8.297743549,112.2761331,3.173741407
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44634,High-middle SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,7.366829222,11.34548891,5.048725416
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44635,High SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.740792677,0.879387044,0.591124364
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44636,Low-middle SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.39205374,3.208168049,1.742388137
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44637,Low SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.180085419,-0.014782678,-0.313813267
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44639,Middle SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,10.73109951,14.44031252,7.97297626
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.054236677,0.197372264,-0.320730336
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.055179722,0.194343995,-0.161850543
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44634,High-middle SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.055056005,0.161151419,-0.114015138
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44635,High SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.052664644,0.092449432,0.003619756
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44636,Low-middle SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.257053934,0.086420949,-0.55843965
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44637,Low SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.369585105,-0.027723267,-0.627675508
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44639,Middle SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.061003076,0.17297714,-0.105822074
+1,All Population,6,Incidence,1,Global,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.385335198,-0.289975734,-0.455252208
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.35124827,2.717727447,0.018164786
+1,All Population,6,Incidence,44634,High-middle SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.400009628,2.151111594,0.833005501
+1,All Population,6,Incidence,44635,High SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.115499419,1.719813638,0.678754175
+1,All Population,6,Incidence,44636,Low-middle SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.610220163,-0.528033026,-0.670366948
+1,All Population,6,Incidence,44637,Low SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.76790464,-0.696532554,-0.809508764
+1,All Population,6,Incidence,44639,Middle SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.541279651,3.99363447,1.459340595
+1,All Population,6,Incidence,1,Global,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.034857217,-0.018875972,-0.050633909
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.123869539,-0.062975778,-0.176930729
+1,All Population,6,Incidence,44634,High-middle SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.124163748,-0.091708319,-0.15478946
+1,All Population,6,Incidence,44635,High SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.098310051,-0.072984856,-0.122316926
+1,All Population,6,Incidence,44636,Low-middle SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.012604557,0.008829284,-0.032954035
+1,All Population,6,Incidence,44637,Low SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.049559296,-0.024118461,-0.075344817
+1,All Population,6,Incidence,44639,Middle SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.077687075,-0.050763616,-0.104303871
+1,All Population,5,Prevalence,1,Global,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.365859651,2.659672134,2.09438838
+1,All Population,5,Prevalence,6,China,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,4.998799615,14.3180848,2.493394196
+1,All Population,5,Prevalence,44634,High-middle SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,25.80665668,30.48348757,22.01389641
+1,All Population,5,Prevalence,44635,High SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.042213847,4.389516811,2.071682842
+1,All Population,5,Prevalence,44636,Low-middle SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.761208372,2.09888045,1.452699765
+1,All Population,5,Prevalence,44637,Low SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.254942026,0.397571179,0.146657246
+1,All Population,5,Prevalence,44639,Middle SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,12.26885518,15.16623373,9.912663138
+1,All Population,5,Prevalence,1,Global,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.09310254,0.108672808,0.075823428
+1,All Population,5,Prevalence,6,China,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.123244182,0.182875549,0.055866931
+1,All Population,5,Prevalence,44634,High-middle SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.056900674,0.085007542,0.028395752
+1,All Population,5,Prevalence,44635,High SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.03653627,0.060421487,0.012687152
+1,All Population,5,Prevalence,44636,Low-middle SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.080505447,0.103558728,0.061220192
+1,All Population,5,Prevalence,44637,Low SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.057591009,0.07589513,0.038462271
+1,All Population,5,Prevalence,44639,Middle SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.113599774,0.139484555,0.090335725

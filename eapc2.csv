@@ -1,0 +1,319 @@
+population_group_id,population_group_name,measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,metric_id,metric_name,year_start,year_end,val,upper,lower
+1,All Population,2,DALYs (Disability-Adjusted Life Years),94365,Central Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.391219479,-0.097970548,-0.589722987
+1,All Population,2,DALYs (Disability-Adjusted Life Years),94365,Central Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.253270766,0.114776703,-0.544581153
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44638,North America,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.694689998,-0.628957007,-0.744567445
+1,All Population,2,DALYs (Disability-Adjusted Life Years),65,High-income Asia Pacific,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.089426949,0.156860102,0.034249045
+1,All Population,2,DALYs (Disability-Adjusted Life Years),21,Oceania,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.086048124,0.002877708,-0.206153696
+1,All Population,2,DALYs (Disability-Adjusted Life Years),104,Caribbean,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.095337991,0.239896613,-0.013722251
+1,All Population,2,DALYs (Disability-Adjusted Life Years),21,Oceania,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,24.88321412,44.36691199,12.89294523
+1,All Population,2,DALYs (Disability-Adjusted Life Years),9,Southeast Asia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.035591453,0.207092091,-0.108049817
+1,All Population,2,DALYs (Disability-Adjusted Life Years),120,Andean Latin America,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.6613518,5.285933405,2.582912372
+1,All Population,2,DALYs (Disability-Adjusted Life Years),9,Southeast Asia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.259105636,6.066126215,0.907603285
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44563,African Region,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.025000659,0.221960431,-0.150259124
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44638,North America,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.053980752,-0.014282103,-0.096068359
+1,All Population,2,DALYs (Disability-Adjusted Life Years),174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.39825381,0.127731233,-0.689985049
+1,All Population,2,DALYs (Disability-Adjusted Life Years),261,Southern Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.389345098,1.915677151,0.956426943
+1,All Population,2,DALYs (Disability-Adjusted Life Years),174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.36711521,-0.198972272,-0.487700814
+1,All Population,2,DALYs (Disability-Adjusted Life Years),120,Andean Latin America,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.056068022,0.191034697,-0.05034626
+1,All Population,2,DALYs (Disability-Adjusted Life Years),239,East Asia & Pacific - WB,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,4.213397484,9.162893641,2.349376254
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44564,Region of the Americas,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.058737493,0.213269227,-0.078206857
+1,All Population,2,DALYs (Disability-Adjusted Life Years),261,Southern Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.251418392,0.013380965,-0.479004101
+1,All Population,2,DALYs (Disability-Adjusted Life Years),263,Western Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.297127345,-0.015276699,-0.541737648
+1,All Population,2,DALYs (Disability-Adjusted Life Years),65,High-income Asia Pacific,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.085513449,1.614505209,0.720541356
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44567,Eastern Mediterranean Region,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.135163255,0.218124462,-0.461217429
+1,All Population,2,DALYs (Disability-Adjusted Life Years),239,East Asia & Pacific - WB,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.068566664,0.152518097,-0.068721113
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44568,Western Pacific Region,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.075435249,0.159781687,-0.073140074
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44576,World Bank Upper Middle Income,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,6.981783392,9.945316707,5.061121316
+1,All Population,2,DALYs (Disability-Adjusted Life Years),134,Tropical Latin America,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.26170124,0.461926925,0.137567027
+1,All Population,2,DALYs (Disability-Adjusted Life Years),263,Western Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.413761675,0.754045484,0.118084082
+1,All Population,2,DALYs (Disability-Adjusted Life Years),42,Central Europe,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.586229356,0.939468877,0.273599467
+1,All Population,2,DALYs (Disability-Adjusted Life Years),124,Central Latin America,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.072984414,0.169898212,-0.009993246
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44565,South-East Asia Region,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.39011272,-0.113993407,-0.639622595
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44566,European Region,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.042605834,0.094648198,-0.01136112
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44568,Western Pacific Region,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,9.753580563,18.25805724,6.000601213
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44575,World Bank High Income,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.411935627,0.516174734,0.321243211
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44565,South-East Asia Region,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,5.462384078,14.62978168,2.194114512
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44578,World Bank Low Income,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.354232684,0.141243084,-0.655052125
+1,All Population,2,DALYs (Disability-Adjusted Life Years),56,Eastern Europe,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,9.662059412,10.60227887,8.623759062
+1,All Population,2,DALYs (Disability-Adjusted Life Years),240,Europe & Central Asia - WB,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.4403335,2.714916723,2.171967158
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44566,European Region,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.415951831,2.68862167,2.148668816
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44564,Region of the Americas,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.08923624,0.139013834,0.05288049
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44535,Commonwealth High Income,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.489048626,0.722593951,0.292511315
+1,All Population,2,DALYs (Disability-Adjusted Life Years),96,Southern Latin America,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.010474515,0.053805838,-0.085196694
+1,All Population,2,DALYs (Disability-Adjusted Life Years),192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.900090745,3.818774541,1.945399635
+1,All Population,2,DALYs (Disability-Adjusted Life Years),96,Southern Latin America,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.48763499,2.003452555,1.071869012
+1,All Population,2,DALYs (Disability-Adjusted Life Years),192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.187501755,-0.013203565,-0.373266056
+1,All Population,2,DALYs (Disability-Adjusted Life Years),70,Australasia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.047875196,0.48037572,-0.390274663
+1,All Population,2,DALYs (Disability-Adjusted Life Years),42,Central Europe,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.056698015,0.10553781,0.001071784
+1,All Population,2,DALYs (Disability-Adjusted Life Years),5,East Asia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.058300699,0.194265485,-0.154057509
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44575,World Bank High Income,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.023515861,0.058754815,-0.010799619
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44567,Eastern Mediterranean Region,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,7.650530315,16.83705973,3.213061442
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44576,World Bank Upper Middle Income,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.134864395,0.21085151,0.015483132
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44577,World Bank Lower Middle Income,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.284523831,0.011935654,-0.54957677
+1,All Population,2,DALYs (Disability-Adjusted Life Years),134,Tropical Latin America,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.983584146,1.182565672,0.800744271
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44577,World Bank Lower Middle Income,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.867936636,1.197424842,0.584021047
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44578,World Bank Low Income,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.403487064,-0.259010869,-0.530044995
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44535,Commonwealth High Income,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.026293397,0.080066369,-0.024358779
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44537,Commonwealth Low Income,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.318302897,0.097708804,-0.586891427
+1,All Population,2,DALYs (Disability-Adjusted Life Years),138,North Africa and Middle East,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.067541361,0.135108805,-0.012724247
+1,All Population,2,DALYs (Disability-Adjusted Life Years),241,Latin America & Caribbean - WB,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.118194977,0.193259086,0.067745038
+1,All Population,2,DALYs (Disability-Adjusted Life Years),124,Central Latin America,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.198881786,1.372921431,1.024395301
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44537,Commonwealth Low Income,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.380751832,-0.193296447,-0.525087798
+1,All Population,2,DALYs (Disability-Adjusted Life Years),242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.32250057,0.05808792,-0.597576033
+1,All Population,2,DALYs (Disability-Adjusted Life Years),159,South Asia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.413327381,-0.110417254,-0.662002591
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44536,Commonwealth Middle Income,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.879986184,2.491905595,1.385182699
+1,All Population,2,DALYs (Disability-Adjusted Life Years),5,East Asia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,8.585846544,108.9393308,3.296459353
+1,All Population,2,DALYs (Disability-Adjusted Life Years),240,Europe & Central Asia - WB,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.043724492,0.096145155,-0.010052701
+1,All Population,2,DALYs (Disability-Adjusted Life Years),70,Australasia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.031366203,0.080002691,-0.134480078
+1,All Population,2,DALYs (Disability-Adjusted Life Years),242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.031073182,0.227262469,-0.144215975
+1,All Population,2,DALYs (Disability-Adjusted Life Years),167,Central Sub-Saharan Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.257345836,0.077146645,-0.501401908
+1,All Population,2,DALYs (Disability-Adjusted Life Years),241,Latin America & Caribbean - WB,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.379643168,0.68045298,0.157394977
+1,All Population,2,DALYs (Disability-Adjusted Life Years),243,Middle East & North Africa - WB,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,4.025763066,5.535148763,2.81763005
+1,All Population,2,DALYs (Disability-Adjusted Life Years),56,Eastern Europe,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.094644434,0.246801948,-0.037522782
+1,All Population,2,DALYs (Disability-Adjusted Life Years),73,Western Europe,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.635541176,-0.564051012,-0.693871117
+1,All Population,2,DALYs (Disability-Adjusted Life Years),244,South Asia - WB,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.410222568,-0.110733272,-0.658751496
+1,All Population,2,DALYs (Disability-Adjusted Life Years),248,Eastern Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.38921253,0.184787379,-0.699732846
+1,All Population,2,DALYs (Disability-Adjusted Life Years),167,Central Sub-Saharan Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.24518844,0.089474529,-0.515447556
+1,All Population,2,DALYs (Disability-Adjusted Life Years),138,North Africa and Middle East,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,4.907917744,10.81305535,1.64559637
+1,All Population,2,DALYs (Disability-Adjusted Life Years),254,Northern Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.802189409,9.2576693,1.478604982
+1,All Population,2,DALYs (Disability-Adjusted Life Years),199,Western Sub-Saharan Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.545020599,0.91814385,0.23561751
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44536,Commonwealth Middle Income,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.329405693,-0.027613096,-0.586091931
+1,All Population,2,DALYs (Disability-Adjusted Life Years),243,Middle East & North Africa - WB,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.066976975,0.152898491,-0.018784489
+1,All Population,2,DALYs (Disability-Adjusted Life Years),199,Western Sub-Saharan Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.297524281,-0.005036154,-0.546615826
+1,All Population,2,DALYs (Disability-Adjusted Life Years),248,Eastern Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.502809987,-0.356866296,-0.633935306
+1,All Population,2,DALYs (Disability-Adjusted Life Years),244,South Asia - WB,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,72.41719647,134.1796438,43.11505302
+1,All Population,2,DALYs (Disability-Adjusted Life Years),159,South Asia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,79.50726077,155.4191071,45.01059385
+1,All Population,2,DALYs (Disability-Adjusted Life Years),32,Central Asia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.10162442,1.624804129,0.707423023
+1,All Population,2,DALYs (Disability-Adjusted Life Years),254,Northern Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.012316471,0.116939431,-0.091271177
+1,All Population,2,DALYs (Disability-Adjusted Life Years),73,Western Europe,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.058952823,0.122690709,-0.003205034
+1,All Population,2,DALYs (Disability-Adjusted Life Years),100,High-income North America,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.694725562,-0.628976723,-0.744617395
+1,All Population,2,DALYs (Disability-Adjusted Life Years),32,Central Asia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.100227192,0.002257769,-0.215707974
+1,All Population,2,DALYs (Disability-Adjusted Life Years),100,High-income North America,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.053935298,-0.014238879,-0.09604574
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44563,African Region,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.321023423,0.058563522,-0.596698969
+1,All Population,2,DALYs (Disability-Adjusted Life Years),104,Caribbean,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.025108282,0.465582674,-0.32313683
+1,All Population,5,Prevalence,138,North Africa and Middle East,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.284160487,8.506644071,0.988863818
+1,All Population,5,Prevalence,9,Southeast Asia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,13.07370115,16.5137971,10.64974399
+1,All Population,5,Prevalence,56,Eastern Europe,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,52.07448907,63.78765335,40.08228224
+1,All Population,5,Prevalence,138,North Africa and Middle East,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.025758513,0.063580369,-0.00450771
+1,All Population,5,Prevalence,44566,European Region,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.017644488,0.039595884,-0.003623661
+1,All Population,5,Prevalence,241,Latin America & Caribbean - WB,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.004149789,0.031853791,-0.025973127
+1,All Population,5,Prevalence,9,Southeast Asia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.019146882,0.062736829,-0.015700418
+1,All Population,5,Prevalence,44577,World Bank Lower Middle Income,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.096995916,0.117512953,0.077657388
+1,All Population,5,Prevalence,5,East Asia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.122081027,0.177549026,0.059700757
+1,All Population,5,Prevalence,21,Oceania,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.037633311,0.083534793,-0.004815831
+1,All Population,5,Prevalence,44566,European Region,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,8.146717457,10.0129874,6.593242144
+1,All Population,5,Prevalence,44577,World Bank Lower Middle Income,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.963016815,1.159543087,0.782826644
+1,All Population,5,Prevalence,104,Caribbean,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.832981046,1.261449221,0.480587152
+1,All Population,5,Prevalence,199,Western Sub-Saharan Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.427593614,0.741774075,0.145584574
+1,All Population,5,Prevalence,192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.013289186,0.042102694,-0.016068937
+1,All Population,5,Prevalence,134,Tropical Latin America,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.766374902,3.920370889,2.005190104
+1,All Population,5,Prevalence,242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.028780089,-0.014567479,-0.044909118
+1,All Population,5,Prevalence,94365,Central Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.026921865,0.014276925,-0.057126084
+1,All Population,5,Prevalence,44638,North America,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.082016001,-0.042795949,-0.116443467
+1,All Population,5,Prevalence,44567,Eastern Mediterranean Region,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.422090593,8.113166069,1.458827431
+1,All Population,5,Prevalence,44578,World Bank Low Income,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.011521096,0.013061565,-0.033734191
+1,All Population,5,Prevalence,174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.040285722,-0.017682224,-0.063899733
+1,All Population,5,Prevalence,254,Northern Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,5.344221853,10.50218573,2.497976427
+1,All Population,5,Prevalence,243,Middle East & North Africa - WB,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.015898734,0.056210511,-0.015878629
+1,All Population,5,Prevalence,65,High-income Asia Pacific,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.033691604,0.064388955,-0.132576622
+1,All Population,5,Prevalence,239,East Asia & Pacific - WB,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,14.3865266,19.59717754,11.99366212
+1,All Population,5,Prevalence,21,Oceania,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,137.3432634,202.9151745,91.95390671
+1,All Population,5,Prevalence,254,Northern Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.020100492,0.036788941,-0.069642126
+1,All Population,5,Prevalence,124,Central Latin America,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.003040398,0.029199872,-0.037068335
+1,All Population,5,Prevalence,124,Central Latin America,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,5.280353777,7.081547646,3.913148512
+1,All Population,5,Prevalence,5,East Asia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,5.450659529,14.95950681,2.831620884
+1,All Population,5,Prevalence,44567,Eastern Mediterranean Region,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.005176353,0.031133815,-0.032917856
+1,All Population,5,Prevalence,56,Eastern Europe,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.052397669,0.081790333,0.026653859
+1,All Population,5,Prevalence,44575,World Bank High Income,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.009727477,0.016081773,-0.036386955
+1,All Population,5,Prevalence,104,Caribbean,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.03887841,0.071393781,0.005888146
+1,All Population,5,Prevalence,199,Western Sub-Saharan Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.027637218,-0.011387731,-0.043090215
+1,All Population,5,Prevalence,70,Australasia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.601015481,3.966934325,1.501944546
+1,All Population,5,Prevalence,44576,World Bank Upper Middle Income,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.135499841,0.163882422,0.105905703
+1,All Population,5,Prevalence,94365,Central Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.236610986,-0.025061566,-0.424256433
+1,All Population,5,Prevalence,65,High-income Asia Pacific,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,6.335083934,12.64107725,3.519372204
+1,All Population,5,Prevalence,174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.183562016,0.338103895,0.049538634
+1,All Population,5,Prevalence,32,Central Asia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.043816961,0.077255501,0.006947231
+1,All Population,5,Prevalence,159,South Asia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.054194192,0.09124692,0.013215414
+1,All Population,5,Prevalence,44638,North America,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.679475268,1.885485505,0.024231666
+1,All Population,5,Prevalence,44535,Commonwealth High Income,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.000688117,0.032030558,-0.033314086
+1,All Population,5,Prevalence,44536,Commonwealth Middle Income,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.316902453,3.806352416,2.905444268
+1,All Population,5,Prevalence,192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,6.329352217,7.426206425,5.35480015
+1,All Population,5,Prevalence,240,Europe & Central Asia - WB,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,8.178353423,10.05148794,6.625580106
+1,All Population,5,Prevalence,42,Central Europe,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,10.00993945,15.24707951,6.772473257
+1,All Population,5,Prevalence,96,Southern Latin America,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.137611415,2.590371353,1.752165765
+1,All Population,5,Prevalence,32,Central Asia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,13.83921037,19.84848623,9.65847016
+1,All Population,5,Prevalence,96,Southern Latin America,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.034570924,0.054622182,-0.114859289
+1,All Population,5,Prevalence,44563,African Region,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.781162019,0.951366273,0.634027903
+1,All Population,5,Prevalence,239,East Asia & Pacific - WB,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.110063924,0.149457064,0.075018772
+1,All Population,5,Prevalence,44578,World Bank Low Income,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.082374812,0.263916611,-0.074634597
+1,All Population,5,Prevalence,242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.770605591,0.941262716,0.625626546
+1,All Population,5,Prevalence,261,Southern Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.437903083,4.092131943,2.867385396
+1,All Population,5,Prevalence,134,Tropical Latin America,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.00463444,0.041959847,-0.029004039
+1,All Population,5,Prevalence,167,Central Sub-Saharan Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.183139777,0.031733637,-0.353978037
+1,All Population,5,Prevalence,120,Andean Latin America,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,5.214340443,7.448523084,3.535657749
+1,All Population,5,Prevalence,44563,African Region,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.024020797,-0.010047471,-0.040107071
+1,All Population,5,Prevalence,261,Southern Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.008506165,0.015389239,-0.035694165
+1,All Population,5,Prevalence,248,Eastern Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.06148451,0.037403549,-0.152893111
+1,All Population,5,Prevalence,263,Western Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.27674283,0.567825338,0.010501139
+1,All Population,5,Prevalence,100,High-income North America,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.67953292,1.885657904,0.024190707
+1,All Population,5,Prevalence,70,Australasia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.133760317,-0.052189062,-0.224225041
+1,All Population,5,Prevalence,243,Middle East & North Africa - WB,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,7.60596262,9.378312611,5.910187082
+1,All Population,5,Prevalence,120,Andean Latin America,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.028601555,0.085825359,-0.032999532
+1,All Population,5,Prevalence,42,Central Europe,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.045052284,0.082003446,0.020301114
+1,All Population,5,Prevalence,44564,Region of the Americas,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.244032166,1.890398588,0.748747738
+1,All Population,5,Prevalence,44565,South-East Asia Region,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,15.47028779,20.74214022,11.88847624
+1,All Population,5,Prevalence,240,Europe & Central Asia - WB,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.01825439,0.040190041,-0.003212865
+1,All Population,5,Prevalence,167,Central Sub-Saharan Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.014611613,0.036104629,-0.052167054
+1,All Population,5,Prevalence,159,South Asia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,28.93536077,44.99673469,19.85621364
+1,All Population,5,Prevalence,44575,World Bank High Income,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.803310413,4.430631501,1.775521953
+1,All Population,5,Prevalence,241,Latin America & Caribbean - WB,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.842213777,2.412070443,1.399361428
+1,All Population,5,Prevalence,244,South Asia - WB,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,28.47379523,43.79697716,19.6796865
+1,All Population,5,Prevalence,44535,Commonwealth High Income,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,4.632080434,8.016715186,2.789105051
+1,All Population,5,Prevalence,244,South Asia - WB,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.04842694,0.08324725,0.009050979
+1,All Population,5,Prevalence,263,Western Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.028493019,-0.013013821,-0.043969271
+1,All Population,5,Prevalence,248,Eastern Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.025214314,-0.003525742,-0.047230018
+1,All Population,5,Prevalence,100,High-income North America,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.08197601,-0.042762763,-0.116404036
+1,All Population,5,Prevalence,44537,Commonwealth Low Income,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.427475287,0.735917806,0.169145609
+1,All Population,5,Prevalence,44564,Region of the Americas,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.006050275,0.024771658,-0.014226521
+1,All Population,5,Prevalence,73,Western Europe,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.278100135,1.81185414,0.824137038
+1,All Population,5,Prevalence,44565,South-East Asia Region,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.019807007,0.012165017,-0.052373852
+1,All Population,5,Prevalence,44576,World Bank Upper Middle Income,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,23.19993134,26.8056421,19.78390027
+1,All Population,5,Prevalence,44568,Western Pacific Region,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,15.95443955,26.15738991,13.17770398
+1,All Population,5,Prevalence,73,Western Europe,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.026608014,0.00990667,-0.065824854
+1,All Population,5,Prevalence,44536,Commonwealth Middle Income,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.100613324,0.123006629,0.080057443
+1,All Population,5,Prevalence,44568,Western Pacific Region,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.124319325,0.164487564,0.084125576
+1,All Population,5,Prevalence,44537,Commonwealth Low Income,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.051807251,-0.00749649,-0.099501647
+1,All Population,6,Incidence,5,East Asia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.121225294,-0.062539451,-0.171308075
+1,All Population,6,Incidence,70,Australasia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.482727073,1.211354036,-0.168063863
+1,All Population,6,Incidence,70,Australasia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.163451444,-0.07461015,-0.253245242
+1,All Population,6,Incidence,192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.186465556,-0.141239285,-0.235776212
+1,All Population,6,Incidence,199,Western Sub-Saharan Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.143861698,-0.122230519,-0.167938413
+1,All Population,6,Incidence,65,High-income Asia Pacific,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.999080586,2.179725691,0.214430314
+1,All Population,6,Incidence,134,Tropical Latin America,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.602783719,1.126289924,0.221429004
+1,All Population,6,Incidence,124,Central Latin America,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.29120735,0.619328985,-0.038199304
+1,All Population,6,Incidence,134,Tropical Latin America,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.149263882,-0.110087891,-0.187843986
+1,All Population,6,Incidence,138,North Africa and Middle East,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.032793244,1.714656515,-0.458287272
+1,All Population,6,Incidence,9,Southeast Asia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.135791512,0.600538534,-0.114652465
+1,All Population,6,Incidence,192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.278483349,-0.098655113,-0.443555235
+1,All Population,6,Incidence,9,Southeast Asia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.116381752,-0.093245367,-0.13971212
+1,All Population,6,Incidence,124,Central Latin America,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.101666291,-0.073944479,-0.130570056
+1,All Population,6,Incidence,199,Western Sub-Saharan Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.693757776,-0.623650118,-0.760694773
+1,All Population,6,Incidence,159,South Asia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.679108165,3.429714818,0.638468784
+1,All Population,6,Incidence,263,Western Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.705849405,-0.629930623,-0.769177442
+1,All Population,6,Incidence,32,Central Asia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,4.930000877,8.837673984,2.461822248
+1,All Population,6,Incidence,104,Caribbean,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.502452228,-0.204847836,-0.689078471
+1,All Population,6,Incidence,5,East Asia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.522336754,2.951305411,0.06028133
+1,All Population,6,Incidence,73,Western Europe,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.328596535,-0.107020679,-0.438290442
+1,All Population,6,Incidence,120,Andean Latin America,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.131453756,2.818754953,-0.250908613
+1,All Population,6,Incidence,244,South Asia - WB,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.024135777,0.007840492,-0.054676457
+1,All Population,6,Incidence,21,Oceania,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,26.41523246,62.44256686,9.146246205
+1,All Population,6,Incidence,239,East Asia & Pacific - WB,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.766787517,1.487829138,0.365850621
+1,All Population,6,Incidence,104,Caribbean,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.057644317,-0.007451913,-0.103015357
+1,All Population,6,Incidence,248,Eastern Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.818731366,-0.764219144,-0.855362292
+1,All Population,6,Incidence,248,Eastern Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.137096525,-0.108867578,-0.165161554
+1,All Population,6,Incidence,32,Central Asia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.106798129,-0.053792867,-0.160123396
+1,All Population,6,Incidence,65,High-income Asia Pacific,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.105721125,-0.068862463,-0.140746246
+1,All Population,6,Incidence,120,Andean Latin America,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.078392701,-0.014490877,-0.13063369
+1,All Population,6,Incidence,42,Central Europe,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.96287469,2.723273697,1.3835817
+1,All Population,6,Incidence,239,East Asia & Pacific - WB,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.087981106,-0.051683002,-0.120636751
+1,All Population,6,Incidence,263,Western Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.146470667,-0.124057984,-0.168200687
+1,All Population,6,Incidence,100,High-income North America,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.027401188,0.853253672,-0.423160639
+1,All Population,6,Incidence,138,North Africa and Middle East,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.11192599,-0.082764622,-0.141117242
+1,All Population,6,Incidence,242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.158605112,-0.136141962,-0.180525085
+1,All Population,6,Incidence,44575,World Bank High Income,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.933860093,1.561582147,0.505996156
+1,All Population,6,Incidence,44575,World Bank High Income,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.087216826,-0.072826862,-0.101104011
+1,All Population,6,Incidence,44564,Region of the Americas,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.068451232,-0.051235221,-0.087900917
+1,All Population,6,Incidence,159,South Asia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.023532464,0.011396062,-0.055278196
+1,All Population,6,Incidence,44577,World Bank Lower Middle Income,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.030979702,-0.011450148,-0.052992882
+1,All Population,6,Incidence,73,Western Europe,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.11209723,-0.081673167,-0.140184068
+1,All Population,6,Incidence,240,Europe & Central Asia - WB,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.17354453,4.935028702,2.02740551
+1,All Population,6,Incidence,240,Europe & Central Asia - WB,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.088067723,-0.06353668,-0.112777936
+1,All Population,6,Incidence,44576,World Bank Upper Middle Income,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.719247576,2.366235507,1.156830385
+1,All Population,6,Incidence,94365,Central Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.853072564,-0.772847423,-0.910277142
+1,All Population,6,Incidence,174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.794251576,-0.707207463,-0.842811281
+1,All Population,6,Incidence,21,Oceania,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.020635305,0.047386572,-0.088822561
+1,All Population,6,Incidence,44566,European Region,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.088438965,-0.063897529,-0.112875472
+1,All Population,6,Incidence,44537,Commonwealth Low Income,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.650828429,-0.375164222,-0.77702536
+1,All Population,6,Incidence,261,Southern Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.471737921,-0.293559729,-0.578220217
+1,All Population,6,Incidence,241,Latin America & Caribbean - WB,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.110617726,0.101699393,-0.312762347
+1,All Population,6,Incidence,44638,North America,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.02725536,0.852957497,-0.42324461
+1,All Population,6,Incidence,44535,Commonwealth High Income,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.091978218,-0.053658432,-0.129615321
+1,All Population,6,Incidence,254,Northern Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.915016246,3.532006817,-0.104000073
+1,All Population,6,Incidence,56,Eastern Europe,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,23.10131445,35.043268,17.62465336
+1,All Population,6,Incidence,243,Middle East & North Africa - WB,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.462867288,3.837999041,1.455804221
+1,All Population,6,Incidence,42,Central Europe,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.092005056,-0.060434566,-0.119841005
+1,All Population,6,Incidence,94365,Central Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.106701501,-0.059868379,-0.159986481
+1,All Population,6,Incidence,44578,World Bank Low Income,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.770150387,-0.629596712,-0.837457107
+1,All Population,6,Incidence,44566,European Region,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.149613067,4.89854415,2.012352047
+1,All Population,6,Incidence,44576,World Bank Upper Middle Income,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.075476256,-0.046979485,-0.104886079
+1,All Population,6,Incidence,44568,Western Pacific Region,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.085608344,-0.048044701,-0.120092725
+1,All Population,6,Incidence,44535,Commonwealth High Income,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.557688173,0.993120761,0.248902183
+1,All Population,6,Incidence,261,Southern Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.191760083,-0.160170226,-0.225886087
+1,All Population,6,Incidence,44565,South-East Asia Region,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.043611243,0.494997876,-0.372793036
+1,All Population,6,Incidence,44577,World Bank Lower Middle Income,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.671791093,-0.622964339,-0.711384892
+1,All Population,6,Incidence,174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.144957178,-0.116021406,-0.171598096
+1,All Population,6,Incidence,44536,Commonwealth Middle Income,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.397204205,-0.288414995,-0.488509316
+1,All Population,6,Incidence,44578,World Bank Low Income,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.075693101,-0.049305166,-0.105567676
+1,All Population,6,Incidence,44563,African Region,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.704134725,-0.647790931,-0.745476669
+1,All Population,6,Incidence,243,Middle East & North Africa - WB,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.138872526,-0.105040912,-0.166249092
+1,All Population,6,Incidence,100,High-income North America,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.085557176,-0.058311629,-0.106452524
+1,All Population,6,Incidence,44537,Commonwealth Low Income,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.089429665,-0.033405633,-0.141989765
+1,All Population,6,Incidence,167,Central Sub-Saharan Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.741497203,-0.605939215,-0.83567132
+1,All Population,6,Incidence,167,Central Sub-Saharan Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.11567785,-0.065535506,-0.16879377
+1,All Population,6,Incidence,56,Eastern Europe,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.180610723,-0.151558118,-0.205413666
+1,All Population,6,Incidence,44567,Eastern Mediterranean Region,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.290192562,1.53559575,-0.27592342
+1,All Population,6,Incidence,44536,Commonwealth Middle Income,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.036710512,-0.013300906,-0.059111838
+1,All Population,6,Incidence,241,Latin America & Caribbean - WB,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.108990417,-0.087670421,-0.134687732
+1,All Population,6,Incidence,254,Northern Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.105346616,-0.060752801,-0.148906603
+1,All Population,6,Incidence,44563,African Region,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.158614826,-0.134805277,-0.180725597
+1,All Population,6,Incidence,244,South Asia - WB,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.674450509,3.409268141,0.641308125
+1,All Population,6,Incidence,44638,North America,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.085645863,-0.058432681,-0.10651679
+1,All Population,6,Incidence,44564,Region of the Americas,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.021498976,0.287471442,-0.234034814
+1,All Population,6,Incidence,44567,Eastern Mediterranean Region,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.122613609,-0.097243921,-0.147194523
+1,All Population,6,Incidence,242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.706054693,-0.650355747,-0.747091927
+1,All Population,6,Incidence,44568,Western Pacific Region,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,5.188213983,7.080609631,3.460230579
+1,All Population,6,Incidence,44565,South-East Asia Region,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.066280752,-0.030758577,-0.098992177
+1,All Population,6,Incidence,96,Southern Latin America,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.333008986,0.633281027,0.105094049
+1,All Population,6,Incidence,96,Southern Latin America,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.085007108,-0.023014405,-0.140178919
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,8.297743549,112.2761331,3.173741407
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.005602856,1.330256136,0.698628805
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44634,High-middle SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.055056005,0.161151419,-0.114015138
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44636,Low-middle SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.257053934,0.086420949,-0.55843965
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.055179722,0.194343995,-0.161850543
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44635,High SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.052664644,0.092449432,0.003619756
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44634,High-middle SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,7.366829222,11.34548891,5.048725416
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44635,High SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.740792677,0.879387044,0.591124364
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44639,Middle SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.061003076,0.17297714,-0.105822074
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44636,Low-middle SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.39205374,3.208168049,1.742388137
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.054236677,0.197372264,-0.320730336
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44637,Low SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.180085419,-0.014782678,-0.313813267
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44637,Low SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.369585105,-0.027723267,-0.627675508
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44639,Middle SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,10.73109951,14.44031252,7.97297626
+1,All Population,5,Prevalence,44634,High-middle SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.056900674,0.085007542,0.028395752
+1,All Population,5,Prevalence,1,Global,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.365859651,2.659672134,2.09438838
+1,All Population,5,Prevalence,44634,High-middle SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,25.80665668,30.48348757,22.01389641
+1,All Population,5,Prevalence,1,Global,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.09310254,0.108672808,0.075823428
+1,All Population,5,Prevalence,6,China,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.123244182,0.182875549,0.055866931
+1,All Population,5,Prevalence,44639,Middle SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,12.26885518,15.16623373,9.912663138
+1,All Population,5,Prevalence,44636,Low-middle SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.761208372,2.09888045,1.452699765
+1,All Population,5,Prevalence,44636,Low-middle SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.080505447,0.103558728,0.061220192
+1,All Population,5,Prevalence,6,China,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,4.998799615,14.3180848,2.493394196
+1,All Population,5,Prevalence,44637,Low SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.254942026,0.397571179,0.146657246
+1,All Population,5,Prevalence,44637,Low SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.057591009,0.07589513,0.038462271
+1,All Population,5,Prevalence,44639,Middle SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.113599774,0.139484555,0.090335725
+1,All Population,5,Prevalence,44635,High SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.042213847,4.389516811,2.071682842
+1,All Population,5,Prevalence,44635,High SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.03653627,0.060421487,0.012687152
+1,All Population,6,Incidence,1,Global,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.385335198,-0.289975734,-0.455252208
+1,All Population,6,Incidence,1,Global,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.034857217,-0.018875972,-0.050633909
+1,All Population,6,Incidence,44634,High-middle SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.400009628,2.151111594,0.833005501
+1,All Population,6,Incidence,44639,Middle SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.541279651,3.99363447,1.459340595
+1,All Population,6,Incidence,44639,Middle SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.077687075,-0.050763616,-0.104303871
+1,All Population,6,Incidence,44637,Low SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.049559296,-0.024118461,-0.075344817
+1,All Population,6,Incidence,44634,High-middle SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.124163748,-0.091708319,-0.15478946
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.35124827,2.717727447,0.018164786
+1,All Population,6,Incidence,44636,Low-middle SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.610220163,-0.528033026,-0.670366948
+1,All Population,6,Incidence,44636,Low-middle SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.012604557,0.008829284,-0.032954035
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.123869539,-0.062975778,-0.176930729
+1,All Population,6,Incidence,44637,Low SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.76790464,-0.696532554,-0.809508764
+1,All Population,6,Incidence,44635,High SDI,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.098310051,-0.072984856,-0.122316926
+1,All Population,6,Incidence,44635,High SDI,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.115499419,1.719813638,0.678754175

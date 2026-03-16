@@ -1,0 +1,816 @@
+population_group_id,population_group_name,measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,metric_id,metric_name,year_start,year_end,val,upper,lower
+1,All Population,2,DALYs (Disability-Adjusted Life Years),47,Czechia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.030185263755369417,0.13586677454797533,-0.061811583824964815
+1,All Population,2,DALYs (Disability-Adjusted Life Years),202,Cameroon,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.30108796028904433,-0.01793289347267535,-0.5338168157478478
+1,All Population,2,DALYs (Disability-Adjusted Life Years),63,Ukraine,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.30264979944975384,0.5251939696061945,0.15946335236699716
+1,All Population,2,DALYs (Disability-Adjusted Life Years),160,Afghanistan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.05006727926821618,0.1636288126473624,-0.057830085114882974
+1,All Population,2,DALYs (Disability-Adjusted Life Years),204,Chad,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.5450140006147132,2.7019523962722394,-0.37810649282071995
+1,All Population,2,DALYs (Disability-Adjusted Life Years),205,Côte d'Ivoire,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.6307235409917186,-0.42144901942920304,-0.7559971423411621
+1,All Population,2,DALYs (Disability-Adjusted Life Years),49,North Macedonia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.1650832127781165,1.4374564730163035,-0.427722296365749
+1,All Population,2,DALYs (Disability-Adjusted Life Years),48,Hungary,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.11107840290190597,-0.00261472976306425,-0.2467330405308963
+1,All Population,2,DALYs (Disability-Adjusted Life Years),76,Belgium,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.03896693849622423,0.19597753688885258,-0.09715915314182365
+1,All Population,2,DALYs (Disability-Adjusted Life Years),162,Bhutan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,7.244817880912866,35.6135282825917,1.3593582541522957
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.05517972225483811,0.19434399450100615,-0.16185054308516883
+1,All Population,2,DALYs (Disability-Adjusted Life Years),33,Armenia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.12830705812979082,-0.0054050712016273225,-0.28764898209691425
+1,All Population,2,DALYs (Disability-Adjusted Life Years),23,Kiribati,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0043320825903862305,0.09356012513125168,-0.13027737606800965
+1,All Population,2,DALYs (Disability-Adjusted Life Years),133,Venezuela (Bolivarian Republic of),2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.07344829068261786,0.26128226911416325,-0.040516375582376064
+1,All Population,2,DALYs (Disability-Adjusted Life Years),90,Norway,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.03180260051230816,0.10032301955802919,-0.029019847655167366
+1,All Population,2,DALYs (Disability-Adjusted Life Years),118,Suriname,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.441066581985549,2.4315339316235947,0.7869830487816909
+1,All Population,2,DALYs (Disability-Adjusted Life Years),50,Montenegro,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.05479292885876105,0.15469042980270042,-0.04583054911946592
+1,All Population,2,DALYs (Disability-Adjusted Life Years),119,Trinidad and Tobago,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.6984374289557432,1.167596018879633,0.3448973578794533
+1,All Population,2,DALYs (Disability-Adjusted Life Years),78,Denmark,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.5518789763300324,-0.2954399100891939,-0.7468747797823114
+1,All Population,2,DALYs (Disability-Adjusted Life Years),50,Montenegro,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.051914212879442964,0.7825542402019507,-0.4801360182620943
+1,All Population,2,DALYs (Disability-Adjusted Life Years),121,Bolivia (Plurinational State of),2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,46.82322644584926,433.222386991562,8.382672502236938
+1,All Population,2,DALYs (Disability-Adjusted Life Years),19,Timor-Leste,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,55.65325199290382,98.33896776386851,32.60700302436309
+1,All Population,2,DALYs (Disability-Adjusted Life Years),52,Romania,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.5379067981172403,1.215145630457319,-0.011712466437655214
+1,All Population,2,DALYs (Disability-Adjusted Life Years),8,Taiwan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.796599199500628,7.06187261233679,0.36727037666981877
+1,All Population,2,DALYs (Disability-Adjusted Life Years),190,Uganda,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.19604084405443245,0.33402764414230557,-0.5279953832767401
+1,All Population,2,DALYs (Disability-Adjusted Life Years),48,Hungary,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.17503779937136751,0.16842877394741051,-0.4783165927092062
+1,All Population,2,DALYs (Disability-Adjusted Life Years),105,Antigua and Barbuda,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.5716776183532416,1.313114684295355,0.08536743188943707
+1,All Population,2,DALYs (Disability-Adjusted Life Years),62,Russian Federation,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.04833614091375519,0.22625192020486537,-0.10373315270479935
+1,All Population,2,DALYs (Disability-Adjusted Life Years),35,Georgia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.042430227949587944,0.15822717430800892,-0.09014195198811926
+1,All Population,2,DALYs (Disability-Adjusted Life Years),164,Nepal,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.5061055739250596,-0.11881876465191146,-0.7745376298342515
+1,All Population,2,DALYs (Disability-Adjusted Life Years),51,Poland,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.1315942447749643,0.2079108300614013,0.050108884785516804
+1,All Population,2,DALYs (Disability-Adjusted Life Years),147,Libya,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.2063060444091642,0.3341083274747614,0.08842463257522847
+1,All Population,2,DALYs (Disability-Adjusted Life Years),79,Finland,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.09212268982187537,0.01668273624133044,-0.19388145788034777
+1,All Population,2,DALYs (Disability-Adjusted Life Years),190,Uganda,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.8316765358923128,-0.739809595385693,-0.9025700047593029
+1,All Population,2,DALYs (Disability-Adjusted Life Years),298,American Samoa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.07240811836702506,0.21179777172832204,-0.04494620105199633
+1,All Population,2,DALYs (Disability-Adjusted Life Years),122,Ecuador,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.08741145300349755,0.20235268630899533,-0.03991445899574716
+1,All Population,2,DALYs (Disability-Adjusted Life Years),191,Zambia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.26547681344157015,0.17014956247716012,-0.5375013646537612
+1,All Population,2,DALYs (Disability-Adjusted Life Years),53,Serbia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.030236431544257664,0.1325817824322566,-0.06585693729978065
+1,All Population,2,DALYs (Disability-Adjusted Life Years),298,American Samoa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.4684857782730525,8.527614545913039,1.194514836153446
+1,All Population,2,DALYs (Disability-Adjusted Life Years),218,Togo,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.1573476994125012,2.727714512819377,0.2296501941892295
+1,All Population,2,DALYs (Disability-Adjusted Life Years),522,Sudan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,5.949334387923275,33.791467347018894,1.4603277089713944
+1,All Population,2,DALYs (Disability-Adjusted Life Years),77,Cyprus,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.6862845635585633,2.739021974525014,-0.14765630464505738
+1,All Population,2,DALYs (Disability-Adjusted Life Years),175,Burundi,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.3394521029425868,0.26668116597797875,-0.6616454673763045
+1,All Population,2,DALYs (Disability-Adjusted Life Years),34,Azerbaijan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.11221077983809392,0.08959293802822423,-0.3051650877434153
+1,All Population,2,DALYs (Disability-Adjusted Life Years),105,Antigua and Barbuda,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.12187259391627825,0.24633875555710055,0.024334175541495036
+1,All Population,2,DALYs (Disability-Adjusted Life Years),393,Saint Kitts and Nevis,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.05256247865218187,0.16895174133731133,-0.0686036594143118
+1,All Population,2,DALYs (Disability-Adjusted Life Years),37,Kyrgyzstan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.9585640950237692,2.0212665443212585,0.2611307228616714
+1,All Population,2,DALYs (Disability-Adjusted Life Years),204,Chad,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.32852875454828434,0.1761691015584624,-0.6612108533165845
+1,All Population,2,DALYs (Disability-Adjusted Life Years),7,Democratic People's Republic of Korea,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.1032391036300697,0.22347631375222113,-0.017934523915963174
+1,All Population,2,DALYs (Disability-Adjusted Life Years),189,United Republic of Tanzania,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.2759996419517587,-0.04346812121581609,-0.4825250594947638
+1,All Population,2,DALYs (Disability-Adjusted Life Years),136,Paraguay,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.499131158539984,5.119757579522452,2.1454040736436895
+1,All Population,2,DALYs (Disability-Adjusted Life Years),92,Spain,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.19487344862595316,0.39075432906927776,0.0106817478812436
+1,All Population,2,DALYs (Disability-Adjusted Life Years),207,Ghana,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.2509039118705625,0.2415559998304206,-0.5754549848047659
+1,All Population,2,DALYs (Disability-Adjusted Life Years),161,Bangladesh,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,558.4397255697883,819.0351925767711,407.8358590970218
+1,All Population,2,DALYs (Disability-Adjusted Life Years),176,Comoros,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.570099061588661,33.57258943654492,-0.24285869101771562
+1,All Population,2,DALYs (Disability-Adjusted Life Years),305,Bermuda,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.004680061469619224,0.09888835011717692,-0.10017266311768297
+1,All Population,2,DALYs (Disability-Adjusted Life Years),63,Ukraine,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,11.692820835299948,15.85377198930037,8.40602333144731
+1,All Population,2,DALYs (Disability-Adjusted Life Years),10,Cambodia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.06909507255397325,0.24008411934560342,-0.3721680286713245
+1,All Population,2,DALYs (Disability-Adjusted Life Years),53,Serbia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.34670115198963936,0.09664088663596836,-0.631985288663784
+1,All Population,2,DALYs (Disability-Adjusted Life Years),205,Côte d'Ivoire,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.24243806380926947,0.0742189979493297,-0.49223920704650603
+1,All Population,2,DALYs (Disability-Adjusted Life Years),149,Palestine,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,7.148447782334472,12.05051538278969,3.622699286543356
+1,All Population,2,DALYs (Disability-Adjusted Life Years),123,Peru,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.07086402156655824,0.25854986181765754,-0.0686657897696761
+1,All Population,2,DALYs (Disability-Adjusted Life Years),38,Mongolia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.2453065999464093,0.11868043503358675,-0.5599478393900206
+1,All Population,2,DALYs (Disability-Adjusted Life Years),81,Germany,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.665079441068816,-0.5378002650217169,-0.7684058808382422
+1,All Population,2,DALYs (Disability-Adjusted Life Years),91,Portugal,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.018173687584777425,0.11455454636108955,-0.08354681623340596
+1,All Population,2,DALYs (Disability-Adjusted Life Years),193,Botswana,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.6761720966352792,1.4185705035894596,0.15764933009269602
+1,All Population,2,DALYs (Disability-Adjusted Life Years),106,Bahamas,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.09457907999007158,0.23116355320962767,-0.0028492586850038353
+1,All Population,2,DALYs (Disability-Adjusted Life Years),78,Denmark,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.015532489661305889,0.12512018656201596,-0.1568812536772495
+1,All Population,2,DALYs (Disability-Adjusted Life Years),35,Georgia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.1277445976072067,6.367591262045929,1.521768514168754
+1,All Population,2,DALYs (Disability-Adjusted Life Years),92,Spain,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.8292022759102381,-0.7720639416054518,-0.8801987302397394
+1,All Population,2,DALYs (Disability-Adjusted Life Years),108,Belize,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.9310289869543175,1.7264608030441324,0.36697038971769336
+1,All Population,2,DALYs (Disability-Adjusted Life Years),25,Micronesia (Federated States of),2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,15.726107548672317,54.49500163572699,7.129105174907436
+1,All Population,2,DALYs (Disability-Adjusted Life Years),218,Togo,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.2928966703569597,0.021307526821322996,-0.5652618064224957
+1,All Population,2,DALYs (Disability-Adjusted Life Years),146,Lebanon,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.03715430841797977,0.17531395317858806,-0.14038082618583947
+1,All Population,2,DALYs (Disability-Adjusted Life Years),72,New Zealand,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.14787998610499198,0.6658634058045677,-0.5474255925046677
+1,All Population,2,DALYs (Disability-Adjusted Life Years),393,Saint Kitts and Nevis,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,6.935964200537684,15.399610477737326,3.0435488457617565
+1,All Population,2,DALYs (Disability-Adjusted Life Years),20,Viet Nam,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.722272830877309,11.850907193677859,0.3516559433082719
+1,All Population,2,DALYs (Disability-Adjusted Life Years),55,Slovenia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.10625317957733142,0.5182919326758058,-0.4874875093051618
+1,All Population,2,DALYs (Disability-Adjusted Life Years),147,Libya,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.7514562281046926,4.537420803919082,0.4777934384574593
+1,All Population,2,DALYs (Disability-Adjusted Life Years),133,Venezuela (Bolivarian Republic of),2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.6554851747233283,3.707788747538493,1.6853266268967684
+1,All Population,2,DALYs (Disability-Adjusted Life Years),121,Bolivia (Plurinational State of),2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.03270996232387125,0.15289484298217587,-0.20001110436175734
+1,All Population,2,DALYs (Disability-Adjusted Life Years),132,Panama,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.05019233386727957,0.15075281674486674,-0.04112322904013993
+1,All Population,2,DALYs (Disability-Adjusted Life Years),51,Poland,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,4.743417821963739,6.064275461908617,3.6904783405223567
+1,All Population,2,DALYs (Disability-Adjusted Life Years),208,Guinea,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.31242359025321337,0.06303502390866791,-0.5794730108706948
+1,All Population,2,DALYs (Disability-Adjusted Life Years),203,Cabo Verde,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.09104988800961984,0.21171977305817266,-0.030782048998466958
+1,All Population,2,DALYs (Disability-Adjusted Life Years),207,Ghana,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.2676647636347587,2.7950322915415398,0.2361549010825299
+1,All Population,2,DALYs (Disability-Adjusted Life Years),175,Burundi,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.8581867776738489,-0.2646322625220638,-0.9428659073072783
+1,All Population,2,DALYs (Disability-Adjusted Life Years),349,Greenland,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0030112882938056777,0.14301939837280264,-0.19973896326156632
+1,All Population,2,DALYs (Disability-Adjusted Life Years),177,Djibouti,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,246.51604649822633,1614.7824852201197,75.3318827199252
+1,All Population,2,DALYs (Disability-Adjusted Life Years),109,Cuba,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.3283792569708417,2.1851300793430237,0.6891275870795062
+1,All Population,2,DALYs (Disability-Adjusted Life Years),54,Slovakia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.05527310998602751,0.15998932262496116,-0.06736911273790082
+1,All Population,2,DALYs (Disability-Adjusted Life Years),385,Puerto Rico,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.04346089693193108,0.1423725722569499,-0.04227841101911201
+1,All Population,2,DALYs (Disability-Adjusted Life Years),36,Kazakhstan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.1587386562108555,3.450757966377428,1.1665826379911794
+1,All Population,2,DALYs (Disability-Adjusted Life Years),151,Qatar,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.09429516670889584,0.18672852376527602,0.0016779743069746838
+1,All Population,2,DALYs (Disability-Adjusted Life Years),66,Brunei Darussalam,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.052799133795611075,0.22670586490894015,-0.08788326049552686
+1,All Population,2,DALYs (Disability-Adjusted Life Years),305,Bermuda,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.32919264246056756,-0.038380411153048404,-0.5728267079045825
+1,All Population,2,DALYs (Disability-Adjusted Life Years),191,Zambia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.3080899093360961,0.10272325496889666,-0.5439290485949662
+1,All Population,2,DALYs (Disability-Adjusted Life Years),195,Namibia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.15050395897666854,0.19082664771164365,-0.43860632698833224
+1,All Population,2,DALYs (Disability-Adjusted Life Years),160,Afghanistan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,7.643959904272473,16.900318222134207,3.3230906693407087
+1,All Population,2,DALYs (Disability-Adjusted Life Years),125,Colombia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.0236556077667944,2.5391022207993634,1.5583870461681164
+1,All Population,2,DALYs (Disability-Adjusted Life Years),522,Sudan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0012446840438358055,0.0894935378327231,-0.1000935052629667
+1,All Population,2,DALYs (Disability-Adjusted Life Years),107,Barbados,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.3423120041741708,0.8073433647750108,-0.09693681991803797
+1,All Population,2,DALYs (Disability-Adjusted Life Years),416,Tuvalu,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.039833919293338585,0.07172035224330778,-0.13839948632053659
+1,All Population,2,DALYs (Disability-Adjusted Life Years),216,Senegal,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,4.60489021510173,8.52033492032131,2.0855915092491086
+1,All Population,2,DALYs (Disability-Adjusted Life Years),95,United Kingdom,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.033587184971656095,0.1034187657657798,-0.030457981152432256
+1,All Population,2,DALYs (Disability-Adjusted Life Years),139,Algeria,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.172266783840909,0.31407321698903784,0.04089978903063034
+1,All Population,2,DALYs (Disability-Adjusted Life Years),40,Turkmenistan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.2567889780340097,0.898797835834553,-0.29017720340803116
+1,All Population,2,DALYs (Disability-Adjusted Life Years),80,France,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.7258635107232185,-0.629398929545156,-0.7966928851511692
+1,All Population,2,DALYs (Disability-Adjusted Life Years),126,Costa Rica,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.6088406706316368,1.137318102648087,0.2026900293464817
+1,All Population,2,DALYs (Disability-Adjusted Life Years),7,Democratic People's Republic of Korea,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,115.49546148918171,2865.2548705571458,18.816068057506
+1,All Population,2,DALYs (Disability-Adjusted Life Years),163,India,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.3796391577229684,-0.0159235038679562,-0.6557173107908938
+1,All Population,2,DALYs (Disability-Adjusted Life Years),93,Sweden,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.3518413795281324,-0.2099287224193001,-0.48151151720026786
+1,All Population,2,DALYs (Disability-Adjusted Life Years),193,Botswana,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.11403274032685902,0.10945528155008294,-0.3706596513690359
+1,All Population,2,DALYs (Disability-Adjusted Life Years),93,Sweden,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.05981292251051504,0.06996043607078538,-0.15411135565790926
+1,All Population,2,DALYs (Disability-Adjusted Life Years),110,Dominica,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.17027644544187043,0.30207111086174787,0.047900067155951964
+1,All Population,2,DALYs (Disability-Adjusted Life Years),396,San Marino,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.04277399321350881,0.2047501892773859,-0.07841423018300697
+1,All Population,2,DALYs (Disability-Adjusted Life Years),349,Greenland,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.3584034607458019,-0.049768825493423555,-0.5532036088499018
+1,All Population,2,DALYs (Disability-Adjusted Life Years),23,Kiribati,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.03053874678674826,1.060496110245926,-0.46720202685923373
+1,All Population,2,DALYs (Disability-Adjusted Life Years),12,Lao People's Democratic Republic,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,399.61263083030946,793.8622038955654,236.63408076868367
+1,All Population,2,DALYs (Disability-Adjusted Life Years),11,Indonesia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.056187188136984235,0.19262253017027914,-0.12684926790038437
+1,All Population,2,DALYs (Disability-Adjusted Life Years),217,Sierra Leone,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,4.652444933385063,32.39265677341542,0.565689033733942
+1,All Population,2,DALYs (Disability-Adjusted Life Years),22,Fiji,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.019492245790662683,0.24460611022220563,-0.19776074682002318
+1,All Population,2,DALYs (Disability-Adjusted Life Years),148,Morocco,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.5256248597730693,5.044473670501671,-0.0012872133931248093
+1,All Population,2,DALYs (Disability-Adjusted Life Years),170,Congo,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.2424622381721224,0.10570115815363644,-0.5174886592507945
+1,All Population,2,DALYs (Disability-Adjusted Life Years),197,Eswatini,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,184.92517647081488,1337.9257493148589,49.819092330517535
+1,All Population,2,DALYs (Disability-Adjusted Life Years),109,Cuba,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.28169225132795184,0.5096500335129375,0.11820517068377295
+1,All Population,2,DALYs (Disability-Adjusted Life Years),153,Syrian Arab Republic,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.357875216918515,3.1976811109855703,0.2909985341062098
+1,All Population,2,DALYs (Disability-Adjusted Life Years),75,Austria,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.3348515554858648,-0.01803254243920219,-0.5664107569337045
+1,All Population,2,DALYs (Disability-Adjusted Life Years),149,Palestine,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.057196013615756394,0.15702741725628871,-0.045009751129070984
+1,All Population,2,DALYs (Disability-Adjusted Life Years),177,Djibouti,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.17202867156095494,0.5060832082122887,-0.5219377283242953
+1,All Population,2,DALYs (Disability-Adjusted Life Years),37,Kyrgyzstan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1828758042591391,-0.04427926295557377,-0.3454685042082714
+1,All Population,2,DALYs (Disability-Adjusted Life Years),81,Germany,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.05250853941388179,0.21012364271111583,-0.07127087009804536
+1,All Population,2,DALYs (Disability-Adjusted Life Years),123,Peru,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.135305075206504,3.2048854348472373,1.3383472279563526
+1,All Population,2,DALYs (Disability-Adjusted Life Years),416,Tuvalu,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,31.397792274810374,120.66186630139352,13.467885593144882
+1,All Population,2,DALYs (Disability-Adjusted Life Years),108,Belize,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.1337575275836025,0.24270607899448843,0.03379872461349021
+1,All Population,2,DALYs (Disability-Adjusted Life Years),396,San Marino,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.4063869273621189,0.25697293275653343,-0.6378959600190972
+1,All Population,2,DALYs (Disability-Adjusted Life Years),127,El Salvador,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.062058876960586824,0.1618799089689426,-0.027140034961037958
+1,All Population,2,DALYs (Disability-Adjusted Life Years),68,Republic of Korea,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.11414344622481136,0.36826130316201483,-0.4215503846834966
+1,All Population,2,DALYs (Disability-Adjusted Life Years),210,Liberia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.7013767381193823,40.014801695623085,0.11793214333811358
+1,All Population,2,DALYs (Disability-Adjusted Life Years),94,Switzerland,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.013821532478270514,0.146695615329685,-0.1087116153034621
+1,All Population,2,DALYs (Disability-Adjusted Life Years),162,Bhutan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.29479759826703317,0.09443153611134901,-0.5670615386313633
+1,All Population,2,DALYs (Disability-Adjusted Life Years),57,Belarus,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.10452151918344119,0.24303820842868215,-0.02714021141996833
+1,All Population,2,DALYs (Disability-Adjusted Life Years),84,Ireland,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.19506513134354955,0.3851768657116145,-0.5182132901466487
+1,All Population,2,DALYs (Disability-Adjusted Life Years),67,Japan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.2285516308265434,2.94816811029365,1.7262300360029437
+1,All Population,2,DALYs (Disability-Adjusted Life Years),195,Namibia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,5.451258013855873,10.183725571354369,2.935627167711737
+1,All Population,2,DALYs (Disability-Adjusted Life Years),97,Argentina,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.2552569925747767,1.8004382088632138,0.7887818657597209
+1,All Population,2,DALYs (Disability-Adjusted Life Years),27,Samoa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.08374907923541308,0.20098862564277328,-0.007077129210793948
+1,All Population,2,DALYs (Disability-Adjusted Life Years),82,Greece,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.06996958576910306,0.20622972770701586,-0.059272773510302745
+1,All Population,2,DALYs (Disability-Adjusted Life Years),136,Paraguay,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.0322986512430115,0.3186275623598186,-0.15495807519153942
+1,All Population,2,DALYs (Disability-Adjusted Life Years),206,Gambia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,17.838513925698066,43.40240907409908,8.086207393297443
+1,All Population,2,DALYs (Disability-Adjusted Life Years),58,Estonia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,7.018064182188243,9.807194841520815,4.893447651333548
+1,All Population,2,DALYs (Disability-Adjusted Life Years),178,Eritrea,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.32922390916056177,0.5285384077401375,-0.7508222936285697
+1,All Population,2,DALYs (Disability-Adjusted Life Years),38,Mongolia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.3866664879343866,4.695874670193145,0.9512299176834865
+1,All Population,2,DALYs (Disability-Adjusted Life Years),351,Guam,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.010618485171184112,0.10598450765509188,-0.0727360503075902
+1,All Population,2,DALYs (Disability-Adjusted Life Years),25,Micronesia (Federated States of),2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.0769525611611521,0.22567112374232484,-0.04411024362877821
+1,All Population,2,DALYs (Disability-Adjusted Life Years),95,United Kingdom,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.3838931676053339,1.8189008015980166,1.0335209628555824
+1,All Population,2,DALYs (Disability-Adjusted Life Years),210,Liberia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.2809822572197055,-0.001509957225562226,-0.5295084591665686
+1,All Population,2,DALYs (Disability-Adjusted Life Years),135,Brazil,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.9591683287514908,1.158029929637805,0.7714113128986673
+1,All Population,2,DALYs (Disability-Adjusted Life Years),180,Kenya,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1636849833115916,0.5414257886782824,-0.5025885430924713
+1,All Population,2,DALYs (Disability-Adjusted Life Years),128,Guatemala,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.002891560922546984,0.08948702289029253,-0.09529854072782955
+1,All Population,2,DALYs (Disability-Adjusted Life Years),141,Egypt,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.4238025547265014,2.8687659818228797,0.489963664169366
+1,All Population,2,DALYs (Disability-Adjusted Life Years),54,Slovakia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.10581223923266213,0.7054721206454594,-0.5251896771042326
+1,All Population,2,DALYs (Disability-Adjusted Life Years),320,Cook Islands,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.06385288048357242,0.1730260777593663,-0.03742146285123947
+1,All Population,2,DALYs (Disability-Adjusted Life Years),179,Ethiopia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.542274687060207,0.14378501026083032,-0.8245620991187089
+1,All Population,2,DALYs (Disability-Adjusted Life Years),194,Lesotho,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.11609233491854068,0.212123626758559,-0.4200358677233229
+1,All Population,2,DALYs (Disability-Adjusted Life Years),165,Pakistan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,65128.34858518143,102004.93039441956,42885.65801337839
+1,All Population,2,DALYs (Disability-Adjusted Life Years),14,Maldives,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.21435626881630643,-0.02169629899962815,-0.46597692037140387
+1,All Population,2,DALYs (Disability-Adjusted Life Years),150,Oman,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.12232382803863216,0.24105949333012985,0.00873240907865818
+1,All Population,2,DALYs (Disability-Adjusted Life Years),24,Marshall Islands,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,20.278746546073286,90.08912671279906,8.424944775806608
+1,All Population,2,DALYs (Disability-Adjusted Life Years),155,Türkiye,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.08550752073923938,0.21918432375830138,-0.045444608813193496
+1,All Population,2,DALYs (Disability-Adjusted Life Years),369,Nauru,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,19.315499486305445,78.8083379856071,9.0740620875613
+1,All Population,2,DALYs (Disability-Adjusted Life Years),151,Qatar,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.46582071926873386,0.171380248448607,-0.7251436292511126
+1,All Population,2,DALYs (Disability-Adjusted Life Years),13,Malaysia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.8460744826275892,4.280893195332596,-0.24119236044099546
+1,All Population,2,DALYs (Disability-Adjusted Life Years),83,Iceland,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.08188734036246373,0.5809197525097934,-0.4423000649669451
+1,All Population,2,DALYs (Disability-Adjusted Life Years),112,Grenada,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.15930502007175526,0.6894101997947842,-0.21804634149716556
+1,All Population,2,DALYs (Disability-Adjusted Life Years),111,Dominican Republic,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.0365743602240745,2.7625387531559005,0.04783305272586863
+1,All Population,2,DALYs (Disability-Adjusted Life Years),68,Republic of Korea,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.04595249759032767,0.189460137778411,-0.09217599428557238
+1,All Population,2,DALYs (Disability-Adjusted Life Years),11,Indonesia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,12.94558268085925,19.625596366387636,8.652081052272868
+1,All Population,2,DALYs (Disability-Adjusted Life Years),29,Tonga,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.616162592560431,3.350837877834127,0.6835376449449122
+1,All Population,2,DALYs (Disability-Adjusted Life Years),110,Dominica,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.8652279652735377,1.686095896823687,0.3103156247253617
+1,All Population,2,DALYs (Disability-Adjusted Life Years),59,Latvia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,5.006644262751144,6.8687660532263575,3.684470069682945
+1,All Population,2,DALYs (Disability-Adjusted Life Years),69,Singapore,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.16128791326072428,0.31514506555026,0.023711826178840174
+1,All Population,2,DALYs (Disability-Adjusted Life Years),129,Honduras,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1442492699481589,0.11432179103521839,-0.3730756707070735
+1,All Population,2,DALYs (Disability-Adjusted Life Years),99,Uruguay,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.040642580316157695,0.1550354656516705,-0.05915560725953822
+1,All Population,2,DALYs (Disability-Adjusted Life Years),197,Eswatini,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.21125074266373864,0.2173231129071872,-0.5165870033810462
+1,All Population,2,DALYs (Disability-Adjusted Life Years),59,Latvia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.08483981488289406,0.04527514956331959,-0.24281266096308568
+1,All Population,2,DALYs (Disability-Adjusted Life Years),413,Tokelau,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0041547395028564285,0.1258913292399247,-0.14008952543031192
+1,All Population,2,DALYs (Disability-Adjusted Life Years),173,Gabon,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.3603209943381396,7.826831985990866,0.5899540862142917
+1,All Population,2,DALYs (Disability-Adjusted Life Years),39,Tajikistan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.07375944330706909,0.41420210797461987,-0.4584428841912211
+1,All Population,2,DALYs (Disability-Adjusted Life Years),351,Guam,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,4.563421678050024,8.678300741988803,1.5371588346344955
+1,All Population,2,DALYs (Disability-Adjusted Life Years),212,Mauritania,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,6.616703868906918,61.29855123143406,-0.14186143798186357
+1,All Population,2,DALYs (Disability-Adjusted Life Years),180,Kenya,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.00998034829212338,0.2924269300774605,-0.28955754124333016
+1,All Population,2,DALYs (Disability-Adjusted Life Years),97,Argentina,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.04157682147227773,0.04838824505276105,-0.1331653987319337
+1,All Population,2,DALYs (Disability-Adjusted Life Years),27,Samoa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,19.404276697815064,70.649416549305,8.658466824331597
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44,Bosnia and Herzegovina,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.7427934375673289,4.317028929996226,0.47553277829723806
+1,All Population,2,DALYs (Disability-Adjusted Life Years),376,Northern Mariana Islands,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.0753055779753909,0.28584923701855625,-0.0422585541940928
+1,All Population,2,DALYs (Disability-Adjusted Life Years),157,Yemen,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,16.152670282903095,62.30350045304167,4.077912857516431
+1,All Population,2,DALYs (Disability-Adjusted Life Years),40,Turkmenistan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.08354283634373476,0.05655863294530129,-0.22773291946470076
+1,All Population,2,DALYs (Disability-Adjusted Life Years),87,Luxembourg,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.40709434420432195,-0.09478681175961541,-0.6539082977789695
+1,All Population,2,DALYs (Disability-Adjusted Life Years),196,South Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,18.58288734592205,26.876352946285472,13.076051237060847
+1,All Population,2,DALYs (Disability-Adjusted Life Years),114,Haiti,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1010960100216741,0.35335849978856165,-0.3946474465422733
+1,All Population,2,DALYs (Disability-Adjusted Life Years),152,Saudi Arabia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.3846357361517541,1.4809948736838845,-0.22110663947283177
+1,All Population,2,DALYs (Disability-Adjusted Life Years),26,Papua New Guinea,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.13052835613822747,-0.025282123048839457,-0.27092547864243
+1,All Population,2,DALYs (Disability-Adjusted Life Years),16,Philippines,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,177.42560054142442,232.57114482679287,135.56563882777797
+1,All Population,2,DALYs (Disability-Adjusted Life Years),84,Ireland,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.08560913787742751,0.20888384915299762,-0.05138140365171374
+1,All Population,2,DALYs (Disability-Adjusted Life Years),126,Costa Rica,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.04366874466506101,0.14413776166643913,-0.044834291288687204
+1,All Population,2,DALYs (Disability-Adjusted Life Years),139,Algeria,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,6.902480430378329,11.951730297200765,3.9813463524142607
+1,All Population,2,DALYs (Disability-Adjusted Life Years),213,Niger,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.33002970380501,0.1684712921106882,-0.6641148013215936
+1,All Population,2,DALYs (Disability-Adjusted Life Years),130,Mexico,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.9493291754491024,1.1267608313877182,0.7930891715052827
+1,All Population,2,DALYs (Disability-Adjusted Life Years),45,Bulgaria,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.06490029615745894,0.16681125248835685,-0.022760473268774346
+1,All Population,2,DALYs (Disability-Adjusted Life Years),182,Malawi,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.370774700906137,0.2705286982002966,-0.6385842485563474
+1,All Population,2,DALYs (Disability-Adjusted Life Years),60,Lithuania,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.042754608694756786,0.16196683009564194,-0.07109893466963588
+1,All Population,2,DALYs (Disability-Adjusted Life Years),71,Australia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.029367438901990856,0.6019483657211977,-0.4379940389684998
+1,All Population,2,DALYs (Disability-Adjusted Life Years),85,Israel,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.01047109222151184,0.14136300425271253,-0.12009638785112264
+1,All Population,2,DALYs (Disability-Adjusted Life Years),113,Guyana,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.17084002595188932,0.40559461729825225,0.011541956407151815
+1,All Population,2,DALYs (Disability-Adjusted Life Years),15,Myanmar,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.02660271187849301,0.2830947166512446,-0.2810435941673965
+1,All Population,2,DALYs (Disability-Adjusted Life Years),101,Canada,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.15864721080919966,0.20365111151709858,-0.4036764709425606
+1,All Population,2,DALYs (Disability-Adjusted Life Years),112,Grenada,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.23125108974489825,0.3736797340368222,0.11706840053464845
+1,All Population,2,DALYs (Disability-Adjusted Life Years),57,Belarus,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,7.0924968029133675,9.71740931095493,5.069785006759068
+1,All Population,2,DALYs (Disability-Adjusted Life Years),13,Malaysia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.13018048397293433,0.13370209737844133,-0.37410961624704286
+1,All Population,2,DALYs (Disability-Adjusted Life Years),209,Guinea-Bissau,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.25852881364047137,0.1543363888646038,-0.5781213553910398
+1,All Population,2,DALYs (Disability-Adjusted Life Years),422,United States Virgin Islands,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.23411885013012623,0.1634728954644057,-0.5030920492217289
+1,All Population,2,DALYs (Disability-Adjusted Life Years),98,Chile,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.04776462358667702,0.13590606906097338,-0.060360178111200084
+1,All Population,2,DALYs (Disability-Adjusted Life Years),143,Iraq,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.07503311994580386,0.04875409968363676,-0.18009612082624651
+1,All Population,2,DALYs (Disability-Adjusted Life Years),213,Niger,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.4282859400275747,1.3173415453458537,-0.12340216367803046
+1,All Population,2,DALYs (Disability-Adjusted Life Years),99,Uruguay,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.2934532724196464,3.4034344048051612,1.5175818925371185
+1,All Population,2,DALYs (Disability-Adjusted Life Years),131,Nicaragua,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.8506486734131047,3.0016212337636237,1.103621244592781
+1,All Population,2,DALYs (Disability-Adjusted Life Years),369,Nauru,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.07444143132149832,0.24201765655695506,-0.033322357848008126
+1,All Population,2,DALYs (Disability-Adjusted Life Years),183,Mauritius,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,15.144761661909236,41.55991281641958,7.491821532594095
+1,All Population,2,DALYs (Disability-Adjusted Life Years),61,Republic of Moldova,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,4.690075952418171,6.757090442877731,2.9117266014191356
+1,All Population,2,DALYs (Disability-Adjusted Life Years),33,Armenia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.224047138049332,6.696331945309431,1.5746289209891224
+1,All Population,2,DALYs (Disability-Adjusted Life Years),153,Syrian Arab Republic,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.09659196671458298,0.08235269332610304,-0.32879358239162776
+1,All Population,2,DALYs (Disability-Adjusted Life Years),116,Saint Lucia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.1752864253461091,0.7218739801986195,-0.19609970089956774
+1,All Population,2,DALYs (Disability-Adjusted Life Years),181,Madagascar,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,562.4916323018529,2239.1202006518065,212.98952975598766
+1,All Population,2,DALYs (Disability-Adjusted Life Years),102,United States of America,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.05840544963262414,-0.01645775517531429,-0.10131897136975845
+1,All Population,2,DALYs (Disability-Adjusted Life Years),43,Albania,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.027527205983903257,0.08960742602655175,-0.14325699425227473
+1,All Population,2,DALYs (Disability-Adjusted Life Years),29,Tonga,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.0647782968065826,0.1664136933055827,-0.022607681129688608
+1,All Population,2,DALYs (Disability-Adjusted Life Years),202,Cameroon,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.708131916869161,6.660269202600154,0.6437270313423579
+1,All Population,2,DALYs (Disability-Adjusted Life Years),128,Guatemala,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.11711208582849116,0.12915953313480577,-0.31525611153904975
+1,All Population,2,DALYs (Disability-Adjusted Life Years),41,Uzbekistan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.050357948845595614,0.07258925388076899,-0.20935502399684774
+1,All Population,2,DALYs (Disability-Adjusted Life Years),47,Czechia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.25095422349107127,1.156352807003444,-0.2524447391018392
+1,All Population,2,DALYs (Disability-Adjusted Life Years),198,Zimbabwe,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.03991491871666976,0.4083405358575416,-0.2502740258019306
+1,All Population,2,DALYs (Disability-Adjusted Life Years),154,Tunisia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.009647174497964435,0.16428968264784471,-0.197836774975656
+1,All Population,2,DALYs (Disability-Adjusted Life Years),367,Monaco,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.28964887356070135,0.29264629635795236,-0.5473184276568155
+1,All Population,2,DALYs (Disability-Adjusted Life Years),72,New Zealand,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.09214956227179996,0.23619075475451157,-0.07035949564462257
+1,All Population,2,DALYs (Disability-Adjusted Life Years),28,Solomon Islands,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,22.994690506657076,86.9860252569637,9.968387514747988
+1,All Population,2,DALYs (Disability-Adjusted Life Years),86,Italy,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.7143897873308869,-0.6564411628111066,-0.7635161167114132
+1,All Population,2,DALYs (Disability-Adjusted Life Years),215,Sao Tome and Principe,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.20413946184126858,0.16265728148603636,-0.49939788327448537
+1,All Population,2,DALYs (Disability-Adjusted Life Years),140,Bahrain,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.396827289198687,7.190430701999667,1.2425773381867986
+1,All Population,2,DALYs (Disability-Adjusted Life Years),17,Sri Lanka,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.7309555709224211,4.927468721386379,0.08672749604246106
+1,All Population,2,DALYs (Disability-Adjusted Life Years),15,Myanmar,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,75.77693061035556,135.06674547743916,25.3974709781905
+1,All Population,2,DALYs (Disability-Adjusted Life Years),215,Sao Tome and Principe,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.3019073494908322,19.644931892698573,-0.4167176032288468
+1,All Population,2,DALYs (Disability-Adjusted Life Years),155,Türkiye,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,5.386563821998671,10.263973939897843,2.7057639211493987
+1,All Population,2,DALYs (Disability-Adjusted Life Years),115,Jamaica,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.5527791666606828,1.1653985190435128,0.10221491088515511
+1,All Population,2,DALYs (Disability-Adjusted Life Years),129,Honduras,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.33059681341882047,0.7352600161829623,-0.043262735557985765
+1,All Population,2,DALYs (Disability-Adjusted Life Years),90,Norway,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.2306796099832193,2.0373593755184265,0.608019936717702
+1,All Population,2,DALYs (Disability-Adjusted Life Years),211,Mali,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.848677455928376,14.023659215141038,0.10753951885626516
+1,All Population,2,DALYs (Disability-Adjusted Life Years),18,Thailand,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0745328541371928,0.07922129401233821,-0.23951999142310315
+1,All Population,2,DALYs (Disability-Adjusted Life Years),45,Bulgaria,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.412363194924039,1.2279388092172914,-0.10964172475860627
+1,All Population,2,DALYs (Disability-Adjusted Life Years),145,Kuwait,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.5362819325558155,1.9025800042008831,-0.18175863000124584
+1,All Population,2,DALYs (Disability-Adjusted Life Years),141,Egypt,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.019606306034909537,0.14167430407863615,-0.10573139023253914
+1,All Population,2,DALYs (Disability-Adjusted Life Years),102,United States of America,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.7032761608504571,-0.6387880385019794,-0.7508498834124129
+1,All Population,2,DALYs (Disability-Adjusted Life Years),185,Rwanda,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.504747283870712,-0.062459545060104225,-0.7544818617905622
+1,All Population,2,DALYs (Disability-Adjusted Life Years),435,South Sudan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.577335044809781,25.98904947018672,0.21814107632150767
+1,All Population,2,DALYs (Disability-Adjusted Life Years),101,Canada,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.014081992561000832,0.08291060532333092,-0.11168067625470887
+1,All Population,2,DALYs (Disability-Adjusted Life Years),376,Northern Mariana Islands,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.8186177064756488,3.988961379193167,0.5270176100668371
+1,All Population,2,DALYs (Disability-Adjusted Life Years),60,Lithuania,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.9152749782119716,5.376241649068187,2.7793032618816023
+1,All Population,2,DALYs (Disability-Adjusted Life Years),169,Central African Republic,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.11730773268206547,0.325534025084672,-0.42717393808029447
+1,All Population,2,DALYs (Disability-Adjusted Life Years),118,Suriname,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.11517673327848563,0.27485904205930145,0.0008174168364344431
+1,All Population,2,DALYs (Disability-Adjusted Life Years),183,Mauritius,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.10219997565897868,0.22908668873711674,0.005164905687197522
+1,All Population,2,DALYs (Disability-Adjusted Life Years),43,Albania,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.31286623981261064,0.26509804638026463,-0.6278539011285984
+1,All Population,2,DALYs (Disability-Adjusted Life Years),168,Angola,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.31586485053864505,0.026562515078118257,-0.5879800717004573
+1,All Population,2,DALYs (Disability-Adjusted Life Years),156,United Arab Emirates,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,5.782474681448674,11.329135167116824,3.1414751820567295
+1,All Population,2,DALYs (Disability-Adjusted Life Years),87,Luxembourg,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.008736550309232002,0.1315589458331692,-0.12119127855847699
+1,All Population,2,DALYs (Disability-Adjusted Life Years),185,Rwanda,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.14490839584562323,17.135005445651373,-0.7852531535115665
+1,All Population,2,DALYs (Disability-Adjusted Life Years),117,Saint Vincent and the Grenadines,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.1751812735137245,0.3194247919175581,0.06804338567732088
+1,All Population,2,DALYs (Disability-Adjusted Life Years),75,Austria,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.07434486764540661,0.20129723265498525,-0.04782121822163035
+1,All Population,2,DALYs (Disability-Adjusted Life Years),88,Malta,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.0636804591864438,0.1995531633741214,-0.043161001422975194
+1,All Population,2,DALYs (Disability-Adjusted Life Years),216,Senegal,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.3381933155062323,-0.0062951404527536335,-0.5934381098883417
+1,All Population,2,DALYs (Disability-Adjusted Life Years),184,Mozambique,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.40784917815027505,-0.14151010635494865,-0.6445232334833734
+1,All Population,2,DALYs (Disability-Adjusted Life Years),374,Niue,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.05990272454146294,0.1801925012679523,-0.02838075684353455
+1,All Population,2,DALYs (Disability-Adjusted Life Years),61,Republic of Moldova,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.14076808296248314,0.009198028818160045,-0.301440794793137
+1,All Population,2,DALYs (Disability-Adjusted Life Years),116,Saint Lucia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.20632223791203388,0.4025112867420343,0.0814864009440892
+1,All Population,2,DALYs (Disability-Adjusted Life Years),380,Palau,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.13738229233369942,0.27107638106382653,0.013225220751772973
+1,All Population,2,DALYs (Disability-Adjusted Life Years),17,Sri Lanka,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0277741107759184,0.08587206679804447,-0.16590459632465857
+1,All Population,2,DALYs (Disability-Adjusted Life Years),200,Benin,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.2047611841134045,2.913868268852465,0.16420842359425886
+1,All Population,2,DALYs (Disability-Adjusted Life Years),30,Vanuatu,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.036785297171684626,0.14251425900991666,-0.061081516153560826
+1,All Population,2,DALYs (Disability-Adjusted Life Years),19,Timor-Leste,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.01669376675189448,0.48391018417326964,-0.23867898718370975
+1,All Population,2,DALYs (Disability-Adjusted Life Years),142,Iran (Islamic Republic of),2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.2997983801636029,0.38065360929320047,0.21060343531314124
+1,All Population,2,DALYs (Disability-Adjusted Life Years),74,Andorra,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.42924127476819013,0.04964020084857507,-0.6396847172692406
+1,All Population,2,DALYs (Disability-Adjusted Life Years),187,Somalia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.3189951083102274,9.818761250207366,-0.13110937504046996
+1,All Population,2,DALYs (Disability-Adjusted Life Years),201,Burkina Faso,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.9360352336398469,-0.8969070033934298,-0.9609997642488377
+1,All Population,2,DALYs (Disability-Adjusted Life Years),143,Iraq,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,6.031325272758835,12.54794670879501,2.956221880701918
+1,All Population,2,DALYs (Disability-Adjusted Life Years),171,Democratic Republic of the Congo,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.8301654489182544,-0.6878026079664588,-0.9150404629374347
+1,All Population,2,DALYs (Disability-Adjusted Life Years),44,Bosnia and Herzegovina,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.07285317424668825,0.16498336520836704,-0.03854542191209315
+1,All Population,2,DALYs (Disability-Adjusted Life Years),157,Yemen,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.0326785380015203,0.1452027700918445,-0.06909153195923483
+1,All Population,2,DALYs (Disability-Adjusted Life Years),131,Nicaragua,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.052044310448759706,0.2311551193606201,-0.10419918342766032
+1,All Population,2,DALYs (Disability-Adjusted Life Years),89,Netherlands,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.3537265104774722,-0.068301487175219,-0.5461872654148309
+1,All Population,2,DALYs (Disability-Adjusted Life Years),170,Congo,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.14310067497519607,0.8053175592255736,-0.3372404404988806
+1,All Population,2,DALYs (Disability-Adjusted Life Years),186,Seychelles,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,5.818064857867638,15.705715999397288,1.215384729222764
+1,All Population,2,DALYs (Disability-Adjusted Life Years),187,Somalia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.22636993787632606,0.39683820435953576,-0.571664655991885
+1,All Population,2,DALYs (Disability-Adjusted Life Years),380,Palau,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,21.940759861914803,75.96418832073009,10.41074813588253
+1,All Population,2,DALYs (Disability-Adjusted Life Years),172,Equatorial Guinea,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,25.08720015187737,59.88171563635984,13.060295157587642
+1,All Population,2,DALYs (Disability-Adjusted Life Years),214,Nigeria,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.27979314590782084,-0.0026223588613202994,-0.540986146175338
+1,All Population,2,DALYs (Disability-Adjusted Life Years),145,Kuwait,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.11031679341374735,0.25220894713544556,0.007090321622513521
+1,All Population,2,DALYs (Disability-Adjusted Life Years),46,Croatia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.09531806867176637,0.8003963735152695,-0.3741211667310245
+1,All Population,2,DALYs (Disability-Adjusted Life Years),144,Jordan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.0360020342203735,4.475761994717571,0.7591750454052709
+1,All Population,2,DALYs (Disability-Adjusted Life Years),173,Gabon,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.12748807287425157,0.14086364706070778,-0.3966551418195709
+1,All Population,2,DALYs (Disability-Adjusted Life Years),132,Panama,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.0362832689136463,1.6789091017017606,0.5633014354833678
+1,All Population,2,DALYs (Disability-Adjusted Life Years),135,Brazil,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.2684953238825597,0.47565722175348185,0.14004298900976686
+1,All Population,2,DALYs (Disability-Adjusted Life Years),140,Bahrain,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.037830214080355355,0.13914965197047122,-0.059093199304093916
+1,All Population,2,DALYs (Disability-Adjusted Life Years),142,Iran (Islamic Republic of),2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,9.278826654886274,12.111570660313902,6.779144215440871
+1,All Population,2,DALYs (Disability-Adjusted Life Years),144,Jordan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.0791597793058412,0.19057487989511293,-0.012898580139668967
+1,All Population,2,DALYs (Disability-Adjusted Life Years),76,Belgium,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.3538366677136222,-0.021133580196883966,-0.5757213403117976
+1,All Population,2,DALYs (Disability-Adjusted Life Years),91,Portugal,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.044772666256787136,0.4864236494828444,-0.3270067147277153
+1,All Population,2,DALYs (Disability-Adjusted Life Years),77,Cyprus,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.10137567492175792,0.25744994123708703,-0.04660990727219987
+1,All Population,2,DALYs (Disability-Adjusted Life Years),79,Finland,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.393768010064332,-0.049134852211269155,-0.6255373359200017
+1,All Population,2,DALYs (Disability-Adjusted Life Years),80,France,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.006572372056454126,0.12974446426034106,-0.12089004299825146
+1,All Population,2,DALYs (Disability-Adjusted Life Years),94,Switzerland,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.4723831781851114,-0.2242502578376927,-0.6493690251320156
+1,All Population,2,DALYs (Disability-Adjusted Life Years),82,Greece,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.12528234104824854,0.3878467801601869,-0.4376965085478619
+1,All Population,2,DALYs (Disability-Adjusted Life Years),83,Iceland,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.0392150831064577,0.1747321718497852,-0.0812623653578681
+1,All Population,2,DALYs (Disability-Adjusted Life Years),85,Israel,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.3329360699750789,-0.036812478968768506,-0.5695076804207442
+1,All Population,2,DALYs (Disability-Adjusted Life Years),86,Italy,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.1737622883398841,0.28285116622774886,0.08290709387569699
+1,All Population,2,DALYs (Disability-Adjusted Life Years),88,Malta,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.06274571001531123,0.640836008784893,-0.41101082577563086
+1,All Population,2,DALYs (Disability-Adjusted Life Years),89,Netherlands,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.01675436256643663,0.10204085050586878,-0.12845704721813417
+1,All Population,2,DALYs (Disability-Adjusted Life Years),98,Chile,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.2493443968587705,3.2313001444227822,1.5119646121596764
+1,All Population,2,DALYs (Disability-Adjusted Life Years),6,China,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,8.297743548870441,112.27613305881256,3.1737414065129697
+1,All Population,2,DALYs (Disability-Adjusted Life Years),8,Taiwan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.17615795637675088,0.34670858457241843,0.01266198568612144
+1,All Population,2,DALYs (Disability-Adjusted Life Years),10,Cambodia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1108.0067524952462,2357.6970266084154,304.00230110508505
+1,All Population,2,DALYs (Disability-Adjusted Life Years),12,Lao People's Democratic Republic,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.06986167073596238,0.4561696173251273,-0.244388148202014
+1,All Population,2,DALYs (Disability-Adjusted Life Years),14,Maldives,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.459946229039442,5.2046525999507995,-0.02589880164185278
+1,All Population,2,DALYs (Disability-Adjusted Life Years),49,North Macedonia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.029679469534032218,0.17275357513231754,-0.118107635221611
+1,All Population,2,DALYs (Disability-Adjusted Life Years),146,Lebanon,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,5.787615142936546,9.034895787694344,3.6979086071994756
+1,All Population,2,DALYs (Disability-Adjusted Life Years),62,Russian Federation,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,9.416369981630279,10.275040825233146,8.62163019738673
+1,All Population,2,DALYs (Disability-Adjusted Life Years),203,Cabo Verde,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.08437989994045234,1.6708501972322605,-0.6058261221193402
+1,All Population,2,DALYs (Disability-Adjusted Life Years),189,United Republic of Tanzania,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.5309539708109421,-0.3023512691171676,-0.7082008935245938
+1,All Population,2,DALYs (Disability-Adjusted Life Years),34,Azerbaijan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.2468119873078012,0.25224869526398214,-0.5062794805296509
+1,All Population,2,DALYs (Disability-Adjusted Life Years),16,Philippines,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.23722448019103543,0.5135203046304562,0.06358177529652496
+1,All Population,2,DALYs (Disability-Adjusted Life Years),148,Morocco,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.07160493765753931,0.02096341675316948,-0.16819992848647883
+1,All Population,2,DALYs (Disability-Adjusted Life Years),36,Kazakhstan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.07675675779326818,0.030265095081858102,-0.2000943672468605
+1,All Population,2,DALYs (Disability-Adjusted Life Years),150,Oman,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,5.997825864857597,12.284148781758915,2.408286614964783
+1,All Population,2,DALYs (Disability-Adjusted Life Years),52,Romania,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.029552142056128074,0.1275006000131757,-0.06911717702011401
+1,All Population,2,DALYs (Disability-Adjusted Life Years),206,Gambia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.2103209212272901,0.10783611947184406,-0.46135159455351915
+1,All Population,2,DALYs (Disability-Adjusted Life Years),18,Thailand,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.2131957716049464,2.35740036156517,-0.42892244504404115
+1,All Population,2,DALYs (Disability-Adjusted Life Years),152,Saudi Arabia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.12341718725909384,0.2286984814758662,0.024682202965564996
+1,All Population,2,DALYs (Disability-Adjusted Life Years),66,Brunei Darussalam,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.0872776075462092,2.4823440455648873,0.21485683968392666
+1,All Population,2,DALYs (Disability-Adjusted Life Years),39,Tajikistan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.23260959262730124,0.03668539939487571,-0.4675228628630957
+1,All Population,2,DALYs (Disability-Adjusted Life Years),194,Lesotho,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,8.321312920451124,17.127599264229882,4.64684369220169
+1,All Population,2,DALYs (Disability-Adjusted Life Years),208,Guinea,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.717293264694299,11.515970284156673,1.0738008404726784
+1,All Population,2,DALYs (Disability-Adjusted Life Years),55,Slovenia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.03520045610817397,0.15477009619861148,-0.07814934740342902
+1,All Population,2,DALYs (Disability-Adjusted Life Years),154,Tunisia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,35.89624053471595,368.76760032575964,6.712199807974166
+1,All Population,2,DALYs (Disability-Adjusted Life Years),67,Japan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.09804239365409619,0.1568229451890643,0.05080557221687049
+1,All Population,2,DALYs (Disability-Adjusted Life Years),209,Guinea-Bissau,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.2436668388541126,7.789423566076318,1.0376125819545656
+1,All Population,2,DALYs (Disability-Adjusted Life Years),41,Uzbekistan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.3584288402591884,2.3137249980239405,0.4555717638417882
+1,All Population,2,DALYs (Disability-Adjusted Life Years),196,South Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.24040653225640987,-0.0793789789559026,-0.40332628259021597
+1,All Population,2,DALYs (Disability-Adjusted Life Years),156,United Arab Emirates,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.14695943979545176,0.31519830240061886,-0.01681192804136832
+1,All Population,2,DALYs (Disability-Adjusted Life Years),69,Singapore,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.6252840870472415,1.6134843554321878,-0.05435236491200679
+1,All Population,2,DALYs (Disability-Adjusted Life Years),58,Estonia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.05410382844247518,0.08452568210901709,-0.18571418597692171
+1,All Population,2,DALYs (Disability-Adjusted Life Years),20,Viet Nam,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.11905215409699411,0.418091688101006,-0.14357824542999656
+1,All Population,2,DALYs (Disability-Adjusted Life Years),211,Mali,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.4339565025724792,-0.14124315943813803,-0.6628086341567518
+1,All Population,2,DALYs (Disability-Adjusted Life Years),106,Bahamas,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.26764964057188373,0.818187255140171,-0.08790715832707734
+1,All Population,2,DALYs (Disability-Adjusted Life Years),217,Sierra Leone,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.17590249052465884,0.3732319258126767,-0.49673074891571023
+1,All Population,2,DALYs (Disability-Adjusted Life Years),198,Zimbabwe,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.24653544274085706,0.07525144238717717,-0.48612099791587404
+1,All Population,2,DALYs (Disability-Adjusted Life Years),212,Mauritania,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.35381250565448674,-0.011067737585275178,-0.6376370497832936
+1,All Population,2,DALYs (Disability-Adjusted Life Years),71,Australia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.05270166508444721,0.07489204686603732,-0.16864886446671104
+1,All Population,2,DALYs (Disability-Adjusted Life Years),107,Barbados,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.0761796547093814,0.22325581406608053,-0.027210233561690937
+1,All Population,2,DALYs (Disability-Adjusted Life Years),22,Fiji,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.7593370945086593,2.32633482181617,-0.09320079545707849
+1,All Population,2,DALYs (Disability-Adjusted Life Years),46,Croatia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.04758822790725242,0.13308026892058497,-0.052682119396817204
+1,All Population,2,DALYs (Disability-Adjusted Life Years),119,Trinidad and Tobago,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.13941105527037764,0.26534097561399805,0.024863963021249207
+1,All Population,2,DALYs (Disability-Adjusted Life Years),200,Benin,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.23178945410858928,0.21707802209156224,-0.5083342778268689
+1,All Population,2,DALYs (Disability-Adjusted Life Years),320,Cook Islands,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,16.62665491723157,68.94046195450716,6.888740536191978
+1,All Population,2,DALYs (Disability-Adjusted Life Years),214,Nigeria,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.4217276081627785,5.370688234478251,2.1319114935141785
+1,All Population,2,DALYs (Disability-Adjusted Life Years),24,Marshall Islands,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.08315907127709261,0.21044463232529378,-0.014399334804869806
+1,All Population,2,DALYs (Disability-Adjusted Life Years),74,Andorra,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.0012051673787667621,0.15060951439679773,-0.12452184563460769
+1,All Population,2,DALYs (Disability-Adjusted Life Years),201,Burkina Faso,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.36853896482309556,-0.10977237128194567,-0.5770634573039035
+1,All Population,2,DALYs (Disability-Adjusted Life Years),111,Dominican Republic,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.029086371479952345,0.2884120695832462,-0.29956906726190047
+1,All Population,2,DALYs (Disability-Adjusted Life Years),26,Papua New Guinea,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,171.93709518921085,430.73964291673155,74.63515479208891
+1,All Population,2,DALYs (Disability-Adjusted Life Years),122,Ecuador,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.3317593681955286,4.491798845864464,2.3383444427488174
+1,All Population,2,DALYs (Disability-Adjusted Life Years),113,Guyana,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.8459984960016926,1.4399523017890234,0.33944203218331687
+1,All Population,2,DALYs (Disability-Adjusted Life Years),114,Haiti,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.5223267001674684,-0.23159549529995865,-0.6961295519534398
+1,All Population,2,DALYs (Disability-Adjusted Life Years),28,Solomon Islands,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.018462097364368796,0.14529807437238704,-0.10412667173739046
+1,All Population,2,DALYs (Disability-Adjusted Life Years),161,Bangladesh,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.6355058382007762,-0.41691253317896315,-0.7734000992877609
+1,All Population,2,DALYs (Disability-Adjusted Life Years),125,Colombia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.020585019833360634,0.0893806047335061,-0.1040708301824591
+1,All Population,2,DALYs (Disability-Adjusted Life Years),115,Jamaica,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.13115792210195515,0.24216268025617166,0.03435025223307991
+1,All Population,2,DALYs (Disability-Adjusted Life Years),30,Vanuatu,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,21.111178373502888,78.96701870049839,9.308052152011134
+1,All Population,2,DALYs (Disability-Adjusted Life Years),163,India,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,68.68559969364827,142.8242007280624,36.443721223951265
+1,All Population,2,DALYs (Disability-Adjusted Life Years),117,Saint Vincent and the Grenadines,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.6636991348266406,1.3504721887146152,0.14315620673219076
+1,All Population,2,DALYs (Disability-Adjusted Life Years),127,El Salvador,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.3118106350417962,2.1428240742751328,0.628968870720528
+1,All Population,2,DALYs (Disability-Adjusted Life Years),165,Pakistan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.33123206257394816,0.29668453791676247,-0.6989609913283126
+1,All Population,2,DALYs (Disability-Adjusted Life Years),168,Angola,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,17.715906859083532,82.70322525208056,5.060676128798837
+1,All Population,2,DALYs (Disability-Adjusted Life Years),130,Mexico,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.14735196220057148,0.30521428663142414,0.041326625262721434
+1,All Population,2,DALYs (Disability-Adjusted Life Years),169,Central African Republic,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.08021323288089216,0.5155113319091078,-0.47293176345253807
+1,All Population,2,DALYs (Disability-Adjusted Life Years),171,Democratic Republic of the Congo,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.22611080965721483,0.11044211052067633,-0.5026788856034233
+1,All Population,2,DALYs (Disability-Adjusted Life Years),172,Equatorial Guinea,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.3974266321656811,-0.04909709548114537,-0.6663187434044413
+1,All Population,2,DALYs (Disability-Adjusted Life Years),176,Comoros,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.3257463628932631,0.03938904985760471,-0.5816009895678784
+1,All Population,2,DALYs (Disability-Adjusted Life Years),385,Puerto Rico,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.6913350897251228,-0.5977616235330101,-0.7619304676082803
+1,All Population,2,DALYs (Disability-Adjusted Life Years),413,Tokelau,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,17.429177445629872,65.21862930416943,7.665839405540578
+1,All Population,2,DALYs (Disability-Adjusted Life Years),422,United States Virgin Islands,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.14077739968037928,0.3029092746955958,0.03280227553164918
+1,All Population,2,DALYs (Disability-Adjusted Life Years),435,South Sudan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.23485926588819145,0.5080451004198203,-0.6510778333881411
+1,All Population,2,DALYs (Disability-Adjusted Life Years),367,Monaco,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.027283904930586994,0.11140898322180942,-0.12907409869413192
+1,All Population,2,DALYs (Disability-Adjusted Life Years),178,Eritrea,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.3800109299252685,5.259404118754226,-0.47170332021694383
+1,All Population,2,DALYs (Disability-Adjusted Life Years),179,Ethiopia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.29553386982011876,0.4841562212335606,-0.6535185729494312
+1,All Population,2,DALYs (Disability-Adjusted Life Years),181,Madagascar,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.30787498569067395,0.2587953748097203,-0.6081614778825685
+1,All Population,2,DALYs (Disability-Adjusted Life Years),182,Malawi,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.2877981733843223,0.2845830149086921,-0.5854277088204304
+1,All Population,2,DALYs (Disability-Adjusted Life Years),184,Mozambique,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,8.984046806372936,23.306560456947338,4.235177061999649
+1,All Population,2,DALYs (Disability-Adjusted Life Years),186,Seychelles,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.08901638379298832,0.09513015083263295,-0.3159768826742149
+1,All Population,2,DALYs (Disability-Adjusted Life Years),374,Niue,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,14.934906105217792,68.88898185880866,6.4522523198383865
+1,All Population,6,Incidence,143,Iraq,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,4.043275431890293,11.801320104862045,0.9515448095557718
+1,All Population,6,Incidence,163,India,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.0045420771817313,2.4263514238887707,0.1950002739655418
+1,All Population,6,Incidence,123,Peru,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.1055801348625386,1.2835570516286978,-0.7020361843735
+1,All Population,6,Incidence,130,Mexico,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.1498112755169589,0.0484825741623183,-0.3417631280401843
+1,All Population,6,Incidence,183,Mauritius,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0938325699512508,-0.0133731512661215,-0.1729232330798834
+1,All Population,6,Incidence,50,Montenegro,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.9914333529652374,1.6164840204629356,0.5471963739662351
+1,All Population,6,Incidence,123,Peru,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0958300760909493,-0.0084658020439162,-0.1672739534962052
+1,All Population,6,Incidence,63,Ukraine,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,21.738542765917376,33.1331912634691,14.138622945321268
+1,All Population,6,Incidence,143,Iraq,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.2027426881070369,-0.0990494324171884,-0.2978801581682152
+1,All Population,6,Incidence,385,Puerto Rico,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.9318520270047496,-0.9087688975550068,-0.9502287585324602
+1,All Population,6,Incidence,177,Djibouti,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.7190387903335118,19.1696803201844,-0.5961057346227572
+1,All Population,6,Incidence,163,India,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0125355431073197,0.0254119987795573,-0.0495215832519096
+1,All Population,6,Incidence,50,Montenegro,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0914821437225027,-0.0068192025096954,-0.1647344585744568
+1,All Population,6,Incidence,198,Zimbabwe,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.937880408408383,-0.9098142126129504,-0.9609956506369904
+1,All Population,6,Incidence,170,Congo,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.684645458299495,0.2192398352728241,-0.9208091989193432
+1,All Population,6,Incidence,385,Puerto Rico,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.10958041165245,-0.0353108011618819,-0.1827744227189658
+1,All Population,6,Incidence,191,Zambia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.8582192061727365,-0.7483879252782576,-0.9330208034451076
+1,All Population,6,Incidence,191,Zambia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1669699620398242,-0.0966883882241098,-0.2324532799683149
+1,All Population,6,Incidence,23,Kiribati,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.4369260336782116,0.8034795586741057,-0.790042138990729
+1,All Population,6,Incidence,43,Albania,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.3637331160683206,-0.1343878628566903,-0.5558214837547223
+1,All Population,6,Incidence,63,Ukraine,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.2143133871722509,-0.1455436877067744,-0.2707278315113895
+1,All Population,6,Incidence,157,Yemen,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,8.793369149262357,35.15036615107573,1.8268069486895235
+1,All Population,6,Incidence,170,Congo,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1146828344908093,-0.0504099270839213,-0.1659624981458998
+1,All Population,6,Incidence,157,Yemen,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0561978661944216,0.0157659081450868,-0.1234192849007195
+1,All Population,6,Incidence,43,Albania,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1405879016245515,-0.0766212308236029,-0.2163528776332633
+1,All Population,6,Incidence,130,Mexico,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0985233791075826,-0.0607507359801157,-0.1361495797748925
+1,All Population,6,Incidence,184,Mozambique,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.5780466830521951,3.287203240044088,-0.3302848574506433
+1,All Population,6,Incidence,435,South Sudan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.1926387870818511,3.3461915585742963,-0.7878845679363481
+1,All Population,6,Incidence,198,Zimbabwe,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1875868105879351,-0.1242396546700062,-0.2529393324592756
+1,All Population,6,Incidence,97,Argentina,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.094107662089889,-0.0223273780354859,-0.1661212246228424
+1,All Population,6,Incidence,150,Oman,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.209902333378622,4.784247746451156,1.274900082354868
+1,All Population,6,Incidence,23,Kiribati,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0561718284787433,0.0232952681385866,-0.1371631945873229
+1,All Population,6,Incidence,90,Norway,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0718509313307405,-0.0432524637279764,-0.0999206075250983
+1,All Population,6,Incidence,10,Cambodia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,27.932743145827583,43.34266027884871,14.14615703681037
+1,All Population,6,Incidence,30,Vanuatu,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0414519688868054,0.049353743868968,-0.1110636604044637
+1,All Population,6,Incidence,144,Jordan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.191491156466742,0.1836901006525829,-0.4831713785204088
+1,All Population,6,Incidence,164,Nepal,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.0,0.0,0.0
+1,All Population,6,Incidence,17,Sri Lanka,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.961444683065819,27.520734361430467,-0.6870043772515524
+1,All Population,6,Incidence,393,Saint Kitts and Nevis,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.0226787262023697,0.7775713556238842,-0.5903009415060649
+1,All Population,6,Incidence,37,Kyrgyzstan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0867684777342359,0.0232749050712912,-0.1882761929798424
+1,All Population,6,Incidence,205,Côte d'Ivoire,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.9385095042134736,-0.890119798891162,-0.9700940500830204
+1,All Population,6,Incidence,30,Vanuatu,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,29.054367467099805,53.71266212145617,10.580220557500322
+1,All Population,6,Incidence,51,Poland,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.7104257143434238,3.0699770483096307,0.5893911379316247
+1,All Population,6,Incidence,10,Cambodia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0778266121841581,0.0047100390868404,-0.1515169409197325
+1,All Population,6,Incidence,37,Kyrgyzstan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,37.224615062369885,62.52484288605415,21.024485928575597
+1,All Population,6,Incidence,150,Oman,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1130314251830937,-0.0163801938729785,-0.1767664883058933
+1,All Population,6,Incidence,171,Democratic Republic of the Congo,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.9619934900941896,-0.9378765558393798,-0.976739211875324
+1,All Population,6,Incidence,164,Nepal,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0430253331220896,0.042749418695079,-0.1332368740061872
+1,All Population,6,Incidence,144,Jordan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0801067939595708,-0.0138214413066331,-0.1399982770083298
+1,All Population,6,Incidence,105,Antigua and Barbuda,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.2973734079320259,0.2364782997934532,-0.7153031506295232
+1,All Population,6,Incidence,212,Mauritania,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.0831437532529424,6.58077397352011,-0.9064823623289862
+1,All Population,6,Incidence,44,Bosnia and Herzegovina,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.9887452557346867,1.7958372504921156,0.2222182120512206
+1,All Population,6,Incidence,17,Sri Lanka,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0927089502833134,-0.0128446811297991,-0.1693190672651623
+1,All Population,6,Incidence,131,Nicaragua,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,8.867502718191448,16.430048128695148,4.582996728175534
+1,All Population,6,Incidence,24,Marshall Islands,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,28.35800474248106,53.78876649299941,10.195095683134667
+1,All Population,6,Incidence,83,Iceland,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0591809527658642,0.0402191331365551,-0.14172134234767
+1,All Population,6,Incidence,77,Cyprus,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.4828954052562646,5.008304960393552,1.151337166020472
+1,All Population,6,Incidence,57,Belarus,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,7.669780464675848,48.7522442416288,1.4376260732857968
+1,All Population,6,Incidence,205,Côte d'Ivoire,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.2503122809691684,-0.1594082649082259,-0.3274127001219612
+1,All Population,6,Incidence,98,Chile,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.910003285397647,5.570152732297385,2.421810338296426
+1,All Population,6,Incidence,77,Cyprus,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1379975148151904,-0.0554587359340196,-0.2047236923859435
+1,All Population,6,Incidence,57,Belarus,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1344793483222451,-0.0635693776253592,-0.1935626836506012
+1,All Population,6,Incidence,24,Marshall Islands,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0817259862078272,-0.0054342550506877,-0.1582405619675544
+1,All Population,6,Incidence,98,Chile,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0812470360021182,0.0147635691744405,-0.1810226985834641
+1,All Population,6,Incidence,91,Portugal,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.2046558141394513,0.1099225504272793,-0.4249114855789238
+1,All Population,6,Incidence,38,Mongolia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,50.57652332530812,0.0,0.0
+1,All Population,6,Incidence,171,Democratic Republic of the Congo,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1112124981873536,-0.0426868938290641,-0.1754736579360425
+1,All Population,6,Incidence,91,Portugal,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1289768974271283,-0.04404133747323,-0.21930618737169
+1,All Population,6,Incidence,71,Australia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.5029490531239384,1.307465683157329,-0.1851100519279822
+1,All Population,6,Incidence,51,Poland,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0817865131697405,-0.0459346087420891,-0.114313104490423
+1,All Population,6,Incidence,38,Mongolia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1302578724932933,-0.0192842896414271,-0.2154646808319692
+1,All Population,6,Incidence,145,Kuwait,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.1983101101998053,0.1939744169162084,-0.4481982703181197
+1,All Population,6,Incidence,177,Djibouti,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.2026968265568476,-0.1366286085792081,-0.2653676685749099
+1,All Population,6,Incidence,78,Denmark,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.2622684900476593,-0.2507446966852151,-0.2761740070449455
+1,All Population,6,Incidence,44,Bosnia and Herzegovina,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1183712287095152,-0.0254306729248745,-0.193594707349888
+1,All Population,6,Incidence,151,Qatar,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.8536119704398742,-0.7990757190379472,-0.899268385883169
+1,All Population,6,Incidence,184,Mozambique,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.077484083220106,-0.0049001538887343,-0.1414640955600135
+1,All Population,6,Incidence,99,Uruguay,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.5700142180694585,10.774046453949184,0.4038188210061812
+1,All Population,6,Incidence,172,Equatorial Guinea,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,4.1138700345805805,14.904636765497004,-0.1051061372416781
+1,All Population,6,Incidence,58,Estonia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,30.76051077620593,46.791110089183135,20.946014982406
+1,All Population,6,Incidence,178,Eritrea,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.9482152390398167,-0.8357487638659221,-0.9787787459319444
+1,All Population,6,Incidence,178,Eritrea,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1211474749905211,-0.04104195570621,-0.1895004390837288
+1,All Population,6,Incidence,84,Ireland,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.240012525556006,0.2388092701389249,-0.5450758177204692
+1,All Population,6,Incidence,84,Ireland,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1121699384295831,-0.0138400806504232,-0.2101174625066543
+1,All Population,6,Incidence,165,Pakistan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,7188.271249770764,9350.657739921198,5863.139768451212
+1,All Population,6,Incidence,92,Spain,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.7861950098172852,-0.6640196021942614,-0.8717294835295313
+1,All Population,6,Incidence,206,Gambia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.3344148759467334,4.3912528690797,0.1979655870641611
+1,All Population,6,Incidence,112,Grenada,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.7321146689683992,-0.5419188312350154,-0.8898338266428992
+1,All Population,6,Incidence,367,Monaco,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.2326811607599643,0.377486741672728,0.1007584038909205
+1,All Population,6,Incidence,105,Antigua and Barbuda,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1268785290036471,-0.0616667336676977,-0.1856802503156536
+1,All Population,6,Incidence,58,Estonia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0662720090196713,0.0174260807371634,-0.1427370378442862
+1,All Population,6,Incidence,204,Chad,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0670085668570726,-0.0021505953997178,-0.1425777202390903
+1,All Population,6,Incidence,206,Gambia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.133915741535109,-0.0590889856588679,-0.206954562263492
+1,All Population,6,Incidence,212,Mauritania,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1166105381441674,-0.042741498371091,-0.1892570974889061
+1,All Population,6,Incidence,298,American Samoa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,5.104487793022099,8.531443535131883,1.8105947199697645
+1,All Population,6,Incidence,185,Rwanda,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.864717778185061,0.135569493956513,-0.9529145786645646
+1,All Population,6,Incidence,185,Rwanda,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1911500808752764,-0.1305647042391648,-0.2498745216175075
+1,All Population,6,Incidence,52,Romania,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.4586599332572154,3.728051494206568,1.4861657125129808
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.3512482696578425,2.717727447351084,0.0181647864763666
+1,All Population,6,Incidence,151,Qatar,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1040542408218597,-0.0282395598779127,-0.1860882808153743
+1,All Population,6,Incidence,52,Romania,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1036316793817368,-0.0157051778441845,-0.1724551194059524
+1,All Population,6,Incidence,97,Argentina,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.086810408525513,-0.0333496296098991,-0.1415221041128295
+1,All Population,6,Incidence,92,Spain,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.147500534059173,-0.0804104223108839,-0.2117163519095218
+1,All Population,6,Incidence,213,Niger,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0973485830978145,-0.0254689785789772,-0.1724706711987476
+1,All Population,6,Incidence,66,Brunei Darussalam,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.774241742909903,2.7097609693315454,0.8548537902246818
+1,All Population,6,Incidence,78,Denmark,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0240455012377846,0.0845691681556568,-0.1058534950109908
+1,All Population,6,Incidence,71,Australia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1794127351458395,-0.0862227779407406,-0.2777159210352091
+1,All Population,6,Incidence,53,Serbia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.4429457489472358,0.0,-0.7727527117086271
+1,All Population,6,Incidence,152,Saudi Arabia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.1555080932193755,5.421054702356994,-0.4021573716641368
+1,All Population,6,Incidence,106,Bahamas,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.6230724930618218,-0.4835581473899752,-0.731838083239329
+1,All Population,6,Incidence,172,Equatorial Guinea,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0762721207858265,-0.0180222679885821,-0.1373873113357085
+1,All Population,6,Incidence,213,Niger,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.9371643235244342,-0.8776667658901631,-0.9771575023505648
+1,All Population,6,Incidence,129,Honduras,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0304555835707831,0.0461798750395981,-0.0991957977956958
+1,All Population,6,Incidence,12,Lao People's Democratic Republic,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0336534755094315,0.0602669456309271,-0.1065826931835147
+1,All Population,6,Incidence,79,Finland,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.3364691776264925,0.1004511570900001,-0.6185826989852682
+1,All Population,6,Incidence,79,Finland,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1081092063390063,-0.0234662574642961,-0.187075228682151
+1,All Population,6,Incidence,136,Paraguay,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0578414660134132,0.0378446563333436,-0.1279323918682935
+1,All Population,6,Incidence,28,Solomon Islands,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0600523209956506,0.0304994559132141,-0.1369058483457578
+1,All Population,6,Incidence,72,New Zealand,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.1564864712941486,0.9768767898728364,-0.2457045770141175
+1,All Population,6,Incidence,72,New Zealand,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0682936930883233,-0.00058995626366,-0.1254347177206299
+1,All Population,6,Incidence,182,Malawi,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0806118452411111,0.0046224071203166,-0.1553990712208789
+1,All Population,6,Incidence,165,Pakistan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0013206341366301,0.0433213967560095,-0.0427935860041843
+1,All Population,6,Incidence,369,Nauru,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,32.738345322905545,63.365701979945925,11.85608539001187
+1,All Population,6,Incidence,211,Mali,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.6614233058347331,0.2475763563971285,-0.8761471226872286
+1,All Population,6,Incidence,149,Palestine,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,13.618057652270648,23.281137217795667,6.959832961622345
+1,All Population,6,Incidence,149,Palestine,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0669285301892215,0.0065462159311615,-0.1363729054624977
+1,All Population,6,Incidence,183,Mauritius,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,11.544357359760934,20.471752759625968,7.494490685653094
+1,All Population,6,Incidence,16,Philippines,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,242.8221512794948,340.34830194695945,192.57413242303355
+1,All Population,6,Incidence,36,Kazakhstan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.8409937735611708,6.243633615999984,1.1885650943520736
+1,All Population,6,Incidence,16,Philippines,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0260409385075932,-0.0059331977440215,-0.0476866613420232
+1,All Population,6,Incidence,36,Kazakhstan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1274228901019326,-0.0328882671621881,-0.211499200784886
+1,All Population,6,Incidence,29,Tonga,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,27.37622727671339,49.59527303833315,10.136312107869692
+1,All Population,6,Incidence,193,Botswana,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.797173486725909,-0.6758621649791957,-0.8987493629674319
+1,All Population,6,Incidence,29,Tonga,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0397259053013906,0.0534514295221349,-0.1100474115711328
+1,All Population,6,Incidence,59,Latvia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,4.65880310805523,8.654211629175405,1.0509163810991753
+1,All Population,6,Incidence,218,Togo,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.7807137011943094,-0.6051225624892392,-0.8927850361487057
+1,All Population,6,Incidence,435,South Sudan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1646850044839835,-0.1036895262984348,-0.2283417339753576
+1,All Population,6,Incidence,298,American Samoa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1507075854335306,-0.0746156951253865,-0.2297238472290672
+1,All Population,6,Incidence,69,Singapore,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.2197520433325193,-0.1416789491372956,-0.2886858394417406
+1,All Population,6,Incidence,190,Uganda,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0883441705898962,0.008247367490929,-0.1704668289369305
+1,All Population,6,Incidence,112,Grenada,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.10120984683806,-0.0184441753887571,-0.1773630396654774
+1,All Population,6,Incidence,156,United Arab Emirates,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.002199877747015,5.80468773822509,0.7587976474387308
+1,All Population,6,Incidence,156,United Arab Emirates,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.334245997243427,-0.2662118879317696,-0.3973352358850786
+1,All Population,6,Incidence,113,Guyana,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.2639283564321737,0.663149041088361,-0.0503154953161922
+1,All Population,6,Incidence,45,Bulgaria,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,6.299395153993279,10.009734141659417,0.0
+1,All Population,6,Incidence,393,Saint Kitts and Nevis,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1595575266877547,-0.0846468531266312,-0.2235742893085006
+1,All Population,6,Incidence,45,Bulgaria,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1157261397044393,-0.0314798068490878,-0.1884900613585404
+1,All Population,6,Incidence,194,Lesotho,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.2391879891292815,0.350101960930156,-0.5940988784512113
+1,All Population,6,Incidence,46,Croatia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.7222020221181692,1.6489535554722028,-0.2941213126542517
+1,All Population,6,Incidence,90,Norway,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.0811110847433663,0.5362073466904242,-0.3328988457649305
+1,All Population,6,Incidence,200,Benin,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.873379283080506,-0.7643843634689005,-0.9285847079477272
+1,All Population,6,Incidence,62,Russian Federation,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,30.00088904107157,61.77821003128551,22.540215696314192
+1,All Population,6,Incidence,85,Israel,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.7116197436401287,1.760850738932143,0.0023088935808033
+1,All Population,6,Incidence,99,Uruguay,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0480303427027106,0.0252173846725032,-0.1201016421972889
+1,All Population,6,Incidence,211,Mali,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1165171767331152,-0.0567733725530699,-0.1826475776955119
+1,All Population,6,Incidence,218,Togo,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1428435491648067,-0.0682287318361604,-0.1997706017146553
+1,All Population,6,Incidence,179,Ethiopia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.8956887709711745,-0.7687685097912054,-0.9495199525993224
+1,All Population,6,Incidence,119,Trinidad and Tobago,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.0069631061283796,0.870683122219507,-0.3500386600573142
+1,All Population,6,Incidence,119,Trinidad and Tobago,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1659782540875774,-0.093736551723867,-0.2379390769379115
+1,All Population,6,Incidence,110,Dominica,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.2275881621673448,0.0714288198208412,-0.4565575590648105
+1,All Population,6,Incidence,117,Saint Vincent and the Grenadines,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.543252847486055,-0.4241521772377526,-0.659569522268177
+1,All Population,6,Incidence,305,Bermuda,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.7448051817975699,-0.5642902046936786,-0.8887705032462977
+1,All Population,6,Incidence,522,Sudan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.4800938125754738,1.0309773623224827,-0.8055105778896954
+1,All Population,6,Incidence,140,Bahrain,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.0704744630166239,0.6982265694498742,-0.4630255360346712
+1,All Population,6,Incidence,11,Indonesia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,6.036950664553347,19.41444034646608,3.800507410269951
+1,All Population,6,Incidence,186,Seychelles,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.5485385121356952,-0.3985753152219871,-0.6380034594359126
+1,All Population,6,Incidence,367,Monaco,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0350556189516146,0.0468299794850893,-0.1211891220972988
+1,All Population,6,Incidence,22,Fiji,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.255888969741059,5.740967958999192,0.7775829724104746
+1,All Population,6,Incidence,207,Ghana,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.53040009183408,-0.2533591544829492,-0.7376717590072748
+1,All Population,6,Incidence,142,Iran (Islamic Republic of),2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,23.320364852276604,59.784458224044464,6.890257939594035
+1,All Population,6,Incidence,173,Gabon,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.5816931274347275,0.3317610416789693,-0.8230156533692506
+1,All Population,6,Incidence,76,Belgium,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0607524574308465,0.0418691324960977,-0.1519009705862676
+1,All Population,6,Incidence,173,Gabon,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1569239335950893,-0.0988466190182735,-0.2080226801687188
+1,All Population,6,Incidence,126,Costa Rica,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.2648409783280663,1.91113809299464,0.8085470900777445
+1,All Population,6,Incidence,87,Luxembourg,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.174179671678141,0.582093248561074,-0.5300476960108769
+1,All Population,6,Incidence,74,Andorra,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.0762413612584532,0.153374942872736,-0.0013555893146423
+1,All Population,6,Incidence,110,Dominica,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0887344143379226,-0.014423480569276,-0.1560967705915947
+1,All Population,6,Incidence,369,Nauru,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0395622428779983,0.0542740187628191,-0.131697040689493
+1,All Population,6,Incidence,117,Saint Vincent and the Grenadines,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1424209656838321,-0.0739926549321002,-0.2024774358220183
+1,All Population,6,Incidence,201,Burkina Faso,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1591145695945463,-0.0726532405877086,-0.250406698348613
+1,All Population,6,Incidence,106,Bahamas,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1181853909325867,-0.0382084312702392,-0.1783930555027034
+1,All Population,6,Incidence,214,Nigeria,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.3627212602824423,-0.0755630902895265,-0.5360387553913682
+1,All Population,6,Incidence,101,Canada,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.8829222025445139,2.587225201163548,0.2455787653780015
+1,All Population,6,Incidence,193,Botswana,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.2252764697305083,-0.1543533186399897,-0.2943672996795031
+1,All Population,6,Incidence,93,Sweden,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.2722249966713453,0.0347207322153145,-0.5824745147634693
+1,All Population,6,Incidence,133,Venezuela (Bolivarian Republic of),2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.8054977734951487,2.907884152288986,1.3205777994736916
+1,All Population,6,Incidence,131,Nicaragua,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.094430496208893,-0.0142241611645485,-0.1647195206954892
+1,All Population,6,Incidence,108,Belize,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.091910537938608,-0.0192994099715512,-0.159189919466128
+1,All Population,6,Incidence,34,Azerbaijan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,4.369999704654807,11.6204452992223,0.7979554925217205
+1,All Population,6,Incidence,20,Viet Nam,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.6799367635595532,3.4834828621695517,0.9084889560720536
+1,All Population,6,Incidence,125,Colombia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.088822465788436,6.144507069748348,-0.1910260767906537
+1,All Population,6,Incidence,147,Libya,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.5476019726019787,3.6871855768120616,0.254915772088968
+1,All Population,6,Incidence,94,Switzerland,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.8076148875306262,-0.6583216539969029,-0.891541619460842
+1,All Population,6,Incidence,18,Thailand,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.5671966371425808,-0.3913656358295562,-0.6835906841026155
+1,All Population,6,Incidence,396,San Marino,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.0674330164919633,0.171171315282327,-0.0276461834230103
+1,All Population,6,Incidence,215,Sao Tome and Principe,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1370001185736374,-0.0588293944440677,-0.2157769394187136
+1,All Population,6,Incidence,11,Indonesia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1357485206507756,-0.1039883046038811,-0.1641377875725364
+1,All Population,6,Incidence,80,France,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.5499339241753828,0.8533795466497973,0.2533922883924095
+1,All Population,6,Incidence,62,Russian Federation,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.18115423675989,-0.1559844124336905,-0.2062967349085402
+1,All Population,6,Incidence,200,Benin,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0804300454570911,-0.0012663912437533,-0.1513915045355397
+1,All Population,6,Incidence,208,Guinea,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0791281145241222,-0.0131348002133589,-0.142312621611286
+1,All Population,6,Incidence,85,Israel,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0439277509715797,0.0508858707065765,-0.1224108064568833
+1,All Population,6,Incidence,122,Ecuador,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0644386273892935,0.0203646624287011,-0.1413447523133414
+1,All Population,6,Incidence,115,Jamaica,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1212123251131386,-0.0543641882227645,-0.1850748390162983
+1,All Population,6,Incidence,59,Latvia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0847422967126526,0.004858734116846,-0.160317598031439
+1,All Population,6,Incidence,396,San Marino,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1456960423098383,-0.0736061372346864,-0.2041298107482906
+1,All Population,6,Incidence,111,Dominican Republic,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.8476912203454195,-0.6650240906777537,-0.9520240987473328
+1,All Population,6,Incidence,86,Italy,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.5883357976280726,-0.3147417381419451,-0.7454467110992655
+1,All Population,6,Incidence,25,Micronesia (Federated States of),2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,29.458418760630806,55.40395765778892,10.983429262018593
+1,All Population,6,Incidence,25,Micronesia (Federated States of),2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0409303754906767,0.0467175905465308,-0.1366715284717569
+1,All Population,6,Incidence,86,Italy,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1185972585592297,-0.0889740486377969,-0.149775303279221
+1,All Population,6,Incidence,66,Brunei Darussalam,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1409466078282819,-0.0566438417910137,-0.2083506126586056
+1,All Population,6,Incidence,305,Bermuda,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1518300351703269,-0.0903726819241714,-0.2185675281638844
+1,All Population,6,Incidence,152,Saudi Arabia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1422717834491439,-0.0467244429642077,-0.2290302113224485
+1,All Population,6,Incidence,161,Bangladesh,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0399972687328838,0.0507699233639513,-0.1225559704750891
+1,All Population,6,Incidence,118,Suriname,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.3742167298317682,2.8954036464757893,0.4433177378514464
+1,All Population,6,Incidence,320,Cook Islands,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,33.42928209751448,65.03905546212904,11.516409144620434
+1,All Population,6,Incidence,139,Algeria,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,11.741712462696936,12.378152000164718,11.141327404888514
+1,All Population,6,Incidence,320,Cook Islands,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1328373282478081,-0.0435994736485333,-0.205665120877703
+1,All Population,6,Incidence,413,Tokelau,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0522088899929246,0.0350062778841775,-0.1246044708591878
+1,All Population,6,Incidence,175,Burundi,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1188958651384414,-0.045460410727397,-0.1825468525968742
+1,All Population,6,Incidence,111,Dominican Republic,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0948103469878861,-0.0233766594890294,-0.164977548203268
+1,All Population,6,Incidence,168,Angola,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1098985479554086,-0.0569738493349844,-0.162815441128467
+1,All Population,6,Incidence,118,Suriname,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1128003647440767,-0.0330160292681533,-0.1858669124705359
+1,All Population,6,Incidence,22,Fiji,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.0008270115731043,0.1275070076983943,-0.0962965828856349
+1,All Population,6,Incidence,207,Ghana,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1464495187300883,-0.082942455340175,-0.216206736242831
+1,All Population,6,Incidence,142,Iran (Islamic Republic of),2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.215808568822514,-0.1762843574445869,-0.2526163563762517
+1,All Population,6,Incidence,113,Guyana,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0495570889920679,0.0331705368456478,-0.1287255819789002
+1,All Population,6,Incidence,179,Ethiopia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0793632743613838,-0.0446280670493926,-0.1127362005025594
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.123869538959867,-0.0629757780640031,-0.1769307289269343
+1,All Population,6,Incidence,121,Bolivia (Plurinational State of),2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.9838240274802048,10.544338429805272,0.0803913974810101
+1,All Population,6,Incidence,186,Seychelles,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1404633671278172,-0.0576829554034863,-0.2185645864292056
+1,All Population,6,Incidence,7,Democratic People's Republic of Korea,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0386718604233609,0.0396850325413457,-0.1195216309373172
+1,All Population,6,Incidence,208,Guinea,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.2939866422852502,0.5459087450522971,-0.6822677635387615
+1,All Population,6,Incidence,12,Lao People's Democratic Republic,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,71.58615577505174,103.22831380787002,42.67861940320433
+1,All Population,6,Incidence,145,Kuwait,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1215821244915693,-0.0536924310321884,-0.1810948949966435
+1,All Population,6,Incidence,13,Malaysia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.1139662424848888,1.8146577049015344,0.3398919622668725
+1,All Population,6,Incidence,13,Malaysia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0271092492037433,0.0687946201219979,-0.111976955197909
+1,All Population,6,Incidence,413,Tokelau,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,25.893064244835664,51.97647439027408,8.626175982841117
+1,All Population,6,Incidence,374,Niue,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,31.89589309835971,73.26294071569157,11.122551459172303
+1,All Population,6,Incidence,194,Lesotho,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1803133995239826,-0.0951945172189857,-0.2658581929868954
+1,All Population,6,Incidence,374,Niue,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0281443742873051,0.0579755604725674,-0.1184370152682173
+1,All Population,6,Incidence,135,Brazil,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.5969345935481264,1.1249519147244549,0.2172836368284046
+1,All Population,6,Incidence,422,United States Virgin Islands,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.6264999207827341,-0.3657106187886605,-0.8405546077947068
+1,All Population,6,Incidence,14,Maldives,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.104549771184214,-0.0190970626220908,-0.1957866899627591
+1,All Population,6,Incidence,376,Northern Mariana Islands,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.5868556795685724,4.781686358172483,0.4757749481422965
+1,All Population,6,Incidence,41,Uzbekistan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,7.131864506480222,22.19529349892016,1.6240370388870238
+1,All Population,6,Incidence,202,Cameroon,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.5958398795751426,0.0047831496927337,-0.8639568839228293
+1,All Population,6,Incidence,214,Nigeria,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1346691823669224,-0.1126537492688333,-0.155179998636143
+1,All Population,6,Incidence,18,Thailand,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1923247462398744,-0.1294180327890544,-0.2565457918413192
+1,All Population,6,Incidence,349,Greenland,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.0332722074096002,0.7794945309206425,-0.4385657383478367
+1,All Population,6,Incidence,128,Guatemala,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.2861819905978538,0.0019259352626477,-0.5115616557629667
+1,All Population,6,Incidence,27,Samoa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,28.28478956760617,54.25571926792928,10.341285268752086
+1,All Population,6,Incidence,14,Maldives,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.2060268226623383,0.5124703052127251,-0.0883073624425143
+1,All Population,6,Incidence,93,Sweden,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.039982904087561,0.0607947890918584,-0.1348842624495551
+1,All Population,6,Incidence,60,Lithuania,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.4059520080336383,1.934084480688308,1.028110493048119
+1,All Population,6,Incidence,154,Tunisia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1839987346556689,-0.0934268260451387,-0.254790960246366
+1,All Population,6,Incidence,26,Papua New Guinea,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,27.56405834541525,79.20093707773292,8.239976474093739
+1,All Population,6,Incidence,67,Japan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.6732538505150822,3.296423255698373,0.6430788139697334
+1,All Population,6,Incidence,55,Slovenia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.4269180388230072,3.037166957853354,-0.0343881196720978
+1,All Population,6,Incidence,26,Papua New Guinea,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0389595880653912,0.0423989837062599,-0.1281494005368347
+1,All Population,6,Incidence,201,Burkina Faso,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.985147811668694,-0.9687043678705312,-0.9933001961712444
+1,All Population,6,Incidence,125,Colombia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1172919528866438,-0.0534061317285524,-0.187057073487516
+1,All Population,6,Incidence,215,Sao Tome and Principe,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.8872464642822729,-0.1799436895765266,-0.9821029107283245
+1,All Population,6,Incidence,19,Timor-Leste,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.2861946115094351,-0.0923095903030255,-0.4581087788422578
+1,All Population,6,Incidence,33,Armenia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,85.7381072679146,3034.9427509548736,0.0
+1,All Population,6,Incidence,19,Timor-Leste,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0184753274994979,0.0620057345486236,-0.0925868281501669
+1,All Population,6,Incidence,94,Switzerland,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1148609474921406,-0.0348177686009193,-0.1839560905843597
+1,All Population,6,Incidence,87,Luxembourg,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0838177556142556,-0.0139442134366104,-0.1508487860513394
+1,All Population,6,Incidence,522,Sudan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0527543554053137,0.0294908933643746,-0.1253779293623264
+1,All Population,6,Incidence,160,Afghanistan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,5.584628782928271,10.140712147719078,2.403657441913972
+1,All Population,6,Incidence,139,Algeria,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1499634171908596,-0.0753929777980538,-0.2186292509941942
+1,All Population,6,Incidence,8,Taiwan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.2650919828456484,3.067131391724452,-0.3793003497437185
+1,All Population,6,Incidence,217,Sierra Leone,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.005162520406898,3.5759627203043705,-0.6644957796864304
+1,All Population,6,Incidence,217,Sierra Leone,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0942805600276885,-0.0115388947742773,-0.1587835795047046
+1,All Population,6,Incidence,180,Kenya,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.8884207022901821,-0.8582298086174422,-0.9126234564381868
+1,All Population,6,Incidence,180,Kenya,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0780363976368351,-0.0514169821674074,-0.1179036145711721
+1,All Population,6,Incidence,109,Cuba,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,5.945409463733983,11.122251354680998,3.084232295270059
+1,All Population,6,Incidence,210,Liberia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.2848804186291663,3.412845518885704,-0.8244999096826631
+1,All Population,6,Incidence,187,Somalia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.9052443715454191,-0.7058727587635494,-0.959748671075506
+1,All Population,6,Incidence,7,Democratic People's Republic of Korea,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,32.436252841182466,131.78301704038438,4.191106471741879
+1,All Population,6,Incidence,210,Liberia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1628760334520919,-0.0972707402945047,-0.2189387066291581
+1,All Population,6,Incidence,132,Panama,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.5651857501689683,1.3131899886601346,0.1173069102684014
+1,All Population,6,Incidence,132,Panama,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0867708693785752,-0.0144430020437434,-0.153923070807004
+1,All Population,6,Incidence,39,Tajikistan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.784842851711649,6.121753076061768,0.4802824573929232
+1,All Population,6,Incidence,202,Cameroon,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1594352002798091,-0.088847777424664,-0.2285570366799297
+1,All Population,6,Incidence,140,Bahrain,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1562972628593548,-0.0844659054142388,-0.2196026853236449
+1,All Population,6,Incidence,53,Serbia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0685530652431057,0.0113937856708755,-0.1391455012982561
+1,All Population,6,Incidence,20,Viet Nam,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1307482437081539,-0.0480046680469141,-0.191334080515379
+1,All Population,6,Incidence,133,Venezuela (Bolivarian Republic of),2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1685319365556445,-0.089136220236599,-0.2289373805900755
+1,All Population,6,Incidence,195,Namibia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.4941658408998663,-0.0519708679251431,-0.6801191829459304
+1,All Population,6,Incidence,153,Syrian Arab Republic,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.8340997115551213,1.3815521144728284,0.3951579403527247
+1,All Population,6,Incidence,60,Lithuania,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0819722736076944,-0.0005191087253607,-0.1602457053179123
+1,All Population,6,Incidence,416,Tuvalu,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,29.810834456908637,57.15462795325279,10.023792602339888
+1,All Population,6,Incidence,107,Barbados,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.6815015799605303,1.5198315108102736,0.1447621828264411
+1,All Population,6,Incidence,107,Barbados,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1120033894363959,-0.0290356450823671,-0.188157163972699
+1,All Population,6,Incidence,27,Samoa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0437570603839539,0.0609922266352373,-0.1488524484288984
+1,All Population,6,Incidence,216,Senegal,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.4248213707556867,-0.0866849495585839,-0.6781489196669976
+1,All Population,6,Incidence,114,Haiti,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.6456805499640355,-0.3755379202081859,-0.8191662071486929
+1,All Population,6,Incidence,89,Netherlands,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.0046122764837893,0.734671240847665,-0.4112694469536901
+1,All Population,6,Incidence,147,Libya,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1224040593248186,-0.043024953587247,-0.1981711730529862
+1,All Population,6,Incidence,135,Brazil,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1543614758317354,-0.1143019581601125,-0.1929701854760658
+1,All Population,6,Incidence,121,Bolivia (Plurinational State of),2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0473971855690186,0.0519555338168463,-0.1253399055943955
+1,All Population,6,Incidence,128,Guatemala,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0506426818442452,0.0242824794468951,-0.127599610014674
+1,All Population,6,Incidence,116,Saint Lucia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.938668365313127,1.5540291750026465,0.4250078843848343
+1,All Population,6,Incidence,146,Lebanon,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.5879688996194607,4.062443554146627,3.122319955430546
+1,All Population,6,Incidence,15,Myanmar,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.3040570112142396,2.09264532666996,0.7050748495150471
+1,All Population,6,Incidence,101,Canada,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0745470782588643,0.0009221966477042,-0.1433296855184201
+1,All Population,6,Incidence,126,Costa Rica,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1302519159493308,-0.054706936382965,-0.195216137407192
+1,All Population,6,Incidence,376,Northern Mariana Islands,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1880997720255521,-0.1229280469661228,-0.2640954521118246
+1,All Population,6,Incidence,349,Greenland,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1154149194515411,-0.050057494523826,-0.1809370442651342
+1,All Population,6,Incidence,46,Croatia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0939792786906969,-0.0196283074873659,-0.1629887979765015
+1,All Population,6,Incidence,41,Uzbekistan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1060065852795325,-0.020297766870935,-0.2180313505507735
+1,All Population,6,Incidence,80,France,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.077919746120866,-0.005744584558858,-0.153813504903937
+1,All Population,6,Incidence,95,United Kingdom,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.5319724887138713,2.3846148761219084,0.8794619835899341
+1,All Population,6,Incidence,160,Afghanistan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.1028828338986684,0.2012588896310951,0.0181727556803135
+1,All Population,6,Incidence,88,Malta,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.487455711429785,4.6210614129863945,0.953067691113721
+1,All Population,6,Incidence,162,Bhutan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.1046615039261525,8.956845391849749,0.4928193372306477
+1,All Population,6,Incidence,422,United States Virgin Islands,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0520260316449286,0.0301879573324183,-0.1233044424980624
+1,All Population,6,Incidence,34,Azerbaijan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1457301283625433,-0.0359311533135916,-0.222899665391166
+1,All Population,6,Incidence,109,Cuba,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.13769993372983,-0.0713711253603738,-0.2059559808249664
+1,All Population,6,Incidence,176,Comoros,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.0369094023139595,3.3748860747835927,-0.8220290008475969
+1,All Population,6,Incidence,187,Somalia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0683227033106247,0.0055228484499946,-0.1462869923345831
+1,All Population,6,Incidence,114,Haiti,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0648532458231548,0.0166816110595939,-0.1397661662504702
+1,All Population,6,Incidence,169,Central African Republic,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.8396404097951081,-0.6600200651632572,-0.9406918361950678
+1,All Population,6,Incidence,209,Guinea-Bissau,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.5482484626879597,-0.0833549018841079,-0.7989263852726242
+1,All Population,6,Incidence,122,Ecuador,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,6.786425014058045,11.637865613847335,2.186085273830828
+1,All Population,6,Incidence,67,Japan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0560741848095043,-0.0353979202568324,-0.0820256649445431
+1,All Population,6,Incidence,195,Namibia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1268629886690574,-0.0540777950802872,-0.204799778342859
+1,All Population,6,Incidence,351,Guam,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,6.295173370199997,11.20803731915019,2.1723358385010547
+1,All Population,6,Incidence,108,Belize,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.5653419435038243,1.095908732605966,0.2330631999962492
+1,All Population,6,Incidence,380,Palau,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,29.014788688209045,53.64801731233422,9.825087879677897
+1,All Population,6,Incidence,216,Senegal,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1811410756024781,-0.1021511100756421,-0.2491523001420262
+1,All Population,6,Incidence,141,Egypt,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.9023750902994503,8.04811299258834,1.5096900262249615
+1,All Population,6,Incidence,153,Syrian Arab Republic,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1290497434872977,-0.0413050197034673,-0.189599703466142
+1,All Population,6,Incidence,54,Slovakia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.6473654421582075,1.3788532170011587,0.0661566181538605
+1,All Population,6,Incidence,74,Andorra,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1607441049180541,-0.0719328107061637,-0.2357155579524844
+1,All Population,6,Incidence,102,United States of America,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.0005174158604785,0.8647665746251312,-0.484428310631621
+1,All Population,6,Incidence,95,United Kingdom,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0794627330437552,-0.0553422055629534,-0.1022042035149803
+1,All Population,6,Incidence,416,Tuvalu,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,0.0396771457658369,0.1402597258167667,-0.036830365617444
+1,All Population,6,Incidence,28,Solomon Islands,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,27.47285200752374,51.64308801678779,10.03642041921712
+1,All Population,6,Incidence,81,Germany,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.3053952928426057,0.2039062730049877,-0.5718745902644846
+1,All Population,6,Incidence,88,Malta,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0479245130466093,0.0432747791107851,-0.1318351491104974
+1,All Population,6,Incidence,89,Netherlands,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1923430572065679,-0.0998858362625481,-0.272053449536051
+1,All Population,6,Incidence,209,Guinea-Bissau,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0922487566994138,-0.0163887392119203,-0.1533646019881626
+1,All Population,6,Incidence,148,Morocco,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.1697346577625333,0.2894487236147821,-0.4680385570453
+1,All Population,6,Incidence,8,Taiwan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1171114252770753,-0.0278157901407092,-0.1976233492319522
+1,All Population,6,Incidence,15,Myanmar,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0672280457034213,0.028131367938634,-0.1670400782162278
+1,All Population,6,Incidence,154,Tunisia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,8.559104939022111,59.72693626583981,2.025744738896442
+1,All Population,6,Incidence,127,El Salvador,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.5684432381989224,1.1078187765222818,0.1347138539122395
+1,All Population,6,Incidence,55,Slovenia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.135494855423735,-0.0670840993674828,-0.2093174308656221
+1,All Population,6,Incidence,136,Paraguay,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.246794416140862,20.54545516291904,0.0820933782900292
+1,All Population,6,Incidence,129,Honduras,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.6872958057233877,-0.5617885116881063,-0.7767736838130687
+1,All Population,6,Incidence,146,Lebanon,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1084245428487733,-0.04854712626033,-0.1757018549633728
+1,All Population,6,Incidence,102,United States of America,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0862375003311558,-0.0568695418536718,-0.1082146772168319
+1,All Population,6,Incidence,162,Bhutan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0719422033464033,0.0170780660408792,-0.1488428301386548
+1,All Population,6,Incidence,116,Saint Lucia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1567290461475496,-0.0782628864555109,-0.2168154985001218
+1,All Population,6,Incidence,351,Guam,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.085351433985984,0.024082294222285,-0.1716905167215988
+1,All Population,6,Incidence,168,Angola,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.718577049216396,15.927374089148158,0.2219809984747076
+1,All Population,6,Incidence,380,Palau,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.096964687966616,-0.005769209289043,-0.1787834432899819
+1,All Population,6,Incidence,81,Germany,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1144418694972575,-0.0349321767874271,-0.1992140788383974
+1,All Population,6,Incidence,82,Greece,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.9806358179875428,2.2258322783967124,0.308020135140617
+1,All Population,6,Incidence,115,Jamaica,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.0763062421999183,0.7940297060778418,-0.5277244891995456
+1,All Population,6,Incidence,47,Czechia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.7360021492694977,5.786379170888463,1.3073631957588896
+1,All Population,6,Incidence,35,Georgia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,3.35989220919038,14.889132861702045,0.915049882494432
+1,All Population,6,Incidence,141,Egypt,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.078402700086683,0.0028961025416501,-0.1395023168380677
+1,All Population,6,Incidence,161,Bangladesh,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,118.31274837898884,140.81840397670874,98.8469143198101
+1,All Population,6,Incidence,48,Hungary,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.336701685687383,2.581410910606732,0.323098090010483
+1,All Population,6,Incidence,48,Hungary,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0414709095445921,0.0375051734123992,-0.1270453617565932
+1,All Population,6,Incidence,181,Madagascar,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,57.73089800434205,312.68893105546306,18.758741876605868
+1,All Population,6,Incidence,148,Morocco,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1472971535373747,-0.0848347113847774,-0.2128466097080362
+1,All Population,6,Incidence,175,Burundi,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.9846785748213882,-0.957526678982326,-0.9945579620005154
+1,All Population,6,Incidence,127,El Salvador,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.052436705604377,0.0380281504207478,-0.1317393665791041
+1,All Population,6,Incidence,196,South Africa,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,2.1084765366967435,3.3841189409960712,1.1851104167023143
+1,All Population,6,Incidence,155,Türkiye,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,9.094598273462188,131.21417059362906,0.0
+1,All Population,6,Incidence,155,Türkiye,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1007855272843524,-0.0391390021851927,-0.1691257288708495
+1,All Population,6,Incidence,33,Armenia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1477152693614781,-0.049479759318864,-0.2284925581290109
+1,All Population,6,Incidence,39,Tajikistan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0722233341746129,0.0194635638423442,-0.1664116870594393
+1,All Population,6,Incidence,35,Georgia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1197403809275925,-0.0132559016966468,-0.2227415595227375
+1,All Population,6,Incidence,189,United Republic of Tanzania,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.7840581370454062,-0.6782109894404929,-0.8636960582106455
+1,All Population,6,Incidence,169,Central African Republic,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0767655885149328,-0.0199255105625577,-0.1329233583243157
+1,All Population,6,Incidence,54,Slovakia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0947313953766867,-0.015543168092589,-0.1660532076724377
+1,All Population,6,Incidence,176,Comoros,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1601424088614699,-0.0969293632707607,-0.2248560838022403
+1,All Population,6,Incidence,68,Republic of Korea,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.3758610981926351,4.092947455263397,-0.6159842564030188
+1,All Population,6,Incidence,61,Republic of Moldova,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,7.519621413510956,25.240463250907823,0.6986707064351767
+1,All Population,6,Incidence,47,Czechia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0603323175633917,0.0252054035340295,-0.1473807172916932
+1,All Population,6,Incidence,75,Austria,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.6470078054187565,-0.4406044909150682,-0.7997980919877746
+1,All Population,6,Incidence,49,North Macedonia,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,1.1538935924566354,2.026375296449256,0.4489057215798803
+1,All Population,6,Incidence,82,Greece,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1501601468019106,-0.049038709647295,-0.2422322037110667
+1,All Population,6,Incidence,40,Turkmenistan,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.5267050099951059,0.0093615316717135,-0.8757688203365197
+1,All Population,6,Incidence,68,Republic of Korea,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.2020530665615953,-0.115875594038671,-0.276312615671103
+1,All Population,6,Incidence,40,Turkmenistan,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0997559993152177,0.0031749386443144,-0.1919566700210732
+1,All Population,6,Incidence,61,Republic of Moldova,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1213007433989858,-0.0402955117133904,-0.1936070276591126
+1,All Population,6,Incidence,49,North Macedonia,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.0889385056677984,0.002430218688392,-0.1664104171565666
+1,All Population,6,Incidence,181,Madagascar,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1224927596617692,-0.0492958209327752,-0.1875993457325281
+1,All Population,6,Incidence,189,United Republic of Tanzania,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.365343166517271,-0.3018653527821016,-0.423804154238072
+1,All Population,6,Incidence,196,South Africa,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1892406990735675,-0.1382079664406053,-0.2513556454134212
+1,All Population,6,Incidence,203,Cabo Verde,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.8252853182113334,0.2917225347717772,-0.9617773101803306
+1,All Population,6,Incidence,203,Cabo Verde,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.2211917375785812,-0.149276045480971,-0.2839423570781688
+1,All Population,6,Incidence,75,Austria,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1019929091648718,-0.0081636305676676,-0.185691398391402
+1,All Population,6,Incidence,69,Singapore,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.6001115072861288,-0.2943842343462377,-0.8142611704139997
+1,All Population,6,Incidence,83,Iceland,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,5.082817267944573,10.003544508293956,2.3831679446214533
+1,All Population,6,Incidence,190,Uganda,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.780753865055625,-0.6101220508988425,-0.8733082146375313
+1,All Population,6,Incidence,182,Malawi,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.8858643026163958,-0.8329269171153243,-0.9231107221202456
+1,All Population,6,Incidence,76,Belgium,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,0.6497506330527582,1.3234375267289682,0.1227210228520913
+1,All Population,6,Incidence,204,Chad,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,-0.6393557155061299,-0.1358586406691641,-0.8689330988617776
+1,All Population,6,Incidence,197,Eswatini,2,Female,24,15-49 years,298,HIV/AIDS,3,Rate,1990,2023,5.185508655180406,91.77046024809324,0.0117871276978224
+1,All Population,6,Incidence,197,Eswatini,2,Female,24,15-49 years,393,Sexually transmitted infections excluding HIV,3,Rate,1990,2023,-0.1343494627188365,-0.0566112001020509,-0.2041884445974445
